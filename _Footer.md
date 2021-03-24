@@ -1,1 +1,1 @@
-![](https://i.hizliresim.com/rdb4ft.jpg)![](https://upload.wikimedia.org/wikipedia/tr/thumb/e/e2/Bo%C4%9Fazi%C3%A7i_%C3%9Cniversitesi_Logo.png/491px-Bo%C4%9Fazi%C3%A7i_%C3%9Cniversitesi_Logo.png)
+![](https://upload.wikimedia.org/wikipedia/tr/thumb/e/e2/Bo%C4%9Fazi%C3%A7i_%C3%9Cniversitesi_Logo.png/491px-Bo%C4%9Fazi%C3%A7i_%C3%9Cniversitesi_Logo.png)
