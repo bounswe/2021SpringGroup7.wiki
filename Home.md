@@ -1,4 +1,4 @@
-# Welcome to the 2021 Spring Group7 wiki!
+# Welcome to the 2021 Spring Group 7 wiki!
 
 ## Who We Are
 
