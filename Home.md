@@ -1,1 +1,24 @@
-Welcome to the 2021SpringGroup7 wiki!
+# Welcome to the 2021 Spring Group7 wiki!
+
+## Who We Are
+
+We are junior/senior Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester.
+
+## What We Do
+
+We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of next Fall semester. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
+
+## What to Find Here
+
+You can get to know our team members, see the details of our meetings, learn our communication methods and read our important reports in these Wiki pages.
+
+
+## Team Members
+
+## Communication Plan
+
+## Meeting Notes
+
+## Favorite Github Repositories
+
+## Research about Git as a Version Management System
