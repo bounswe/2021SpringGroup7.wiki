@@ -15,6 +15,16 @@ You can get to know our team members, see the details of our meetings, learn our
 
 ## Team Members
 
+- [**Abdülkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
+- [**Efe Şabanoğlu**]
+- [**Erencan Uysal**]
+- [**Hamza Akyıldız**]
+- [**İsmail Ata İnan(Communicator)**]
+- [**Merve Rabia Barın**]
+- [**Onur Can Avcı**]
+- [**Ramazan Bulut**]
+- [**Umut Kocasarı**]
+
 ## Communication Plan
 
 ## Meeting Notes
