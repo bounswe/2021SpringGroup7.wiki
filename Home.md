@@ -40,3 +40,5 @@ You can access any of our meeting notes from the below links. All meeting notes 
 We did some surfing on public Github repositories and gathered some quality repositories in this page : [**Our favorite GitHub repositories**](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories)
 
 ## 👨‍🔬 Research about Git as a Version Management System 👩‍🔬 
+
+To maintain our great repository on Github, we first need to be familiar working with Git. Therefore, we did some research about Git on internet and gathered information about it in this page : [**Research about Git as a Version Management System**](Research about Git as a Version Management System). Anyone can also read it as a guide for using Git.
