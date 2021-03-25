@@ -27,6 +27,8 @@ You can get to know our team members, see the details of our meetings, learn our
 
 ## ☎️ Communication Plan ☎️ 
 
+Our plan and methods to communicate with each other can be accessed from this page : [**Our communication plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
+
 ## 🗒️ Meeting Notes 🗒️ 
 
 You can access any of our meeting notes from the below links. All meeting notes are written according to the same template and it can be accessed from here : [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
