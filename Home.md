@@ -29,6 +29,6 @@ You can get to know our team members, see the details of our meetings, learn our
 
 ## 🗒️ Meeting Notes 🗒️ 
 
-## Favorite Github Repositories
+## 💻 Favorite Github Repositories 💻 
 
-## Research about Git as a Version Management System
+## 👨‍🔬 Research about Git as a Version Management System 👩‍🔬 
