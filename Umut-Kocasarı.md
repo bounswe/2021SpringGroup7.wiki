@@ -16,6 +16,6 @@ I am a senior computer engineering student at Bogazici University. I am passiona
 
 # Contact
 
-E-mail: umut.kocasari@boun.edu.tr
-[Github](https://github.com/kocasariumut)
-Linkedin
+* E-mail: umut.kocasari@boun.edu.tr
+* [Github](https://github.com/kocasariumut)
+* [Linkedin](https://www.linkedin.com/in/umut-kocasar%C4%B1/)
