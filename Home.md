@@ -21,7 +21,7 @@ You can get to know our team members, see the details of our meetings, learn our
 - [**Hamza Akyıldız**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)
 - [**İsmail Ata İnan(Communicator)**]
 - [**Merve Rabia Barın**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
-- [**Onur Can Avcı**]
+- [**Onur Can Avcı**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
 - [**Ramazan Bulut**]
 - [**Umut Kocasarı**]
 
