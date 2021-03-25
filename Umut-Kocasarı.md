@@ -8,6 +8,7 @@ I am a senior computer engineering student at Bogazici University. I am passiona
 * C/C++
 * Natural Language Processing
 * Computer Vision (Especially GANs)
+* Machine Learning
 
 # Experience
 
