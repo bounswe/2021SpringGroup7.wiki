@@ -7,7 +7,7 @@ I am a senior computer engineering student at Bogazici University. I am passiona
 * Python
 * C/C++
 * Natural Language Processing
-* Computer Vision(Especially GANs)
+* Computer Vision (Especially GANs)
 
 # Experience
 
@@ -17,5 +17,5 @@ I am a senior computer engineering student at Bogazici University. I am passiona
 # Contact
 
 E-mail: umut.kocasari@boun.edu.tr
-Github
+[Github](https://github.com/kocasariumut)
 Linkedin
