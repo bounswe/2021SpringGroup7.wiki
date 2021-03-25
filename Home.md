@@ -29,6 +29,8 @@ You can get to know our team members, see the details of our meetings, learn our
 
 ## 🗒️ Meeting Notes 🗒️ 
 
+You can access any of our meeting notes from the below links. All meeting notes are written according to the same template and it can be accessed from here : [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
+
 ## 💻 Favorite Github Repositories 💻 
 
 ## 👨‍🔬 Research about Git as a Version Management System 👩‍🔬 
