@@ -10,3 +10,12 @@ I am a senior computer engineering student at Bogazici University. I am passiona
 * Computer Vision(Especially GANs)
 
 # Experience
+
+* I worked as an intern in Artiwise for 3 months. I have worked on text normalization by using deep learning techniques: Developed a neural network model which corrects the misspelled word.
+* I worked as an information technology intern in Allianz for 3 months. I worked together with the software team and helped them. I implemented OAuth 2.0 security protocol. Also, as a group, we examined Blockchain technology and presented it to senior management.
+
+# Contact
+
+E-mail: umut.kocasari@boun.edu.tr
+Github
+Linkedin
