@@ -1,0 +1,1 @@
+Önümüze ne geliyorsa onla görüşürüz farketmez
