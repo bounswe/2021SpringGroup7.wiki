@@ -1,4 +1,4 @@
-# Welcome to the 2021 Spring Group 7 wiki!
+# 🔥 Welcome to the 2021 Spring Group 7 wiki! 🔥 
 
 ## Who We Are
 
@@ -13,7 +13,7 @@ We participate in Fundamentals of Software Engineering course as a group and we 
 You can get to know our team members, see the details of our meetings, learn our communication methods and read our important reports in these Wiki pages.
 
 
-## Team Members
+## 👋  Team Members 👋 
 
 - [**Abdülkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
 - [**Efe Şabanoğlu**]
@@ -25,9 +25,9 @@ You can get to know our team members, see the details of our meetings, learn our
 - [**Ramazan Bulut**]
 - [**Umut Kocasarı**]
 
-## Communication Plan
+## ☎️ Communication Plan ☎️ 
 
-## Meeting Notes
+## 🗒️ Meeting Notes 🗒️ 
 
 ## Favorite Github Repositories
 
