@@ -7,8 +7,8 @@ I'm Computer Engineering(CMPE) student at Boğaziçi University. I'm interested 
 * Springboot
 * Swift
 ## Experience
-* 1 month of internship at TUBİTAK. Worked as a backend developer and tried to improve my knowledge in software development. Worked on real projects like: SafirDepo and GÜMSİS.
-* Currently working(6 months) at TUBİTAK as a "Bursiyer". I'm trying to still improve my knowledge about the industry. Working mainly on SafirDepo.
+* 1 month of internship at TÜBİTAK. Worked as a backend developer and tried to improve my knowledge in software development. Worked on real projects like: SafirDepo and GÜMSİS.
+* Currently working(6 months) at TÜBİTAK as a "Bursiyer". I'm trying to still improve my knowledge about the industry. Working mainly on SafirDepo.
 ## Contact Information
 * abdulkadirelmaci@gmail.com
 * [GitHub](https://github.com/CodeBlo)
