@@ -103,7 +103,7 @@ Change current branch to another commit
 
 # Tracking Path Changes
 
-`git rm [file]``
+`git rm [file]`
 
 Delete the file from project and stage the removal for commit
 
