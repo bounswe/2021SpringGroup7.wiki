@@ -8,7 +8,7 @@
 | :dart: | **Purpose** | <topic of the weekly assignment> |
 
 ## :heavy_check_mark: Attendees
-- [ ] [Abdülkadir Elmacı](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
+- [ ] [Abdulkadir Elmacı](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
 - [ ] [Efe Şabanoğlu]()
 - [ ] [Erencan Uysal](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)
 - [ ] [Hamza Akyıldız](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)
