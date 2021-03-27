@@ -68,7 +68,7 @@ Beets is a media management system for music lovers. It has no GUI, it is a comm
 
 - It can store music and sounds in any format one likes.
 - From a given short part of a music, it can recognize its name and tell its full name.
-- For musics, it can find their lyrics, albut arts, genres or even acoustic fingerprints.
+- For musics, it can find their lyrics, album arts, genres or even acoustic fingerprints.
 - It can find duplicate songs and organize them in single album.
 - It obtains the metadata of musics you select from [MusicBrainz](https://musicbrainz.org).
 - With some Python knowledge, it is possible to add new extensions to this program.
