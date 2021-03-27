@@ -24,3 +24,4 @@
 ## Research on Git and Github
 
 - [**Favorite Github Repositories**](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories)
+- [**Research about Git as a Version Management System**](https://github.com/bounswe/2021SpringGroup7/wiki/Research-About-Git-as-a-Version-Management-System)
