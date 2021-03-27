@@ -79,3 +79,17 @@ Beets is a media management system for music lovers. It has no GUI, it is a comm
 
 By: İsmail Ata İnan
 
+# [**D3**](https://github.com/d3/d3)
+
+D3 _(Data-Driven Documents)_ is an open-source JavaScript library to visualize data in the web browser by using SVG, Canvas and HTML.
+
+Nice properties
+
+- It is a collection of modules and each module has its own repo with their documentations. The nice part is that users can install modules independently.
+- In its Wiki page, there is [Tutorials](https://github.com/d3/d3/wiki/Tutorials) part containing bunch of useful links including tutorials, blogs, courses vs. to help beginners explore this library.
+- It is up-to-date, 2 releases only in this month and issues are handled regularly.
+- It has a very large community, 201k users only on Github. It is nice to have a community support.
+
+By: Merve Rabia Barın
+
+
