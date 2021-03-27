@@ -83,7 +83,7 @@ By: İsmail Ata İnan
 
 D3 _(Data-Driven Documents)_ is an open-source JavaScript library to visualize data in the web browser by using SVG, Canvas and HTML.
 
-Nice properties
+### Nice properties
 
 - It is a collection of modules and each module has its own repo with their documentations. The nice part is that users can install modules independently.
 - In its Wiki page, there is [Tutorials](https://github.com/d3/d3/wiki/Tutorials) part containing bunch of useful links including tutorials, blogs, courses vs. to help beginners explore this library.
