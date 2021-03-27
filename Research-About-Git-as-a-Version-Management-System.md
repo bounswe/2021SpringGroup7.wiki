@@ -2,4 +2,27 @@
 
 Most of us have heard GitHub before but do we know how it exactly works? Why is there such a website called https://github.com/ and is it so popular? What is Git, GitHub and relationship between them? Our purpose is to answer these questions and explain you Git in more detail.
 
-Git is a **free and open source** distributed version control system designed to handle everything from small to very large projects with speed and efficiency. 
+Git is a **free and open source** distributed version control system designed to handle everything from small to very large projects with speed and efficiency as described in its website. A version control system records all the changes made to the files and enables going back and forward between these versions. It has lots of benefits which you can see below:
+* Save Time
+* Offline Working
+* Undo Mistakes
+* Track the Changes
+
+There are a lot of version control systems such as SVN, Mercurial and Git. Git is the most popular between them. According to Stack Overflow developer survey, more than 70 percent of developers use Git, making it the most-used VCS in the world.
+
+# Basic Commands
+
+Some explanation could be written for image:
+(https://marklodato.github.io/visual-git-guide/conventions.svg)
+
+# References
+
+* https://git-scm.com/docs/gittutorial
+* https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
+* https://www.javatpoint.com/git
+* https://guides.github.com/introduction/git-handbook/#basic-git
+* https://biz30.timedoctor.com/git-mecurial-and-cvs-comparison-of-svn-software/
+* https://www.git-tower.com/learn/git/ebook/en/command-line/basics/why-use-version-control/
+* https://www.atlassian.com/git/tutorials/what-is-version-control
+* https://marklodato.github.io/visual-git-guide/index-en.html
+* https://www.vogella.com/tutorials/Git/article.html
