@@ -26,6 +26,55 @@ Change user name or e-mail
 
 Initialize a local git repository in the current directory
 
+`git clone`
+
+Create copy of files in the given repository
+
+`git add`
+
+Add files to the staging area
+
+`git commit`
+
+Take a snapshot of project. It only takes files in staging area into consideration.
+
+`git status`
+
+Show the changed files
+
+`git push`
+
+Send changes to the connected repository
+
+`git pull`
+
+Take changes from connected repository
+
+`git branch`
+
+Create a new branch
+
+`git checkout`
+
+Change the current branch
+
+`git merge`
+
+Merge current branch with a different branch
+
+`git diff`
+
+View the conflicts
+
+`git log`
+
+Show commit id and information
+
+`git reset`
+
+Change current branch to another commit
+
+
 # References
 
 * https://git-scm.com/docs/gittutorial
