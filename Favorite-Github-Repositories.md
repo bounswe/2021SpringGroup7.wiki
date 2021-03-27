@@ -95,7 +95,7 @@ By: Merve Rabia Barın
 
 # [**LINUX**](https://github.com/torvalds/linux)
 
-Linux Source Code 
+Linux Source Code :penguin:
 
 By: Ramazan Bulut
 
