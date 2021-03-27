@@ -15,3 +15,41 @@ Transformers repository of huggingface is one of the most easy to use and powerf
 * There are a lot of contributors for repository, currently 789, which makes it a really powerful tool.
 
 By: Umut Kocasarı
+
+# [JODConverter](https://github.com/sbraconnier/jodconverter)
+
+This is a document converter written in Java. It uses OpenOffice or LibreOffice to convert the files.
+
+### Nice properties
+
+* The ReadMe file of the JODConverter is very well written. It has various links to help users understand more.
+* It has FAQ page in their wiki.
+* The project can be used as a dependency using Maven and Gradle.
+* It has version tags and releases.
+* The wiki is very helpful. It has a lots of installation guides for different environments.
+* It has a performance page in their wiki.
+* For the newly released versions there is a change log and a migration guide.
+
+# [Flutter](https://github.com/flutter/flutter)
+
+Flutter is a UI software development kit for creating mobile applications.
+
+### Nice properties
+
+* The ReadMe file explains some of the best futures about Flutter and has links to the important pages.
+* It has 326 labels. There is a label for very specific details. Like which customer created the issue, dependency labels etc.
+* Wiki page has 120 pages. It explains how the Flutter works and how to use Flutter to develop applications.
+* It has 9 milestones. For almost every beta release there is a milestone.
+* The wiki is very helpful. It has a lots of installation guides for different environments.
+* It has 168 branches. Some of them are hotfix branches for newly released versions. It has a dev, beta and stable branches. And candidate branches.
+* It has a lot contributors, 828 contributors.
+
+# [JavaCPP](https://github.com/bytedeco/javacpp)
+
+JavaCPP repo is a library that enables the usage of some C++ libraries in Java. The usage of C++ libraries in Java makes it a very powerful tool.
+
+### Nice properties
+
+* The ReadMe file has a long introduction. This intro simply explains how JavaCPP works. It has examples on how to use the JavaCPP library
+* The wiki page is simple and has 13 pages. It explains the basic concepts and the architecture of the project.
+* It has version tags and release notes for almost every version.
