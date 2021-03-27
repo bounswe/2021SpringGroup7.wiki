@@ -18,4 +18,6 @@
 
 ## Meeting Notes
 
+- [**Meeting Notes Template**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
+
 ## Research on Git and Github
