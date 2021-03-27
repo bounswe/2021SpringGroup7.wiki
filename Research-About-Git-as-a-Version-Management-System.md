@@ -138,3 +138,4 @@ clear staging area, rewrite working tree from specified commit
 * https://marklodato.github.io/visual-git-guide/index-en.html
 * https://www.vogella.com/tutorials/Git/article.html
 * https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
+* https://education.github.com/git-cheat-sheet-education.pdf
