@@ -2,7 +2,7 @@
 
 🏡 [**Home**](https://github.com/bounswe/2021SpringGroup7/wiki)
 
-☎️ [**Communication Plan**]()
+☎️ [**Communication Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
 
 ## Team Members
 
