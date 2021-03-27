@@ -69,7 +69,7 @@ Send changes to the connected repository
 
 Take changes from connected repository
 
-`git branch`
+`git branch` or `git branch [branch-name]`
 
 Create a new branch
 
