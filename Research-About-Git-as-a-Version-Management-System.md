@@ -15,6 +15,17 @@ There are a lot of version control systems such as SVN, Mercurial and Git. Git i
 Some explanation could be written for image:
 ![](https://marklodato.github.io/visual-git-guide/conventions.svg)
 
+
+### Commands
+
+`git config`
+
+Change user name or e-mail
+	
+`git init`
+
+Initialize a local git repository in the current directory
+
 # References
 
 * https://git-scm.com/docs/gittutorial
@@ -26,3 +37,4 @@ Some explanation could be written for image:
 * https://www.atlassian.com/git/tutorials/what-is-version-control
 * https://marklodato.github.io/visual-git-guide/index-en.html
 * https://www.vogella.com/tutorials/Git/article.html
+* https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
