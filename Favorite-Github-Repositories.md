@@ -30,6 +30,8 @@ This is a document converter written in Java. It uses OpenOffice or LibreOffice 
 * It has a performance page in their wiki.
 * For the newly released versions there is a change log and a migration guide.
 
+By: Abdulkadir Elmacı
+
 # [Flutter](https://github.com/flutter/flutter)
 
 Flutter is a UI software development kit for creating mobile applications.
@@ -44,6 +46,8 @@ Flutter is a UI software development kit for creating mobile applications.
 * It has 168 branches. Some of them are hotfix branches for newly released versions. It has a dev, beta and stable branches. And candidate branches.
 * It has a lot contributors, 828 contributors.
 
+By: Abdulkadir Elmacı
+
 # [JavaCPP](https://github.com/bytedeco/javacpp)
 
 JavaCPP repo is a library that enables the usage of some C++ libraries in Java. The usage of C++ libraries in Java makes it a very powerful tool.
@@ -53,6 +57,8 @@ JavaCPP repo is a library that enables the usage of some C++ libraries in Java. 
 * The ReadMe file has a long introduction. This intro simply explains how JavaCPP works. It has examples on how to use the JavaCPP library
 * The wiki page is simple and has 13 pages. It explains the basic concepts and the architecture of the project.
 * It has version tags and release notes for almost every version.
+
+By: Abdulkadir Elmacı
 
 # [**Beets**](https://github.com/beetbox/beets)
 
