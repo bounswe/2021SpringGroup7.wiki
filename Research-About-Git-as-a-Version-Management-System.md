@@ -101,7 +101,7 @@ Change current branch to another commit
 
 ![](https://marklodato.github.io/visual-git-guide/reset-commit.svg)
 
-# Tracking Path Changes
+### Tracking Path Changes
 
 `git rm [file]`
 
@@ -115,7 +115,7 @@ Change an existing file path and stage the move
 
 show all commit logs with indication of any paths that moved
 
-# When git sucks
+### When git sucks
 
 `git rebase [branch]`
 
@@ -125,6 +125,11 @@ apply any commits of current branch ahead of specified one
 
 clear staging area, rewrite working tree from specified commit
 
+# GitFlow
+
+GitFlow is a branching model for Git, created by Vincent Driessen. It has attracted a lot of attention because it is very well suited to collaboration and scaling the development team.
+
+![](https://www.campingcoder.com/post/20180412-git-flow.png)
 
 # References
 
@@ -139,3 +144,5 @@ clear staging area, rewrite working tree from specified commit
 * https://www.vogella.com/tutorials/Git/article.html
 * https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
 * https://education.github.com/git-cheat-sheet-education.pdf
+* https://www.campingcoder.com/
+* https://datasift.github.io/gitflow/IntroducingGitFlow.html
