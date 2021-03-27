@@ -1,1 +1,24 @@
-Önümüze ne geliyorsa onla görüşürüz farketmez
+# ☎️  Communication Plan ☎️
+
+| WHO? | WHAT? | HOW? | WHEN? | WHERE? |
+|---|---|---|---|---|
+| All Team Members | <ul><li>Reporting weekly progress of individual tasks</li><li>Determining and distributing tasks </li></ul> | Online | Wednsday Evenings | <ul><li>Google Meets</li></ul>  |
+| Available team members | <ul><li>Urgent problems</li><ul> | Online |Whenever necessary| <ul><li>Google Meets</li><li>Zoom </li></ul> |
+| All team members | <ul><li>Task progress</li><li>Issue handling updates  </li></ul> | Online| Daily| <ul><li>Slack</li><li>GitHub</li></ul> |
+| All team members | <ul><li>Short Discussions</li><li>Updates on Communication Plan   </li></ul> |Online| Any time| <ul><li>Slack</li><li>WhatsApp</li><li>E-mail</li></ul> |
+| All team members | <ul><li>File Sharing</li></ul> |Online| Any time| <ul><li>Google Drive</li></ul> |
+| All team members | <ul><li>Final review of weekly assignments </li></ul> |Online|Sundays| <ul><li>Google Meets</li><li>Slack</li></ul> |
+
+# Team Members
+
+* [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
+* [**Efe Şabanoğlu**](https://github.com/bounswe/2021SpringGroup7/wiki)
+* [**Erencan Uysal**](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)
+* [**Hamza Akyıldız**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)
+* [**İsmail Ata İnan(Communicator)**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)
+* [**Merve Rabia Barın**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
+* [**Onur Can Avcı**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
+* [**Ramazan Bulut**](https://github.com/bounswe/2021SpringGroup7/wiki)
+* [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
+
+
