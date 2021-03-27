@@ -101,6 +101,20 @@ Change current branch to another commit
 
 ![](https://marklodato.github.io/visual-git-guide/reset-commit.svg)
 
+# Tracking Path Changes
+
+`git rm [file]``
+
+Delete the file from project and stage the removal for commit
+
+`git mv [existing-path] [new-path]`
+
+Change an existing file path and stage the move
+
+`git log --stat -M`
+
+show all commit logs with indication of any paths that moved
+
 
 # References
 
