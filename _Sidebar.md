@@ -1,6 +1,7 @@
 ## Main Pages
 
 🏡 [**Home**](https://github.com/bounswe/2021SpringGroup7/wiki)
+
 ☎️ [**Communication Plan**]()
 
 ## Team Members
