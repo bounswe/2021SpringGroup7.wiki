@@ -53,3 +53,23 @@ JavaCPP repo is a library that enables the usage of some C++ libraries in Java. 
 * The ReadMe file has a long introduction. This intro simply explains how JavaCPP works. It has examples on how to use the JavaCPP library
 * The wiki page is simple and has 13 pages. It explains the basic concepts and the architecture of the project.
 * It has version tags and release notes for almost every version.
+
+# [**Beets**](https://github.com/beetbox/beets)
+
+Beets is a media management system for music lovers. It has no GUI, it is a commandline tool.
+
+### Nice Properties
+
+- It can store music and sounds in any format one likes.
+- From a given short part of a music, it can recognize its name and tell its full name.
+- For musics, it can find their lyrics, albut arts, genres or even acoustic fingerprints.
+- It can find duplicate songs and organize them in single album.
+- It obtains the metadata of musics you select from [MusicBrainz](https://musicbrainz.org).
+- With some Python knowledge, it is possible to add new extensions to this program.
+- For more interesting features, the necessary plugins and libraries are presented with links to
+  their documentation in the README file.
+- For installation, optimization, frequently encountered problems and plugins, the repository has
+  very explanatory Wiki pages.
+
+By: İsmail Ata İnan
+
