@@ -4,7 +4,7 @@ You can find some fairly well repositories below but none of them are as perfect
 
 # [Hugging Face](https://github.com/huggingface/transformers)
 
-Transformers repository of huggingface is one of the most easy to use and powerful library and it contains state of the art models in the natural language processing domain. One can find latest models in the area such as GPT-2, XLNet and RoBERTa. Curios NLP guys could try latest models and see how good they perform and can use any of them in their use cases.
+Transformers repository of huggingface is one of the most easy to use and powerful library and it contains state of the art models in the natural language processing domain. One can find latest models in the area such as GPT-2, XLNet and RoBERTa. Curios NLP guys could try latest models and see how good they perform and can use any of them in their use cases. It has 48 different models currently and number increases day by day.
 
 ### Nice properties
 
