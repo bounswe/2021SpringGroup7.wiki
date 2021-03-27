@@ -13,7 +13,7 @@ There are a lot of version control systems such as SVN, Mercurial and Git. Git i
 # Basic Commands
 
 Some explanation could be written for image:
-[](https://marklodato.github.io/visual-git-guide/conventions.svg)
+![](https://marklodato.github.io/visual-git-guide/conventions.svg)
 
 # References
 
