@@ -10,6 +10,8 @@ Git is a **free and open source** distributed version control system designed to
 
 There are a lot of version control systems such as SVN, Mercurial and Git. Git is the most popular between them. According to Stack Overflow developer survey, more than 70 percent of developers use Git, making it the most-used VCS in the world.
 
+![](https://marklodato.github.io/visual-git-guide/basic-usage.svg)
+
 # Basic Commands
 
 Some explanation could be written for image:
@@ -38,6 +40,8 @@ Add files to the staging area
 
 Take a snapshot of project. It only takes files in staging area into consideration.
 
+![](https://marklodato.github.io/visual-git-guide/commit-main.svg)
+
 `git status`
 
 Show the changed files
@@ -58,13 +62,19 @@ Create a new branch
 
 Change the current branch
 
+![](https://marklodato.github.io/visual-git-guide/checkout-files.svg)
+
 `git merge`
 
 Merge current branch with a different branch
 
+![](https://marklodato.github.io/visual-git-guide/merge-ff.svg)
+
 `git diff`
 
 View the conflicts
+
+![](https://marklodato.github.io/visual-git-guide/diff.svg)
 
 `git log`
 
@@ -73,6 +83,8 @@ Show commit id and information
 `git reset`
 
 Change current branch to another commit
+
+![](https://marklodato.github.io/visual-git-guide/reset-commit.svg)
 
 
 # References
