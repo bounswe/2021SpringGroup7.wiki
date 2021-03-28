@@ -1,5 +1,7 @@
-## About
-I am a computer engineering student at Boğaziçi University since 2017. I am also studying economics at Istanbul University Open Education Faculty since 2019. I am interested in data science and statistics. I want to do studies in the field of economics and data analysis in the future.
+## About Me
+- I am a computer engineering student at Boğaziçi University since 2017. I am also studying economics at Istanbul University Open Education Faculty since 2019. I am interested in data science and statistics. I want to do studies in the field of economics and data analysis in the future.
+- I do sport fishing in my spare times.
+- I like scale models and antique pocket watches.
 ## Skills
 - Python
 - C/C++
