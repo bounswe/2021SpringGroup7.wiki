@@ -38,7 +38,7 @@ Our plan and methods to communicate with each other can be accessed from this pa
 You can access any of our meeting notes from the below links. All meeting notes are written according to the same template and it can be accessed from here : [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
 
 - [**Meeting Notes #1 (24.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%231-(24.03.2021))
-- [**Meeting #2 (28.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%232-(28.03.21))
+- [**Meeting Notes #2 (28.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%232-(28.03.21))
 
 ## 💻 Favorite Github Repositories 💻 
 
