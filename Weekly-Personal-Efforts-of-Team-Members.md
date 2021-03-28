@@ -1,1 +1,9 @@
--
+- [**Abdulkadir Elmacı Personal Efforts**]
+- [**Efe Şabanoğlu Personal Efforts**]
+- [**Erencan Uysal Personal Efforts**]
+- [**Hamza Akyıldız Personal Efforts**]
+- [**İsmail Ata İnan Personal Efforts**]
+- [**Merve Rabia Barın Personal Efforts**]
+- [**Onur Can Avcı Personal Efforts**]
+- [**Ramazan Bulut Personal Efforts**]
+- [**Umut Kocasarı Personal Efforts**]
