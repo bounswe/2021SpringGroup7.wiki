@@ -1,6 +1,6 @@
 - [**Abdulkadir Elmacı Personal Efforts**]
 - [**Efe Şabanoğlu Personal Efforts**]
-- [**Erencan Uysal Personal Efforts**]
+- [**Erencan Uysal Personal Efforts**] (https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal-Personal-Efforts)
 - [**Hamza Akyıldız Personal Efforts**]
 - [**İsmail Ata İnan Personal Efforts**]
 - [**Merve Rabia Barın Personal Efforts**]
