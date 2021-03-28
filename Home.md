@@ -25,7 +25,7 @@ You can get to know our team members, see the details of our meetings, learn our
 - [**Ramazan Bulut**](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
 - [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
 
-## Personal Efforts
+## 💯 Personal Efforts 💯 
 
 The work done by each team member for each week can be accessed from this page : [**Weekly Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members)
 
