@@ -25,10 +25,13 @@ There are a lot of version control systems such as SVN, Mercurial and Git. Git i
 
 Git has some advantages over other VCS. Some of them are:
 * The branching and merging is easy and it is encouraged in Git. The branching and merging takes seconds. Since it is very fast we can have many branches which can be role-based(testing, development, release etc.), branches for every new feature or for just experimentation.
-* It has a staging area. Which is like a buffer that the commits can be reviewed and formatted before completing the commit. This enables staging only portions of the modified files.
-* It is distributed meaning that every user clones all of the repository not just a branch. This enables that the every user has a backup of the shared repository. 
+![](https://git-scm.com/images/about/branches.png)
 
-An image for distributed versioning system:\
+* It has a staging area. Which is like a buffer that the commits can be reviewed and formatted before completing the commit. This enables staging only portions of the modified files.
+
+![](https://git-scm.com/book/en/v2/images/areas.png)
+
+* It is distributed meaning that every user clones all of the repository not just a branch. This enables that the every user has a backup of the shared repository. An image for distributed versioning system:\
 ![](https://git-scm.com/book/en/v2/images/distributed.png)
 
 # Setup
@@ -160,6 +163,7 @@ GitFlow is a branching model for Git, created by Vincent Driessen. It has attrac
 * https://git-scm.com/about/branching-and-merging
 * https://git-scm.com/about/staging-area
 * https://git-scm.com/about/distributed
+* https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 * https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
 * https://www.javatpoint.com/git
 * https://guides.github.com/introduction/git-handbook/#basic-git
