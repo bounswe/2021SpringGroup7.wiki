@@ -1,10 +1,11 @@
 ## Me
 Hi, I am a Computer Engineering student at Bogazici University. I am interested in web development and artificial intelligence. I am currently work on a project at Sabancı University where I implement *path finding* algorithms for *multi-agent systems*. In my spare time, I like disturbing my cats' sleep :cat2: :zzz: ! 
 
-## Skills
+## Skills & Tools
 - Python
 - C/C++
-- Algorithms
+- OOP
+- Pandas
 
 ## Experience
 - I had worked in Cimri.com as a Backend Development Intern for half and a month and implemented a price chart analysis for top-selling products. I had experience with Scala as programming language, Kafka as a distributed messaging system and Cassandra as NoSQL.
