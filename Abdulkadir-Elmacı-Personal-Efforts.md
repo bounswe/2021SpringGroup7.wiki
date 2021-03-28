@@ -10,15 +10,15 @@
 > Duration: 30 minutes\
 > Type of work: Research
 
-> Task: Researching about Git and summarizing the research to wiki \
+> Task: Researched about Git and summarized the research to wiki \
 > Duration: 2 hours\
 > Type of work: Research
 
-> Task: Researching about some of my favourite repositories. Taking a look at their wiki, readme and issues.\
+> Task: Researched about some of my favourite repositories. Took a look at their wiki, readme and issues.\
 > Duration: 1 hour\
 > Type of work: Research
 
-> Task: A meeting to review the week and finalizing our work for the week\
+> Task: Attended the meeting to review the week and finalized our work for the week\
 > Duration: 1 hour\
 > Type of work: Meeting
 
