@@ -12,4 +12,4 @@ Hi, I am a Computer Engineering student at Bogazici University. I am interested 
 
 ## Contact :email:
 - merverabiabarin@gmail.com
-- [LinkedIn](www.linkedin.com/in/merve-rabia-barın)
+- [LinkedIn](https://www.linkedin.com/in/merve-rabia-bar%C4%B1n/)
