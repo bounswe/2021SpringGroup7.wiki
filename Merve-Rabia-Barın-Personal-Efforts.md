@@ -1,6 +1,6 @@
 Hi, you can find my contribution to our project in this page.
 ## Weeks
-- [1st Week (23.03.2021 - 30.03.2021)]()
+- [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -24,11 +24,16 @@ Searched for some Github repos with well written Wiki pages on Quora. I encounte
 > Duration: 30 min\
 > Type of work: Research
 
-> Task: Attending second meeting to report our progress on assignments \
+> Task: Creating a personal wiki page & adding personal info \
+Put a short introduction paragraph, some of my skills, my internship experiences and contact information. \
+> Duration: 30 min\
+> Type of work: Documentation
+
+> Task: Attending second meeting to discuss team's progress on tasks \
 > Duration: 1 hr\
 > Type of work: Meeting
 
-> Task: I wrote my personal effort to keep track of what I am doing.\
+> Task: Reporting personal effort for the first week\
 > Duration: 30 minutes\
 > Type of work: Documentation
 
@@ -40,6 +45,8 @@ Searched for some Github repos with well written Wiki pages on Quora. I encounte
 ##### Research Links
 
 * [D3](https://github.com/d3/d3)
+* https://www.youtube.com/watch?v=SWYqp7iY_Tc
+* https://git-scm.com/book/en/v2
 
 
 
