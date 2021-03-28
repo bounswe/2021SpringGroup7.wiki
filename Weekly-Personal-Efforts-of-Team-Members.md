@@ -6,4 +6,4 @@
 - [**Merve Rabia Barın Personal Efforts**]
 - [**Onur Can Avcı Personal Efforts**]
 - [**Ramazan Bulut Personal Efforts**]
-- [**Umut Kocasarı Personal Efforts**]
+- [**Umut Kocasarı Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasar%C4%B1-Personal-Efforts)
