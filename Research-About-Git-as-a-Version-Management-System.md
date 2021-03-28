@@ -24,7 +24,7 @@ There are a lot of version control systems such as SVN, Mercurial and Git. Git i
 ### Advantages To Other VCS
 
 Git has some advantages over other VCS. Some of them are:
-* The branching and merging is easy and it is encouraged in Git. The branching and merging takes seconds. Since it is very fast we can have many branches which can be role-based(testing, development, release etc.), branches for every new feature or for just experimentation.
+* The branching and merging is easy and it is encouraged in Git. The branching and merging takes seconds. Since it is very fast we can have many branches which can be role-based(testing, development, release etc.), branches for every new feature or for just experimentation.\
 ![](https://git-scm.com/images/about/branches.png)
 
 * It has a staging area. Which is like a buffer that the commits can be reviewed and formatted before completing the commit. This enables staging only portions of the modified files.
