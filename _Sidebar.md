@@ -4,6 +4,8 @@
 
 ☎️ [**Communication Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
 
+💯 [**Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members)
+
 ## Team Members
 
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
