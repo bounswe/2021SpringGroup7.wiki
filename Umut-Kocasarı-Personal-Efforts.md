@@ -32,4 +32,29 @@
 > Duration: 30 minutes\
 > Type of work: Documentation
 
+##### Issues
+
+* [Studying Git](https://github.com/bounswe/2021SpringGroup7/issues/9)
+* [Summarizing Github Repository Research](https://github.com/bounswe/2021SpringGroup7/issues/7)
+* [Creating Communication Plan](https://github.com/bounswe/2021SpringGroup7/issues/11)
+* [Creating Slack](https://github.com/bounswe/2021SpringGroup7/issues/2)
+* [Studying Git](https://github.com/bounswe/2021SpringGroup7/issues/9)
+
+
+##### Research Links
+
+* [Hugging Face](https://github.com/huggingface/transformers)
+* https://git-scm.com/docs/gittutorial
+* https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
+* https://www.javatpoint.com/git
+* https://guides.github.com/introduction/git-handbook/#basic-git
+* https://biz30.timedoctor.com/git-mecurial-and-cvs-comparison-of-svn-software/
+* https://www.git-tower.com/learn/git/ebook/en/command-line/basics/why-use-version-control/
+* https://www.atlassian.com/git/tutorials/what-is-version-control
+* https://marklodato.github.io/visual-git-guide/index-en.html
+* https://www.vogella.com/tutorials/Git/article.html
+* https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
+
+
+
 
