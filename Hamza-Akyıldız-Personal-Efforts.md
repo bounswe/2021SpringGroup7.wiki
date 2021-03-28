@@ -1,7 +1,8 @@
 Hi, you can find my contribution to our project in this page.
 ## Weeks
-Week 1 (23.03.2021 - 30.03.2021)
+- [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-1-23032021---30032021)
 
+### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
 
@@ -29,13 +30,15 @@ Week 1 (23.03.2021 - 30.03.2021)
 > Duration: 1 hr\
 > Type of work: Meeting
 
-> Task: Reporting personal effort for the first week\
+> Task: Writing personal effort for this week\
 > Duration: 20 minutes\
 > Type of work: Documentation
 
 ##### Issues
 
 ##### Research Links
-
+* [DeepFaceLab](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories#deepfacelab)
+* [Git](https://guides.github.com/introduction/git-handbook/)
+* [Markdown](https://guides.github.com/features/mastering-markdown/)
 
 
