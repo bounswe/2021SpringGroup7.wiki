@@ -7,8 +7,8 @@ I am a computer engineering student at Boğaziçi University since 2017. I am al
 - SQL
 - Adobe Illustrator/Photoshop
 ## Experience
-*I worked as software engineering intern for 1 month at Atiker Yazılım, a company working in the field of ERP software. I was working in R&D department and I gained experience in SQL.
-*I took part in a project group named "Puuratech" where we worked on image processing and signaling.
+- I worked as software engineering intern for 1 month at Atiker Yazılım, a company working in the field of ERP software. I was working in R&D department and I gained experience in SQL.
+- I took part in a project group named "Puuratech" where we worked on image processing and signaling.
 ## Contact
 * uysalcmpe@gmail.com
 * [Github](https://github.com/erencanuysal)
