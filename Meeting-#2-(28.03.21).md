@@ -30,7 +30,7 @@
     - Decided to handle common task issues with check boxes instead of assigning all members to that issue. There is an [example](https://github.com/bounswe/2021SpringGroup7/issues/12).
     - Decided to set deadlines to issues by adding them to a milestone.
 - **Personal Effort Tracking:**
-    - Discussed how we integrate personal efforts to our wiki page, decided to create seperate effort pages and link all of them in [Personal Efforts page](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members).
+    - Discussed how we'll integrate personal efforts to our wiki page, decided to create seperate effort pages and link all of them in [Personal Efforts page](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members).
 
 ## :pencil: Actions
 |  #  | Person | Action | Deadline |
