@@ -39,3 +39,4 @@
 * https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 * https://www.atlassian.com/git/tutorials/what-is-version-control
 * https://git-scm.com/about
+* https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
