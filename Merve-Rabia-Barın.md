@@ -8,7 +8,7 @@ Hi, I am a Computer Engineering student at Bogazici University. I am interested 
 - Pandas
 
 ## Experience
-- I had worked in Cimri.com as a Backend Development Intern for half and a month and implemented a price chart analysis for top-selling products. I had experience with Scala as programming language, Kafka as a distributed messaging system and Cassandra as NoSQL.
+- I had worked in Cimri.com as a Backend Development Intern for half and a month and implemented a price chart analysis for top-selling products. I had experience with Scala, Kafka and Cassandra.
 - I am recently involved in a project as an intern at Sabancı University developing a warehouse model for AI-supported multi-robot systems. My current task is implementing and reporting multi source multi sink path finding algorithms.
 
 ## Contact :email:
