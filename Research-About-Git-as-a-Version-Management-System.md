@@ -2,9 +2,7 @@
 
 Version management system is a practice to track and manage the changes in a set of files. This might be any type of file. If any mistake is made, the older version of the file can be brought back by just simply reverting it.
 
-An example of a simple version management system is copying files to another directory. But you can easily make errors by copying the wrong files or copying them to wrong directory etc. To avoid these errors and to make our life much simpler there are some softwares that version the files, version control systems. This helps the programmer to keep track of the files in a simple manner.
-
-Some of the version control systems are: Git, Mercurial, Apache Subversion... Our main focus will be on Git.
+An example of a simple version management system is copying files to another directory. But you can easily make errors by copying the wrong files or copying them to wrong directory etc. To avoid these errors and to make our life much simpler there are some softwares that version the files, version control systems. This helps the user to keep track of the files in a simple manner.
 
 # Git : A Version Management System
 
