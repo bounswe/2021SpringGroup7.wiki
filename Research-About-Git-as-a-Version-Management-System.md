@@ -4,6 +4,9 @@ Version management system is a practice to track and manage the changes in a set
 
 An example of a simple version management system is copying files to another directory. But you can easily make errors by copying the wrong files or copying them to wrong directory etc. To avoid these errors and to make our life much simpler there are some softwares that version the files, version control systems. This helps the user to keep track of the files in a simple manner.
 
+An image for local versioning system:\
+![](https://git-scm.com/book/en/v2/images/local.png)
+
 # Git : A Version Management System
 
 Most of us have heard GitHub before but do we know how it exactly works? Why is there such a website called https://github.com/ and is it so popular? What is Git, GitHub and relationship between them? Our purpose is to answer these questions and explain you Git in more detail.
@@ -25,6 +28,9 @@ Git has some advantages over other VCS. Some of them are:
 * It has a staging area. Which is like a buffer that the commits can be reviewed and formatted before completing the commit. This enables staging only portions of the modified files.
 * It is distributed meaning that every user clones all of the repository not just a branch. This enables that the every user has a backup of the shared repository. 
 
+An image for distributed versioning system:\
+![](https://git-scm.com/book/en/v2/images/distributed.png)
+
 # Setup
 Configuring user information used across all local repositories
 
@@ -42,9 +48,12 @@ set automatic command line coloring for Git for easy reviewing
 
 # Basic Commands
 
-Some explanation could be written for image:
+The below image is am example of the Git system. It has bunch of commits and two branches(main and stable). Main is currently being used, _HEAD_. Also it has a staging part. It is also will be used as a reference for the other graphs:
 ![](https://marklodato.github.io/visual-git-guide/conventions.svg)
 
+* Green is for commits
+* Orange is for the branches pointing to a commit
+* Current branch is specified with _HEAD_
 
 ### Commands
 
