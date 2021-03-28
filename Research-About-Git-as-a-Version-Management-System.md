@@ -1,3 +1,11 @@
+# What Is A Version Management System
+
+Version management system is a practice to track and manage the changes in a set of files. This might be any type of file. If any mistake is made, the older version of the file can be brought back by just simply reverting it.
+
+An example of a simple version management system is copying files to another directory. But you can easily make errors by copying the wrong files or copying them to wrong directory etc. To avoid these errors and to make our life much simpler there are some softwares that version the files, version control systems. This helps the programmer to keep track of the files in a simple manner.
+
+Some of the version control systems are: Git, Mercurial, Apache Subversion... Our main focus will be on Git.
+
 # Git : A Version Management System
 
 Most of us have heard GitHub before but do we know how it exactly works? Why is there such a website called https://github.com/ and is it so popular? What is Git, GitHub and relationship between them? Our purpose is to answer these questions and explain you Git in more detail.
@@ -134,6 +142,7 @@ GitFlow is a branching model for Git, created by Vincent Driessen. It has attrac
 # References
 
 * https://git-scm.com/docs/gittutorial
+* https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 * https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/
 * https://www.javatpoint.com/git
 * https://guides.github.com/introduction/git-handbook/#basic-git
