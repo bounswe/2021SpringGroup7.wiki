@@ -34,7 +34,7 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 > Type of work: Meeting
 
 > Task: Reporting personal effort for the first week\
-> Duration: 30 minutes\
+> Duration: 30 min\
 > Type of work: Documentation
 
 ##### Issues
