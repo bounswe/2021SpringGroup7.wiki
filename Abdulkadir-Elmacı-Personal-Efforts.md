@@ -26,6 +26,10 @@
 > Duration: 30 minutes\
 > Type of work: Documentation
 
+> Task: Watched [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)\
+> Duration: 1.5 hours\
+> Type of work: Research
+
 ##### Issues
 
 * [Meeting Notes #1](https://github.com/bounswe/2021SpringGroup7/issues/5)
@@ -40,3 +44,4 @@
 * https://www.atlassian.com/git/tutorials/what-is-version-control
 * https://git-scm.com/about
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+* https://youtu.be/1ffBJ4sVUb4
