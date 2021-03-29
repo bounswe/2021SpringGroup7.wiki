@@ -1,1 +1,64 @@
-Hi
+## Week 1 (23.03.2021 - 30.03.2021)
+
+> Task: First meeting. We met each other and started to distribution of tasks.\
+> Duration: 2 hours in 24.03.2021\
+> Type of work: Meeting
+
+> Task: Examine other repositories of previous years' groups. We examine [2020's group 7 repository](https://github.com/bounswe/bounswe2020group7.wiki.git) together.\
+> Duration: 30 minutes in 24.03.2021\
+> Type of work: Research
+
+> Task: Create issues which are assigned to me and labeled them.\
+> Duration: 10 minutes in 24.03.2021\
+> Type of work: Documentation
+
+>Task : Created my [personal Wiki page](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal) which contains general information about me.
+>Duration : 30 minutes in 24.03.2021\
+>Type : Documentation
+
+> Task: Learning how to use git and benefits of using it. I used the tutorial that [given](https://www.youtube.com/watch?v=1ffBJ4sVUb4) in assignment description. However it was too detailed, so I used a simpler [guide](https://git-scm.com/docs/gittutorial) too.\
+> Duration: 2 hours in 25.03.2021\
+> Type of work: Research
+
+> Task: Customized [README.md](https://github.com/bounswe/2021SpringGroup7/blob/master/README.md). It was my duty in group. I tried to make it simple for the sake of clearence.\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+> Task: Finding good repositories. I searched it from web and use recommended repositories. \
+> Duration: 2 hours\
+> Type of work: Research 
+
+> Task: Writing my [favorite repository](https://github.com/danistefanovic/build-your-own-x) to [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories) page. I also noted features that I liked.\
+> Duration: 30 minutes in 28.03.2021\
+> Type of work: Repository
+
+> Task: Another meeting to catch up and see what has been done. We tried to close all issues and finish this week's jobs.\
+> Duration: 1 hour in 28.03.2021\
+> Type of work: Meeting
+
+> Task: Writing personal effort of this week.\
+> Duration: 1 hour in 29.03.2021\
+> Type of work: Documentation
+
+
+##### References
+
+* https://github.com/danistefanovic/build-your-own-x
+* https://git-scm.com/docs/gittutorial
+* https://www.youtube.com/watch?v=1ffBJ4sVUb4
+* https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/
+* https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal
+* https://github.com/bounswe/bounswe2020group7.wiki.git
+
+##### Issues Worked On
+
+- [Examine previous years' groups pages](https://github.com/bounswe/2021SpringGroup7/issues/6)
+- [Creating Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12)
+- [Create README](https://github.com/bounswe/2021SpringGroup7/issues/4)
+- [Studying Git](https://github.com/bounswe/2021SpringGroup7/issues/9)
+- [Summarizing Github Repository Research](https://github.com/bounswe/2021SpringGroup7/issues/7)
+- [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
+
+
+
+
