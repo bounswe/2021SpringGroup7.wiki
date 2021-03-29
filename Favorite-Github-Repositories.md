@@ -109,6 +109,13 @@ By: Erencan Uysal
 
 Linux Source Code :penguin:
 
+### Nice properties
+
+- It is free and open-source.
+- It is Unix-Like (so useful for working with other Unix-Like systems). 
+- Examining this repo could be very useful for comprehending theoretical information of CMPE 322 Course.
+
+
 By: Ramazan Bulut
 
 # [DeepFaceLab](https://github.com/iperov/DeepFaceLab)
