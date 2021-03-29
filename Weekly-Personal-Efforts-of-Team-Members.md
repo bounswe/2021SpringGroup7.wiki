@@ -4,6 +4,6 @@
 - [**Hamza Akyıldız Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts)
 - [**İsmail Ata İnan Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan-Personal-Efforts)
 - [**Merve Rabia Barın Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts)
-- [**Onur Can Avcı Personal Efforts**]
+- [**Onur Can Avcı Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts)
 - [**Ramazan Bulut Personal Efforts**]
 - [**Umut Kocasarı Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasar%C4%B1-Personal-Efforts)
