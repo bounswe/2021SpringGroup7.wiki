@@ -35,5 +35,5 @@ On this page, I write about the efforts I have made for our project.
 ## Issues
 I checked and turned off personal wiki pages and personal efforts pages, which are issues of common tasks that everyone should create for themselves. \
 [Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12) \
-[Personal Efforts Pages](https://github.com/bounswe/2021SpringGroup7/issues/18)
+[Personal Effort Pages](https://github.com/bounswe/2021SpringGroup7/issues/18)
 
