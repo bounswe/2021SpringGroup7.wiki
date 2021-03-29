@@ -1,1 +1,49 @@
 ## Week 1 (23.03.2021 - 29.03.2021)
+
+> Task : Attended our first group meeting on 24th of March to get to know each other and sharing this week's assignment tasks\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Labeled the issues that were directly assigned to me : [Wiki home issue](https://github.com/bounswe/2021SpringGroup7/issues/16), [Wiki sidebar issue](https://github.com/bounswe/2021SpringGroup7/issues/15) and [Wiki footer issue](https://github.com/bounswe/2021SpringGroup7/issues/13)\
+> Duration : 10 minutes
+> Type : Issuing
+
+> Task : Did a research about Git in general and studied the concepts and commands\
+> Duration : 1.5 hours\
+> Type : Research\
+> References :
+> - https://www.youtube.com/watch?v=1ffBJ4sVUb4&t=1s
+> - https://git-scm.com/docs/gittutorial
+> - https://www.javatpoint.com/git
+
+> Task : Looked at various famous repositories on Github to select one and documented on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories). I wrote about [Beets](https://github.com/beetbox/beets).\
+> Duration : 30 minutes\
+> Type : Research and Documentation\
+> References :
+> - https://github.com/beetbox/beets
+
+> Task : Created and customized my personal Wiki page that can be accessed [here](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)\
+> Duration : 30 minutes\
+> Type : Documentation
+
+> Task : Created and customized the [Wiki home page](https://github.com/bounswe/2021SpringGroup7/wiki), Wiki sidebar and Wiki footer. I could not generate link for sidebar and footer but they can be seen from any page page of our Wiki.\
+> Duration : 1.5 hours\
+> Type : Documentation
+
+> Task : Attended our second group meeting on March of 28th to review our whole work and discussed how can we improve the weak parts of our repository. We decided to gather personal effort page links in [this page](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members).\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Task : Opened [Upload Meeting #2 Notes issue](https://github.com/bounswe/2021SpringGroup7/issues/19) and [Open Personal Effort Pages and Write Efforts Done in This Week issue](https://github.com/bounswe/2021SpringGroup7/issues/18)\
+> Duration : 10 minutes\
+> Type : Issuing
+
+### Issues Worked On
+
+- [Examine previous years' groups pages](https://github.com/bounswe/2021SpringGroup7/issues/6)
+- [Creating Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12)
+- [Create Wiki Footer](https://github.com/bounswe/2021SpringGroup7/issues/13)
+- [Create Wiki Sidebar](https://github.com/bounswe/2021SpringGroup7/issues/14)
+- [Create Wiki Home page](https://github.com/bounswe/2021SpringGroup7/issues/16)
+- [Summarizing Github Repository Research](https://github.com/bounswe/2021SpringGroup7/issues/7)
+- [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
