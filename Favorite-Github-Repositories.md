@@ -123,3 +123,45 @@ DeepFaceLab is an open-source system that aims to edit heads and faces.
 - It can be used to manipulate speeches
 
 By: Hamza Akyıldız
+
+# [React](https://github.com/facebook/react/)
+
+React is a JavaScript library for building user interfaces.
+
+### Nice properties
+
+  1.  It facilitates the overall process of writing components
+  2.  It boosts productivity and facilitates further maintenance
+  3.  It ensures faster rendering
+  4.  It guarantees stable code
+  5.  It is SEO friendly
+  6.  It comes with a helpful developer toolset
+  7.  There is React Native for mobile app development
+  8.  It is focused and easy-to-learn
+  9.  It is backed by a strong community
+  10. It is used by both Fortune 500 companies and innovative startups
+
+By: Onur Can AVCI
+
+# [React-Native](https://github.com/facebook/react-native)
+
+Facebook engineers created React Native in 2015. It allows you to accelerate the process of creating mobile applications and reduce the costs of their production. It’s a framework that helps to create cross-platform applications for Android and iOS platforms.
+
+### Pros of React Native
+
+  1.  It speeds up the app development process
+  2.  Lower cost of app development
+  3.  It ensures stable growth of the app
+  4.  It has a rich ecosystem
+  5.  It can integrate with the native application
+  6.  It’s supported by external tools
+
+### Cons of React Native
+
+  1.  It’s not a native solution
+  2.  Hard to debug
+  3.  It doesn’t speed up the testing process
+  4. Testing is more challenging
+  5.  It’s harder to build a cross-platform team
+
+By: Onur Can AVCI
