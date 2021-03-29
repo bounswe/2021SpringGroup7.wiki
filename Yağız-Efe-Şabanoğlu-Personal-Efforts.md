@@ -1,0 +1,39 @@
+On this page, I write about the efforts I have made for our project.
+
+# Weeks
+
+## Week 1 (23.03.2021 - 30.03.2021)
+
+#### Efforts
+
+##### 24.03.2021
+> Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%231-(24.03.2021))  \
+> Details: We met for the first time as member in the group and everyone introduced themselves, and we have planned on this week's missions. \
+> Duration: 2 hours
+
+##### 25.03.2021
+> Task: Discovering GitHub repositories and looking for the repository about some topic I love. \
+> Details: In order to understand the repository logic, I examined the repository of .net core, which is the language I am currently interested in. I got an idea of both the language and the repository structure.\
+> Duration: 1 hours
+> ##### References: https://github.com/dotnet/core
+
+##### 28.03.2021
+> Task: [Weekly review meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%232-(28.03.21)) \
+> Details: We held another short meeting to see our progress and discuss our mistakes.\
+> Duration: 1 hr
+
+> Task: Creating and editing [my personal wiki page](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu)  \
+> Type of work: I prepared a page describing myself in detail so that anyone who will examine the project can get to know me.\
+> Duration: 40 min\
+
+##### 29.03.2021
+
+> Task: Writing personal effort for this week\
+> Details: I wrote about the work I did on the project this week.\
+> Duration: 30 minutes
+
+## Issues
+I checked and turned off personal wiki pages and personal efforts pages, which are issues of common tasks that everyone should create for themselves. \
+[Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12) \
+[Personal Efforts Pages](https://github.com/bounswe/2021SpringGroup7/issues/18)
+
