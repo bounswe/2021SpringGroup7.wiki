@@ -21,11 +21,11 @@
 > Type of work: Research
 
 > Task: Customized [README.md](https://github.com/bounswe/2021SpringGroup7/blob/master/README.md). It was my duty in group. I tried to make it simple for the sake of clearence.\
-> Duration: 30 minutes\
+> Duration: 30 minutes in 27.03.2021\
 > Type of work: Documentation
 
 > Task: Finding good repositories. I searched it from web and use recommended repositories. \
-> Duration: 2 hours\
+> Duration: 2 hours in 27.03.2021\
 > Type of work: Research 
 
 > Task: Writing my [favorite repository](https://github.com/danistefanovic/build-your-own-x) to [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories) page. I also noted features that I liked.\
