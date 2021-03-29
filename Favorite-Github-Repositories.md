@@ -100,7 +100,7 @@ Build Your Own X is actually a library which contains tutorials about creating s
 
 - It contains hundreds of good DIY tutorials in software area
 - It is realy well organized. You can easily find what you are looking for.
-- It has one bid README page and all the content is here. There is nothing to confuse you.
+- It has one big README page and all the content is here. There is nothing to confuse you.
 - Issues and Requests parts in this repository have mostly been used to recommend new tutorials. In this way, a larger library is formed with the addition of different people.
 
 By: Erencan Uysal
