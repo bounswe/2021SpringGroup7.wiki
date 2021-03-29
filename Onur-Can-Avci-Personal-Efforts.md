@@ -61,3 +61,4 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 * https://www.thedroidsonroids.com/blog/react-native-pros-and-cons
 * https://da-14.com/blog/its-high-time-reactjs-ten-reasons-give-it-try
 * https://slack.github.com
+* https://guides.github.com/features/mastering-markdown/
