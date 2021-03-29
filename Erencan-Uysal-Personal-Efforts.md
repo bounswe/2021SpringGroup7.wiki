@@ -56,7 +56,6 @@
 - [Examine previous years' groups pages](https://github.com/bounswe/2021SpringGroup7/issues/6)
 - [Creating Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12)
 - [Create README](https://github.com/bounswe/2021SpringGroup7/issues/4)
-- [Studying Git](https://github.com/bounswe/2021SpringGroup7/issues/9)
 - [Summarizing Github Repository Research](https://github.com/bounswe/2021SpringGroup7/issues/7)
 - [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
 
