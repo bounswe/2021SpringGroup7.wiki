@@ -12,7 +12,7 @@
 > Duration: 10 minutes in 24.03.2021\
 > Type of work: Documentation
 
->Task : Created my [personal Wiki page](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal) which contains general information about me.
+>Task : Created my [personal Wiki page](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal) which contains general information about me.\
 >Duration : 30 minutes in 24.03.2021\
 >Type : Documentation
 
