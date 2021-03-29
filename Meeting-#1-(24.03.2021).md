@@ -41,7 +41,7 @@
 - **Documentation:**
   - Discussed Wiki page structure and contents including Home page and the custom sidebar. Also decided to create our personal wiki pages to provide personal interests, background information vs.
   - Decided to create a [template for Meeting Notes](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template) to ensure consistency between different weeks' notes.
-  - Discussed `README.md` content, decided to link our personal wiki pages and put our photos to introduce the team in a better way.
+  - Discussed `README.md` content, decided to link our personal wiki pages to introduce the team in a better way.
 - **Issues:**
   - Discussed some custom label ideas for issues, decided to add new labels as we proceed.
   - Decided to assign and follow each action on [issues](https://github.com/bounswe/2021SpringGroup7/issues), opened issues for our first assignments.
