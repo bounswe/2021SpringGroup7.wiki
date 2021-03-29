@@ -16,7 +16,7 @@
 >Duration : 30 minutes in 24.03.2021\
 >Type : Documentation
 
-> Task: Learning how to use git and benefits of using it. I used the tutorial that [given](https://www.youtube.com/watch?v=1ffBJ4sVUb4) in assignment description. However it was too detailed, so I used a simpler [guide](https://git-scm.com/docs/gittutorial) too.\
+> Task: Learning how to use git and benefits of using it. I used the tutorial that [given](https://www.youtube.com/watch?v=1ffBJ4sVUb4) in assignment description. However it was too detailed, so I used a simpler [guide](https://git-scm.com/docs/gittutorial) too. Our groups Research About Git as a Version Management System [page](https://github.com/bounswe/2021SpringGroup7/wiki/Research-About-Git-as-a-Version-Management-System) is also really good, simple and explanatory page about github. Thanks to those who contributed. \
 > Duration: 2 hours in 25.03.2021\
 > Type of work: Research
 
@@ -49,6 +49,7 @@
 * https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/
 * https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal
 * https://github.com/bounswe/bounswe2020group7.wiki.git
+* https://github.com/bounswe/2021SpringGroup7/wiki/Research-About-Git-as-a-Version-Management-System
 
 ##### Issues Worked On
 
