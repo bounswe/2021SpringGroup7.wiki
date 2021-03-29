@@ -47,7 +47,6 @@
 * https://git-scm.com/docs/gittutorial
 * https://www.youtube.com/watch?v=1ffBJ4sVUb4
 * https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/
-* https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal
 * https://github.com/bounswe/bounswe2020group7.wiki.git
 * https://github.com/bounswe/2021SpringGroup7/wiki/Research-About-Git-as-a-Version-Management-System
 
