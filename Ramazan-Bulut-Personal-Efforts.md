@@ -1,0 +1,50 @@
+Hi, these are my personal efforts week by week
+## Weeks
+- [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
+
+### Week 1 (23.03.2021 - 30.03.2021)
+
+#### Efforts
+
+>  Task: Attending meeting & planning & exchanging of ideas\
+>  Duration: 2 hrs\
+>  Type of work: Meeting
+
+>  Task: Gathering information about Git (basic commands, setup, and so on)\
+>  Duration: 2 hrs\
+>  Type of work: Research
+
+>  Task: Creating and editing a wiki page about Git (mentioned above) (basic commands, setup, and so on)\
+>  Duration: 1 hr\
+>  Type of work: Wiki
+
+>  Task: Sharing favorite Github repository to Wiki with other people\ 
+>  Duration: 30 min\
+>  Type of work: Research, Wiki
+
+>  Task: Creating a personal Wiki page\
+>  Duration: 30 min\
+>  Type of work: Documentation, Wiki
+
+>  Task: Attending second meeting to discuss team's progress on tasks\
+>  Duration: 1 hr\
+>  Type of work: Meeting
+
+>  Task: Preparing personal effort wiki page and document for moodle submission\
+>  Duration: 30 min\
+>  Type of work: Documentation, Wiki
+
+#### Research Links
+- *Favorite Repo*
+    - https://github.com/torvalds/linux
+    - https://www.linux.org/
+- *Git & Github*  
+    - https://datasift.github.io/gitflow/IntroducingGitFlow.html
+    - https://education.github.com/git-cheat-sheet-education.pdf
+    - https://www.campingcoder.com/
+    - https://www.atlassian.com/git/tutorials/what-is-version-control
+
+
+
+
+
