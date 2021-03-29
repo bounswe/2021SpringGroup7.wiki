@@ -1,5 +1,5 @@
 - [**Abdulkadir Elmacı Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı-Personal-Efforts)
-- [**Efe Şabanoğlu Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu-Personal-Efforts)
+- [**Yağız Efe Şabanoğlu Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu-Personal-Efforts)
 - [**Erencan Uysal Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal-Personal-Efforts)
 - [**Hamza Akyıldız Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts)
 - [**İsmail Ata İnan Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan-Personal-Efforts)
