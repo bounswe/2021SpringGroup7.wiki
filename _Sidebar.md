@@ -6,6 +6,10 @@
 
 💯 [**Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members)
 
+## About Our Project
+
+- [**Requirements**](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements)
+
 ## Team Members
 
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
