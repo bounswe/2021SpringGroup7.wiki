@@ -4,6 +4,6 @@ Glossary
 
 1.1 User Requirements
 
-1.2 System Reuqirements
+1.2 System Requirements
 
 2. Nonfunctional Requirements
