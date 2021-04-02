@@ -1,7 +1,5 @@
 Glossary
 
-
-
 Buradan itibaren bütün cümleler shall ve should kullanılarak kurulmuş
 1. Functional Requirements
 
