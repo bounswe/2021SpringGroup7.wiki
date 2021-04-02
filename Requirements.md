@@ -1,6 +1,6 @@
 Glossary
 
-Buradan itibaren bütün cümleler shall ve should kullanılarak kurulmuş
+Glossaryden sonra bütün cümleler shall ve should kullanılarak kurulmuş
 1. Functional Requirements
 
 1.1 User Requirements
