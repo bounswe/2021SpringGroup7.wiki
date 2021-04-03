@@ -27,6 +27,7 @@
 - [**Meeting Notes Template**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
 - [**Meeting #1 (24.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%231-(24.03.2021))
 - [**Meeting #2 (28.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%232-(28.03.21))
+- [**Meeting #3 (02.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021))
 
 ## Research on Git and Github
 
