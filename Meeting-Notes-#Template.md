@@ -2,10 +2,10 @@
 
 ||||
 |:-: |   :-:     |:-:       |
-| :calendar: | **Date** | <month> <day>, 21 |
-| :clock9:   | **Time** | <start time> - <the end time> |
-| :round_pushpin: | **Location** | <channel> |
-| :dart: | **Purpose** | <topic of the weekly assignment> |
+| :calendar: | **Date** | <month>... <day>, ...<year> |
+| :clock9:   | **Time** | <start time>.. - ..<the end time> |
+| :round_pushpin: | **Location** | <channel>... |
+| :dart: | **Purpose** | <topic of the weekly assignment>... |
 
 ## :heavy_check_mark: Attendees
 - [ ] [Abdulkadir Elmacı](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
