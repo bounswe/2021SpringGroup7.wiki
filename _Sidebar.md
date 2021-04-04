@@ -9,6 +9,7 @@
 ## About Our Project
 
 - [**Requirements**](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements)
+- [**Questions**](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
 
 ## Team Members
 
