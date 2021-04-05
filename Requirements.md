@@ -53,14 +53,14 @@
     - **1.2.5.10** Users shall be able to reply comments made by other users.
 
 - ### **1.3 Admin Requirements**
-- **1.3.1** Admins shall be able to do anything users can do.
-- **1.3.2** Admins shall be able to ban any account in the application permanently.
-- **1.3.3** Admins shall be able to delete any of the these :
-    - posts
-    - comments
-    - captions
-    - tags
-    - places
+    - **1.3.1** Admins shall be able to do anything users can do.
+    - **1.3.2** Admins shall be able to ban any account in the application permanently.
+    - **1.3.3** Admins shall be able to delete any of the these :
+        - posts
+        - comments
+        - captions
+        - tags
+        - places
 
 ### **1.4 System Requirements**
 - **1.4.1** System shall require e-mail confirmation after sign-up.
@@ -71,7 +71,7 @@
     - **1.4.2.2** The password shall consist of Latin alphabet and numbers.
     - **1.4.2.3** The username shall consist of Latin alphabet and numbers.
          
-- **1.4.3**Recommendation
+- **1.4.3** Recommendation
     - **1.4.3.1** The system should recommend posts and places to users according to their activity on the system and their current locations.
 
 - **1.4.4** Notifications
