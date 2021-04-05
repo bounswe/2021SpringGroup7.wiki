@@ -30,3 +30,7 @@
 28. Could users take photos in the app and directly upload that image?
 29. How much detailed date is wanted from the user? Is it enough to enter the year, month and day? Or do they have to enter also hour and minute information?
 30. Does the system have categories for images such as landscape, building, etc.?
+31. Does the system have classification for the photos which are taken in the same place but from different angles? 
+32. How detailed the location should be? e.g. South Campus have lots of different places inside but someone can have story about the South Campus itself.
+33. Should we integrate locations in google maps or any other mapping application?
+34. Some places may have been destroyed and other places may have been built in their place. Should we accept them as the same place?
