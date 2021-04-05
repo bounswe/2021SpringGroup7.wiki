@@ -1,3 +1,16 @@
+## Week 2 (30.03.2021 - 06.03.2021)
+
+> Task: Attended the weekly group meeting on 9th of April to distribute this week's assignment tasks to the people\
+> Duration : 75 minutes\
+> Type : Meeting
+
+> Task : Made some research about the format and general sections for Requirement documentation
+> Duration : 30 minutes
+> Type : Research
+
+> Task : 
+
+
 ## Week 1 (23.03.2021 - 29.03.2021)
 
 > Task : Attended our first group meeting on 24th of March to get to know each other and sharing this week's assignment tasks\
