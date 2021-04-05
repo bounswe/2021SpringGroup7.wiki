@@ -85,3 +85,5 @@
             - **1.4.4.2.2.1** The user is followed
             - **1.4.4.2.2.2** The private user gets following request
             - **1.4.4.2.2.2** The user following request gets accepted
+
+## 2. NONFUNCTIONAL REQUIREMENTS
