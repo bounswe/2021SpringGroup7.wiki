@@ -29,6 +29,7 @@
          - *Guest*, *User*, *Admin* and *System* topics for Functional Requirements and write their functionalities under these topics.
          - topics from the metrics that are mentioned in this course's slide for Nonfunctional Requirements.
     - Discussed each topic item by item and noted them, decided to split topics to write them in Wiki page.
+    - Noted some of our questions to hand them over to Customer Questions Group. 
 - **Glossary:**
     - Discussed the terms in our project and noted them to explain in glossary.
 
