@@ -34,3 +34,4 @@
 32. How detailed the location should be? e.g. South Campus have lots of different places inside but someone can have story about the South Campus itself.
 33. Should we integrate locations in google maps or any other mapping application?
 34. Some places may have been destroyed and other places may have been built in their place. Should we accept them as the same place?
+35. Some places may have changed their names too. Should we classify them by name or by location? 
