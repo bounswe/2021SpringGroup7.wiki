@@ -8,6 +8,7 @@
 
 ## About Our Project
 
+- [**Research Similar Projects**](https://github.com/bounswe/2021SpringGroup7/wiki/Research-Similar-Projects)
 - [**Requirements**](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements)
 - [**Questions**](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
 
