@@ -1,7 +1,7 @@
 ## Research on similar platforms to our project
 
 ### Location based post: 
-* People can share their photo or 
+* People can share their photo or thougths.
 
 #### Location based story: 
 * You can view Story content as many times as you want within that 24-hour period.
