@@ -45,7 +45,7 @@ Foursquare Swarm is a mobile app that allows users to share their locations with
 
 ### Glympse: 
 Glympse is a very simple application that provides communication between employee to employee, employee to consumer and consumer to consumer, based on live location sharing and notifications.For example, an employee responsible for 10 transport vehicles can see the live location of these 10 vehicles and receive a notification as to whether they are going to the places they need to go on time. It also has the chance to talk about it with those who are late or people on a bike trip can easily see each other's position.
-
+## The issue I think about our application with glymspe is that it can be live location sharing in the application. In this way, while examining the photographs in the timeline of the Boğaziçi South Campus, we can click a photograph that attracts our attention and see the previous / next adventure/photos of the person who shared that photograph before/after there. In this way, it will be more meaningful.
 
 ### Link:
 - https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables (Creating Table)
