@@ -2,6 +2,8 @@
 
 I am currently a junior Computer Engineering 💻  student at Boğaziçi University. I really like cryptography, offensive security and artificial intelligence. I currently work for Cryptography Lab in Koç University besides my education in Boğaziçi University. I also like reading books 📚  about history and economics in my free times at quarantine. Watching out of context content on Youtube for hours is my favorite activity.
 
+My personal efforts : [**İsmail Ata İnan Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan-Personal-Efforts)
+
 ## Technical Skills
 
 - C / C++
