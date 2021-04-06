@@ -43,14 +43,15 @@
 
 ### **1.2 User Requirements**
 - #### **1.2.1 Profile**
-    - **1.2.1.1** Users shall be able to hide their profile from other users. The profile visibility shall be public in default.
-    - **1.2.1.2** Users shall be able to view, edit any of their personal information
-    - **1.2.1.3** Users shall be able to view the posts that they posted, liked and commented.
-    - **1.2.1.4** Users shall be able to see users that they follow and are followed by.
-    - **1.2.1.5** Users shall be able to delete their accounts.
+    - **1.2.1.1** Users shall be able to hide their profile from other users. 
+    - **1.2.1.2** The profile visibility of users shall be public in default.
+    - **1.2.1.3** Users shall be able to view, edit any of their personal information
+    - **1.2.1.4** Users shall be able to view the posts that they posted, liked and commented.
+    - **1.2.1.5** Users shall be able to see users that they follow and are followed by.
+    - **1.2.1.6** Users shall be able to delete their accounts.
 
 - #### **1.2.2 Searching**
-    - **1.2.2.1** Users shall be able search other users and locations by their username.
+    - **1.2.2.1** Users shall be able search other users by their name and locations by their name.
     - **1.2.2.2** Users shall be able to view recommended or nearby locations. 
     - **1.2.2.3** Users shall be able to do semantic search by using tags.
 
