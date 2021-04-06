@@ -87,3 +87,30 @@
             - **1.4.4.2.2.2** The user following request gets accepted
 
 ## 2. Nonfunctional Requirements
+
+- ### **2.1 Portability**
+	- **2.1.1** The system shall have an Android application and a web page.
+- ### **2.2 Accessibility**
+	- **2.2.1** Language of the Android application and we page shall be English.
+- ### **2.3 Performance**
+	- **2.3.1**  The system response should be  in 1 second.
+	- **2.3.2**  The system should handle 10 thousand requests per second.
+	- **2.3.3** The system’s Android application size should be less than 200 MB.
+- ### **2.4 Reliability**
+	- **2.4.1** The system shall go down for maintenance once a month.
+	- **2.4.2** The maintenance shall not take more than 30 minutes.
+	- **2.4.3**  Rest of time, downtime should be less than %1 for failures
+- ### **2.5 Security**
+	- **2.5.1** The passwords shall be kept encrypted in database
+	- **2.5.2** The web application shall only be accessed by HTTPS protocol
+- ### **2.6 Legal and Ethical Issues
+	- **2.6.1** Any data collected from users shall be used according to KVKK
+	- **2.6.2** New users shall accept  "Terms of Use" and "Privacy Policy"
+- ### **2.7 Implementation**
+	- **2.7.1** The system shall use W3C standards and W3C Activity Streams Protocol for subscriptions and notifications..
+	- **2.7.2** The tagging system should be supported with Wikidata.org
+- ### **2.8 Robustness**
+	- **2.8.1** System should restart the application in 45 minutes after failure
+	- **2.8.2** Server admins should restart application manually in big failures.
+	- **2.8.3** Restart after big failures should take up to 4-5 hours.
+	- **2.8.4** Less than %2 of events/features should cause system failure
