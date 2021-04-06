@@ -16,7 +16,24 @@
 **15. Maintenance :** A scheduled event that is for keeping the system in a good condition.  
 **16. Mute :** A user disabling the notifications of a user or a place.  
 **17. Notification :** A message sent by the system to a user.  
-**18. Notifications Box :** Where all the notifications are kept together.  
+**18. Notifications Box :** Where all the notifications are kept together.
+**19.Password :** A character string that enables a user to have full or limited access to a system.
+**20.Pinning :** The way of highlighting the desired content by user
+**21.Post :** A post refers to any social media status update, photo, or video, or an item shared on a blog or forum.
+**22.Privacy Policy :** A privacy policy is a statement or legal document that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data
+**23.Private Account:** only followers who the account approves can see its profile and posts
+**24.Profile :** It is a unique page for each users showing their personal information
+**25.Public Account:** anyone can see the account’s post
+**26. Recommendation :** Recommending the other users or locations according to user’s interests
+**27.Reply :** A function that allows you to respond to a comment or a reply
+**28.Report :** Reporting any content that is in violations of the our Terms of Use
+**29.Search :** Trying to find a place, user or a post
+**30.Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning
+**31. System:** The software product as a whole.
+**32. Tag :** Keyword added to a social media post to categorize content
+**33. Terms of Use :**  the legal agreements between a service provider and a person who wants to use that service
+**34. User :** Whoever is registered to the system
+**35. Username :** A character string that identify a user
 
 ## 1. Functional Requirements
 ### **1.1 Guest Requirements**
