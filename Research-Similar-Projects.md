@@ -29,7 +29,7 @@ As mentioned above, people under a certain age are prevented from using apps due
 ### Live Location Sharing:
 Instant location tracking feature on the map.
 
-| Features                                 | Us                  | Swarm              | Instagram          | Glympse            | YikYak         
+| Features                                 | Us                  | Swarm              | Instagram          | Glympse            | YikYak             | Gowalla
 | -----------                              | :---:               | :---:              | :---:              | :---:              | :---: 
 | Location based post                      | :white_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:
 | Location based story                     | :white_check_mark:  | :x:                | :heavy_check_mark: | :x:                | :x: 
@@ -60,6 +60,9 @@ Glympse is a very simple application that provides communication between employe
 ### YikYak:
 YikYak was a social media platform very popular among the university that is currently inactive. The user can post anonymously and view and rate others for their posts. It is divided into different geographical sections called Yak and the user can share on Yaks."You have come to a new city and have questions about the city", "you went to a place for a concert", in such cases, the variety of the yak offers an advantage.
 - About Yikyak, I thought that anonymity is very important because situations such as cyberbullying are vital in location-based applications and cause great harm to either people or the application.In addition, the variety of places related to sharing in terms of quantity or quality can increase the quality of in-app communication.
+
+### Gowalla:
+
 
 ### Link:
 - https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables (Creating Table)
