@@ -103,7 +103,7 @@
 - ### **2.5 Security**
 	- **2.5.1** The passwords shall be kept encrypted in database
 	- **2.5.2** The web application shall only be accessed by HTTPS protocol
-- ### **2.6 Legal and Ethical Issues
+- ### **2.6 Legal and Ethical Issues**
 	- **2.6.1** Any data collected from users shall be used according to KVKK
 	- **2.6.2** New users shall accept  "Terms of Use" and "Privacy Policy"
 - ### **2.7 Implementation**
