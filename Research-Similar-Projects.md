@@ -48,7 +48,7 @@ Instant location tracking feature on the map.
 | IOS                                      | :white_check_mark:  | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 | Live Location Sharing                    | :x:                 | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark:  
 | Share Posts posted Nearby                | :white_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
-| Anonymity                                | :white_check_mark:  | ?                  | :x:                  | :x:                | :heavy_check_mark:
+| Anonymity                                | :white_check_mark:  | :x:                | :x:                | :x:                | :heavy_check_mark:
 | Age Restriction                          | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 ### Swarm: 
 Foursquare Swarm is a mobile app that allows users to share their locations with their friends and create a record of their experiences in their personal lifelog. Swarm for iOS and Android devices launched on May 15, 2014. A spin-off from and companion app to Foursquare City Guide, Swarm allows users to check-in to a given location,[3] and see who is nearby.[4] These check-ins are chronologically listed to create a personal lifelog for each user, which serves as a digital library for all the places they’ve been, in a searchable database that can be revisited and shared.
