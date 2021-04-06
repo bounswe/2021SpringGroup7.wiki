@@ -8,7 +8,7 @@
 **7. Downtime :** Time during when the system is unavailable for use.  
 **8. Email :** A Message that is sent from a computer user to other user or users via a network electronically.  
 **9. Failure :** An unsuccessful event in the system.  
-**10. Follow :** Where a user chooses to see another user's posts in feed.  
+**10. Follow :** Where a user chooses to see another user's or locations posts in feed.  
 **11. Guest :** A person in the system that has not logged in.  
 **12. HTTPS :** Stands for Hypertext Transfer Protocol Secure.  
 **13. Like :** A user showing their approval to another user’s activity.  
@@ -142,7 +142,7 @@
 	- **2.6.1** Any data collected from users shall be used according to KVKK
 	- **2.6.2** New users shall accept  "Terms of Use" and "Privacy Policy"
 - ### **2.7 Implementation**
-	- **2.7.1** The system shall use W3C standards and W3C Activity Streams Protocol for subscriptions and notifications..
+	- **2.7.1** The system shall use W3C standards and W3C Activity Streams Protocol for subscriptions and notifications.
 	- **2.7.2** The tagging system should be supported with Wikidata.org
 - ### **2.8 Robustness**
 	- **2.8.1** System should restart the application in 45 minutes after failure
