@@ -10,8 +10,6 @@
 > Duration: 5 hours\
 > Type of work: Repository
 
-##### Efforts
-
 ### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
