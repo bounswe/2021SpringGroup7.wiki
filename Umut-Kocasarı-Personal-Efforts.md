@@ -1,5 +1,17 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 1 (30.03.2021 - 06.04.2021)
+
+> Task: We had meeting and talked about what we will do.\
+> Duration: 1 hours\
+> Type of work: Meeting
+
+> Task: Understanding the project and preparing questions\
+> Duration: 5 hours\
+> Type of work: Repository
+
+##### Efforts
+
 ### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
