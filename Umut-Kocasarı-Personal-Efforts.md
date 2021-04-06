@@ -1,6 +1,6 @@
 # Umut Kocasarı Personal Efforts
 
-### Week 1 (30.03.2021 - 06.04.2021)
+### Week 2 (30.03.2021 - 06.04.2021)
 
 > Task: We had meeting and talked about what we will do.\
 > Duration: 1 hours\
