@@ -8,7 +8,7 @@
 **7. Downtime :** Time during when the system is unavailable for use.  
 **8. Email :** A Message that is sent from a computer user to other user or users via a network electronically.  
 **9. Failure :** An unsuccessful event in the system.  
-**10. Follow :** Where a user chooses to see another user's or locations posts in feed.  
+**10. Follow :** Where a user chooses to see another user's or location's posts in feed.  
 **11. Guest :** A person in the system that has not logged in.  
 **12. HTTPS :** Stands for Hypertext Transfer Protocol Secure.  
 **13. Like :** A user showing their approval to another user’s activity.  
