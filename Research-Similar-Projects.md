@@ -67,4 +67,3 @@ YikYak was a social media platform very popular among the university that is cur
 - https://en.wikipedia.org/wiki/Foursquare_Swarm (Swarm)
 - https://glympse.com/platform/ (Glympse)
 - https://time.com/3694578/you-asked-what-is-yik-yak/  and   https://en.wikipedia.org/wiki/Yik_Yak (YikYak)
-- 
