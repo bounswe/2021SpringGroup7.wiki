@@ -19,6 +19,15 @@
 ### Location based check-in:
 * If a user wants to share their location, they can "Check In" to a specific venue and this location will be shared with their friends. Users can write a message with their check-in and mention (or check in) their friends at the venue with them.[6] It is also possible to include a photo
 
+### Anonymity:
+Anonymity is very important because situations such as cyberbullying are vital in location-based applications and cause great harm to either people or the application.In addition, the variety of places related to sharing in terms of quantity or quality can increase the quality of in-app communication.
+If users want to hide their identities, they can use the application anonymously.
+
+### Age Restriction:
+As mentioned above, people under a certain age are prevented from using apps due to the damages that may arise as a result of the ability to track the location of people.
+
+### Live Location Sharing:
+Instant location tracking feature on the map.
 
 | Features                                 | Us                  | Swarm              | Instagram          | Glympse            | YikYak         
 | -----------                              | :---:               | :---:              | :---:              | :---:              | :---: 
