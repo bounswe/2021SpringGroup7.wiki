@@ -126,6 +126,10 @@
             - **1.4.4.2.2.2** The private user gets following request
             - **1.4.4.2.2.3** The user following request gets accepted
 
+- **1.4.5 Locations**
+    - **1.4.5.1** The system should allow users to create location pages.
+    - **1.4.5.2** The system shall provide filtering location posts based on their time information to users.
+
 ## 2. Nonfunctional Requirements
 
 - ### **2.1 Portability**
