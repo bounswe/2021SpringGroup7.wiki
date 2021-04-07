@@ -48,7 +48,7 @@
 
 - #### **1.1.2 Posting**
     - **1.1.2.1** Users shall be able to create posts with a photo or video.
-    - **1.1.2.2** Users shall be able to add tags and captions to their posts..
+    - **1.1.2.2** Users shall be able to add tags and captions to their posts.
     - **1.1.2.3** Users shall be able to edit and delete their own posts.
     - **1.1.2.4** Users shall be able to like the post of their followings.
     - **1.1.2.5** Users shall be able to comment on the post of their followings.
@@ -122,7 +122,7 @@
         - **1.4.4.2.2** Any activity that happened on the user profile
             - **1.4.4.2.2.1** The user is followed
             - **1.4.4.2.2.2** The private user gets following request
-            - **1.4.4.2.2.2** The user following request gets accepted
+            - **1.4.4.2.2.3** The user following request gets accepted
 
 ## 2. Nonfunctional Requirements
 
