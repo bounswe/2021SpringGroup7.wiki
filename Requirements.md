@@ -27,7 +27,7 @@
 **26. Recommendation :** Recommending the other users or locations according to user’s interests.  
 **27. Reply :** A function that allows the user to respond to a comment or a reply.  
 **28. Report :** Reporting any content that is in violations of the our Terms of Use.  
-**29. Search :** Trying to find a place, user or a post.  
+**29. Search :** Trying to find a location, user or a post.  
 **30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.    
 **31. System:** The software product as a whole.  
 **32. Tag :** Keyword added to a social media post to categorize content.  
