@@ -5,6 +5,26 @@ Hi, this is my contribution efforts to our project.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-23032021---30032021)
 
+- [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-30032021---06042021)
+
+### Week 2 (30.03.2021 - 06.04.2021)
+
+> Task: We had meeting, talked about what we will do and distribute issues.\
+> Duration: 1 hours\
+> Type of work: Meeting
+
+> Task: Understanding the project and planning research of related projects page\
+> Duration: 1 hours\
+> Type of work: Research
+
+> Task: Creating table and prepare template of research of related project page\
+> Duration: 1 hours\
+> Type of work: Documentation
+
+> Task: Researching projects and adding informations to wiki page\
+> Duration: 3 hours\
+> Type of work: Research & Documentation
+
 ### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
@@ -45,6 +65,7 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 
 ##### Issues
 
+* [Research platforms similar to our projects](https://github.com/bounswe/2021SpringGroup7/issues/22)
 * [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
 * [Slack Test Issue](https://github.com/bounswe/2021SpringGroup7/issues/17)
 * [Creating Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup7/issues/12)
@@ -56,6 +77,11 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 
 ##### Research Links
 
+* https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables (Creating Table)
+* https://gist.github.com/rxaviers/7360908 (GitHub Emoji List)
+* https://en.wikipedia.org/wiki/Foursquare_Swarm (Swarm)
+* https://storyplace.com/en/ (StoryPlace)
+* https://en.wikipedia.org/wiki/Instagram (Instagram)
 * [React](https://github.com/facebook/react)
 * [React-Native](https://github.com/facebook/react-native)
 * https://www.thedroidsonroids.com/blog/react-native-pros-and-cons
