@@ -4,8 +4,8 @@
 > Duration : 75 minutes\
 > Type : Meeting
 
-> Task : Created [Creating Requirements Wiki Page](https://github.com/bounswe/2021SpringGroup7/issues/23) and [Decide the time for weekly meetings with the assistant Gökhan](Decide the time for weekly meetings with the assistant Gökhan) issues
-> Duration : 10 minutes
+> Task : Created [Creating Requirements Wiki Page](https://github.com/bounswe/2021SpringGroup7/issues/23) and [Decide the time for weekly meetings with the assistant Gökhan](Decide the time for weekly meetings with the assistant Gökhan) issues\
+> Duration : 10 minutes\
 > Type : Issue
 
 > Task : Made some research about the format and general sections for Requirement documentation\
