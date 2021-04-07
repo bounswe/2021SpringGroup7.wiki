@@ -5,7 +5,7 @@ Hi, this is my contribution efforts to our project.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-23032021---30032021)
 
-- [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-2-30032021---06042021)
+- [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/_edit#week-2-30032021---06042021)
 
 ### Week 2 (30.03.2021 - 06.04.2021)
 
@@ -24,6 +24,18 @@ Hi, this is my contribution efforts to our project.
 > Task: Researching projects and adding informations to wiki page\
 > Duration: 3 hours\
 > Type of work: Research & Documentation
+
+##### Issues
+
+* [Research platforms similar to our projects](https://github.com/bounswe/2021SpringGroup7/issues/22)
+
+##### Research Links
+
+* https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables (Creating Table)
+* https://gist.github.com/rxaviers/7360908 (GitHub Emoji List)
+* https://en.wikipedia.org/wiki/Foursquare_Swarm (Swarm)
+* https://storyplace.com/en/ (StoryPlace)
+* https://en.wikipedia.org/wiki/Instagram (Instagram)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -77,11 +89,6 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 
 ##### Research Links
 
-* https://docs.github.com/en/github/writing-on-github/organizing-information-with-tables (Creating Table)
-* https://gist.github.com/rxaviers/7360908 (GitHub Emoji List)
-* https://en.wikipedia.org/wiki/Foursquare_Swarm (Swarm)
-* https://storyplace.com/en/ (StoryPlace)
-* https://en.wikipedia.org/wiki/Instagram (Instagram)
 * [React](https://github.com/facebook/react)
 * [React-Native](https://github.com/facebook/react-native)
 * https://www.thedroidsonroids.com/blog/react-native-pros-and-cons
