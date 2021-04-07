@@ -107,8 +107,8 @@
 
 - **1.4.2** System shall require a password and a unique username to login.
     - **1.4.2.1** The password shall be at least 8 characters.
-    - **1.4.2.2** The password shall consist of Latin alphabet and numbers.
-    - **1.4.2.3** The username shall consist of Latin alphabet and numbers.
+    - **1.4.2.2** The password shall consist of alphanumeric characters.
+    - **1.4.2.3** The username shall consist of alphanumeric characters.
 
 - **1.4.3** Recommendation
     - **1.4.3.1** The system should recommend posts and places to users according to their activity on the system and their current locations.
