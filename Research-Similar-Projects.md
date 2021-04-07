@@ -37,32 +37,44 @@ As mentioned above, people under a certain age are prevented from using apps due
 
 Instant location tracking feature on the map.
 
-| Features                            |         Us         |       Swarm        |     Instagram      |      Glympse       |       YikYak       |      Gowalla       |
-| ----------------------------------- | :----------------: | :----------------: | :----------------: | :----------------: | :----------------: | :----------------: |
-| Location based post                 | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: |
-| Location based story                | :white_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |
-| Location based live-video           | :white_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |
-| Location based social-media-episode |        :x:         | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |
-| Location based check-in             | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: |
-| Location based score                | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
-| Location based recommendations      | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
-| Location based comments             | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: |
-| Add or follow someone               | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: |
-| Direct Message                      | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: |
-| Report post                         | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
-| Notification                        | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: |
-| Web                                 | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |
-| Android                             | :white_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| IOS                                 | :white_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Live Location Sharing               |        :x:         |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |        :x:         |
-| Share Posts posted Nearby           | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Anonymity                           | :white_check_mark: |        :x:         |        :x:         |        :x:         | :heavy_check_mark: |        :x:         |
-| Age Restriction                     | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Badge System                        | :white_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+
+| Features                            |         Us         |       Swarm        |     Instagram      |      Glympse       |       YikYak       |      Gowalla       |      StoryPlace    |
+| ----------------------------------- | :----------------: | :----------------: | :----------------: | :----------------: | :----------------: | :----------------: | :----------------: |
+| Location based post                 | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| Location based story                | :white_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |        :x:         |
+| Location based live-video           | :white_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |        :x:         |
+| Location based social-media-episode |        :x:         |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         |        :x:         |
+| Location based check-in             | :white_check_mark: | :heavy_check_mark: |        :x:         |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| Location based score                | :white_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |        :x:         |
+| Location based recommendations      | :white_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |        :x:         |
+| Location based comments             | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| Add or follow someone               | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| Direct Message                      | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |
+| Report post                         | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Notification                        | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| Web                                 | :white_check_mark: |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |        :x:         | :heavy_check_mark: |
+| Android                             | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| IOS                                 | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Live Location Sharing               |        :x:         |        :x:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: |        :x:         |        :x:         |
+| Share Posts posted Nearby           | :white_check_mark: | :heavy_check_mark: |        :?:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Anonymity                           | :white_check_mark: |        :x:         |        :x:         |        :x:         | :heavy_check_mark: |        :x:         |        :x:         |
+| Age Restriction                     | :white_check_mark: |        :?:         |        :?:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |        :x:         |
+| Badge System                        | :white_check_mark: |        :?:         |        :?:         |        :x:         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 ### Swarm:
 
 Foursquare Swarm is a mobile app that allows users to share their locations with their friends and create a record of their experiences in their personal lifelog. Swarm for iOS and Android devices launched on May 15, 2014. A spin-off from and companion app to Foursquare City Guide, Swarm allows users to check-in to a given location,[3] and see who is nearby.[4] These check-ins are chronologically listed to create a personal lifelog for each user, which serves as a digital library for all the places they’ve been, in a searchable database that can be revisited and shared.
+
+### StoryPlace:
+
+StoryPlace is a social platform where you can write, read or listen to stories from people all around the world. 
+* Share stories in a simplified text or audio format
+* Read, write or listen to other people’s stories
+* Search for stories based on topics, categories, tags or location
+* Comment on people’s stories and engage in private conversations
+* Follow your favorite storytellers.
+* Contribute to featured or trending story topics. 
+
 
 ### Glympse:
 
@@ -89,3 +101,4 @@ Gowalla is a social media application similar to Swarm. A different feature of G
 - https://en.wikipedia.org/wiki/Foursquare_Swarm (Swarm)
 - https://glympse.com/platform/ (Glympse)
 - https://time.com/3694578/you-asked-what-is-yik-yak/ and https://en.wikipedia.org/wiki/Yik_Yak (YikYak)
+- https://storyplace.com/en/ (StoryPlace)
