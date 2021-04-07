@@ -21,7 +21,7 @@
 
 ## :clipboard: Agenda <what are we going to talk about in the meeting>
 - Review what has been done
-- Examine requests which are written by some group members
+- Examine requirements which are written by some group members
 - Review questions that need to be clarified by customer and eliminate from them
 - Examine report about related software systems
 - Deciding subgroups and distribution of tasks
