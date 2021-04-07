@@ -11,6 +11,15 @@
 > Duration: 1 hour on 05.04.2021\
 > Type of work: Documentation
 
+> Task: Meeting. Review. \
+> Duration: 2 hours on 06.04.2021\
+> Type of work: Meeting
+
+> Task: Documenting meeting notes. \
+> Duration: 30 minutes on 07.04.2021\
+> Type of work: Documentation
+
+
 
 
 ## Week 1 (23.03.2021 - 30.03.2021)
