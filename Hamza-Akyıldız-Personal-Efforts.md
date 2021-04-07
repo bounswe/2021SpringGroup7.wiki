@@ -1,6 +1,42 @@
 Hi, you can find my contribution to our project in this page.
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-1-23032021---30032021)
+- [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-2-30032021---06042021)
+
+### Week 2 (30.03.2021 - 06.04.2021)
+
+##### Efforts
+
+> Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021))  \
+> Duration: 1 hrs\
+> Type of work: Meeting 
+
+> Task: Requirements detection/ creating a sketch\
+> Duration: 1 hrs\
+> Type of work: Research
+
+> Task: Discussing requirements  \
+> Duration: 2.5 hrs\
+> Type of work: Meeting
+
+> Task: Updating part of the requirement wiki page \
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+> Task: Review of weekly progress [meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021))  \
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+> Task: Making final adjustments on personal wiki page for this week \
+> Duration: 30 min\
+> Type of work: Documentation
+
+##### Issues
+* [Issue 25](https://github.com/bounswe/2021SpringGroup7/issues/27)
+
+##### Research Links
+* [Requirements](https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/)
+* [Twitter](https://www.twitter.com/)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
