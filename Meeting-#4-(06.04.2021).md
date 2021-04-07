@@ -2,7 +2,7 @@
 
 ||||
 |:-: |   :-:     |:-:       |
-| :calendar: | **Date** | <month> April<day>, 4 |
+| :calendar: | **Date** | <month> April<day>, 6 |
 | :clock9:   | **Time** | <start time>21:00 - <the end time>23:00 |
 | :round_pushpin: | **Location** |Google Meets <channel> |
 | :dart: | **Purpose** | <topic of the weekly assignment> Review our work  |
