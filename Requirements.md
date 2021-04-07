@@ -17,10 +17,10 @@
 **16. Mute :** A user disabling the notifications of a user or a place.  
 **17. Notification :** A message sent by the system to a user.  
 **18. Notifications Box :** Where all the notifications are kept together.  
-**19. Password :** A character string that enables a user to have full or limited access to a system.  
+**19. Password :** A character string that enables a user to login.   
 **20. Pinning :** The way of highlighting the desired content by user.  
-**21. Post :** A post refers to any social media status update, photo, or video, or an item shared on a blog or forum.  
-**22. Privacy Policy :** A privacy policy is a statement or legal document that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.  
+**21. Post :** Social media content that is uploaded the system such as photo, video, or story.  
+**22. Privacy Policy :** Legal document that states how the system discloses the usage of data gathered from users. 
 **23. Private Account:** Only followers who the account approves can see its profile and posts.  
 **24. Profile :** It is a unique page for each users showing their personal information.  
 **25. Public Account:** Anyone can see the account’s post.  
@@ -29,10 +29,10 @@
 **28. Report :** Reporting any content that is in violations of the our Terms of Use.  
 **29. Search :** Trying to find a location, user or a post.  
 **30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.    
-**31. System:** The software product as a whole.  
+**31. System:** Software of the product.  
 **32. Tag :** Keyword added to a social media post to categorize content.  
-**33. Terms of Use :**  the legal agreements between a service provider and a person who wants to use that service.  
-**34. User :** Whoever is registered to the system.  
+**33. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.
+**34. User :** Whoever has an account with which a user can successfully login to the system.  
 **35. Username :** A character string that identify a user.  
 
 ## 1. Functional Requirements
