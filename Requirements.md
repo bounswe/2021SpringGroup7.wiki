@@ -79,6 +79,7 @@
 - #### **1.1.4 Searching**
     - **1.1.4.1** Users shall be able search other users by their username and locations by their name.
     - **1.1.4.2** Users shall be able to do semantic search by using tags.
+    - **1.1.4.3** Users shall be able to filter the posts that were shared from a location by time.
 
 - #### **1.1.5 Recommendation**
     - **1.1.5.1** Users shall be able to view recommended locations based on their system activity and current location. 
