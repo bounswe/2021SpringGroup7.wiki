@@ -144,7 +144,7 @@
 	- **2.5.1** The passwords shall be kept encrypted in database.
 	- **2.5.2** The web application shall only be accessed by HTTPS protocol.
 - ### **2.6 Legal and Ethical Issues**
-	- **2.6.1** Any data collected from users shall be used according to KVKK and GDPR.
+	- **2.6.1** Any data collected from users shall be used according to [KVKK](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5) and [GDPR](https://gdpr-info.eu).
 	- **2.6.2** New users shall accept  "Terms of Use" and "Privacy Policy".
 - ### **2.7 Implementation**
 	- **2.7.1** The system shall use W3C standards and W3C Activity Streams Protocol for subscriptions and notifications.
