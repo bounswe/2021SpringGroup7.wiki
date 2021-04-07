@@ -44,7 +44,8 @@
     - **1.1.1.3** Users shall be able to view, edit any of their personal information (email, username and name, location, birthday if provided). 
     - **1.1.1.4** Users shall be able to view the posts that they posted, liked, commented and saved.
     - **1.1.1.5** Users shall be able to see users that they follow and are followed by.
-    - **1.1.1.6** Users shall be able to delete their accounts.
+    - **1.1.1.6** Users shall be able to see locations that they follow.
+    - **1.1.1.7** Users shall be able to delete their accounts.
 
 - #### **1.1.2 Posting**
     - **1.1.2.1** Users shall be able to create posts with a photo or video.
@@ -68,19 +69,19 @@
     - **1.1.3.6** Users should be able to mute other users to not get a notification about their actions.
     - **1.1.3.7** Users shall be able to follow other users.
     - **1.1.3.8** Users shall be able to unfollow other users.
-    - **1.1.3.9** Users should be able to follow specific places.
-    - **1.1.3.10** Users should be able to unfollow specific places.
+    - **1.1.3.9** Users should be able to follow specific locations.
+    - **1.1.3.10** Users should be able to unfollow specific locations.
     - **1.1.3.11** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
     - **1.1.3.12** Users should be able to see the liked posts and comments of other users that they follow or users that have public profile.
     - **1.1.3.13** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
-    - **1.1.3.14** Users shall be able to see the places that is followed by other users that they follow or users that have public profile.
+    - **1.1.3.14** Users shall be able to see the locations that is followed by other users that they follow or users that have public profile.
 
 - #### **1.1.4 Searching**
     - **1.1.4.1** Users shall be able search other users by their username and locations by their name.
     - **1.1.4.2** Users shall be able to do semantic search by using tags.
 
 - #### **1.1.5 Recommendation**
-    - **1.1.5.1** Users shall be able to view recommended locations based on their system activity and location. 
+    - **1.1.5.1** Users shall be able to view recommended locations based on their system activity and current location. 
 
 - #### **1.1.6 Communication**
     - **1.1.6.1** Users shall be able send/receive messages, photos and posts _to/from_ other users or admins using Direct Message (DM) box.
@@ -99,7 +100,7 @@
     - comments
     - captions
     - tags
-    - places
+    - locations
 
 ### **1.4 System Requirements**
 - **1.4.1** System shall require e-mail confirmation after sign-up.
@@ -111,7 +112,7 @@
     - **1.4.2.3** The username shall consist of alphanumeric characters.
 
 - **1.4.3** Recommendation
-    - **1.4.3.1** The system should recommend posts and places to users according to their activity on the system and their current locations.
+    - **1.4.3.1** The system should recommend posts and locations to users according to their activity on the system and their current locations.
 
 - **1.4.4** Notifications
     - **1.4.4.1** The system shall support a notification mechanism.
