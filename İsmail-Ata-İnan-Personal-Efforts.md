@@ -32,6 +32,14 @@
 > Duration : 15 minutes\
 > Type : Communication
 
+> Task : Attended the group meeting on 6th of April to review all the work done this week. We found the mistakes and mistakes in our work and edited our tasks so that they are in accordance with each other.\
+> Duration : 2,5 hours\
+> Type : Meeting
+
+> Task : Corrected typos, added missing features and sections on [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after the review meeting\
+> Duration : 1 hour\
+> Type : Review/Documentation
+
 > Task : Proposed 17.00, Tuesday as the time the group to do a meeting with the assistant weekly and informed the assistant we are available at that time\
 > Duration : 30 minutes\
 > Type : Meeting
