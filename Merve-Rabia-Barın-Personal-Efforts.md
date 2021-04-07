@@ -2,6 +2,46 @@ Hi, you can find my contribution to our project in this page.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 
+### Week 2 (30.03.2021 - 06.04.2021)
+
+##### Efforts
+
+> Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021)) where we discussed & shared the assignment items.\
+> Duration: 1 hr 10 min\
+> Type of work: Meeting
+
+> Task: Researching about Requirements Engineering process, specifically requirements spesification, and the types of software requirements.\
+> Duration: 45 min\
+> Type of work: Research
+
+> Task: Examining previous 352 groups' requirement topics. \
+> Duration: 30 min\
+> Type of work: Documentation
+
+> Task: Gathering with [Requirements group](https://github.com/bounswe/2021SpringGroup7/issues/27) to identifying & noting requirements. \
+> Duration: 2 hr 30 min\
+> Type of work: Meeting
+
+> Task: Documenting the Guest and User's Profile, Searching, Communication requirements. \
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Attending weekly review to inform our progress on tasks and discuss all groups' work item by item. \
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+##### Issue(s) That I Created
+- [Creating a Slack poll](https://github.com/bounswe/2021SpringGroup7/issues/20)
+- [Reading Project Descriptions & Voting for Poll](https://github.com/bounswe/2021SpringGroup7/issues/21)
+
+##### Research Links
+- *Requirements*
+    - https://www.geeksforgeeks.org/software-engineering-requirements-engineering-process/
+    - https://www.geeksforgeeks.org/software-engineering-requirements-elicitation/?ref=rp
+    - https://www.geeksforgeeks.org/software-engineering-classification-of-software-requirements/
+
+
+
 ### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
@@ -15,7 +55,7 @@ Hi, you can find my contribution to our project in this page.
 > Type of work: Research
 
 > Task: Preparing a meeting report template & filling it for the first week's meetings ([related issue](https://github.com/bounswe/2021SpringGroup7/issues/5)) \
-My goal was to prepare Meeting Notes page in an organized way. Thus, I have divided discussions into topics and have used tables in Details & Actions part.
+My goal was to prepare Meeting Notes page in an organized way. Thus, I have divided discussions into topics and have used tables in Details & Actions part. \
 > Duration: 3.5 hr\
 > Type of work: Documentation
 
