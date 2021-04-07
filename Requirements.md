@@ -104,13 +104,15 @@
     - locations
 
 ### **1.4 System Requirements**
-- **1.4.1** System shall require e-mail confirmation after sign-up.
-    - **1.4.1.1** System shall not allow multiple registration with the same e-mail.
+- **1.4.1** Sign Up
+    - **1.4.1.1** System shall require e-mail confirmation after sign-up.
+    - **1.4.1.2** System shall not allow multiple registration with the same e-mail.
 
-- **1.4.2** System shall require a password and a unique username to login.
-    - **1.4.2.1** The password shall be at least 8 characters.
-    - **1.4.2.2** The password shall consist of alphanumeric characters.
-    - **1.4.2.3** The username shall consist of alphanumeric characters.
+- **1.4.2** Login
+    - **1.4.2.1** System shall require a password and a unique username to login.
+    - **1.4.2.2** The password shall be at least 8 characters.
+    - **1.4.2.3** The password shall consist of alphanumeric characters.
+    - **1.4.2.4** The username shall consist of alphanumeric characters.
 
 - **1.4.3** Recommendation
     - **1.4.3.1** The system should recommend posts and locations to users according to their activity on the system and their current locations.
