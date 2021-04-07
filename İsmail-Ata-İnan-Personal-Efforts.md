@@ -1,14 +1,40 @@
 ## Week 2 (30.03.2021 - 06.03.2021)
 
-> Task: Attended the weekly group meeting on 9th of April to distribute this week's assignment tasks to the people\
+> Task: Attended the weekly group meeting on 2nd of April to distribute this week's assignment tasks to the people\
 > Duration : 75 minutes\
 > Type : Meeting
 
-> Task : Made some research about the format and general sections for Requirement documentation
-> Duration : 30 minutes
+> Task : Created [Creating Requirements Wiki Page](https://github.com/bounswe/2021SpringGroup7/issues/23) and [Decide the time for weekly meetings with the assistant Gökhan](Decide the time for weekly meetings with the assistant Gökhan) issues
+> Duration : 10 minutes
+> Type : Issue
+
+> Task : Made some research about the format and general sections for Requirement documentation\
+> Duration : 30 minutes\
 > Type : Research
 
-> Task : 
+> Task : Communicated with assistant for clarification about project by asking the questions listed in [this issue](https://github.com/bounswe/2021SpringGroup7/issues/28)\
+> Duration : 15 minutes\
+> Type : Question
+
+> Task : Created [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) Wiki page with a general formal template\
+> Duration : 15 minutes\
+> Type : Wiki Documentation
+
+> Task : Organized a meeting on 4th of April and listed all the Requirements in a Google Document\
+> Duration : 2,5 hours\
+> Type : Meeting/Teamwork
+
+> Task : Converted "User Requirements" and "Admin Requirements" parts of Requirements documentation to Markdown format, and uploaded them to [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page\
+> Duration : 45 minutes\
+> Type : Wiki Documentation
+
+> Task : Invited the assistant to our Slack group\
+> Duration : 15 minutes\
+> Type : Communication
+
+> Task : Proposed 17.00, Tuesday as the time the group to do a meeting with the assistant weekly and informed the assistant we are available at that time\
+> Duration : 30 minutes\
+> Type : Meeting
 
 
 ## Week 1 (23.03.2021 - 29.03.2021)
