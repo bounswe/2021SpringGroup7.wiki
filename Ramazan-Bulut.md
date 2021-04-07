@@ -15,7 +15,7 @@ I am a senior computer engineering student at Bogazici University.
 
 * I've worked for a Start-Up (ZuZu)(E-Commerce Company) for 8 months.
 
-*I worked as an intern in TUBITAK BILGEM about cyber security.
+* I worked as an intern in TUBITAK BILGEM about cyber security.
 
 
 
