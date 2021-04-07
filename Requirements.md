@@ -31,7 +31,7 @@
 **30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.    
 **31. System:** Software of the product.  
 **32. Tag :** Keyword added to a social media post to categorize content.  
-**33. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service. 
+**33. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
 **34. User :** Whoever has an account with which a user can successfully login to the system.  
 **35. Username :** A character string that identify a user.  
 
