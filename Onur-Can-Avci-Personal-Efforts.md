@@ -25,6 +25,10 @@ Hi, this is my contribution efforts to our project.
 > Duration: 3 hours\
 > Type of work: Research & Documentation
 
+> Task: Reporting personal effort for the second week\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
 ##### Issues
 
 * [Research platforms similar to our projects](https://github.com/bounswe/2021SpringGroup7/issues/22)
@@ -77,6 +81,7 @@ Put a short introduction paragraph, some of my skills, my internship experiences
 
 ##### Issues
 
+* [Prepare Weekly Personal Effort for Onur Can Avcı](https://github.com/bounswe/2021SpringGroup7/issues/36)
 * [Research platforms similar to our projects](https://github.com/bounswe/2021SpringGroup7/issues/22)
 * [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
 * [Slack Test Issue](https://github.com/bounswe/2021SpringGroup7/issues/17)
