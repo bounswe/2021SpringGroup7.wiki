@@ -14,6 +14,13 @@
 > Task : Made some research about the format and general sections for Requirement documentation\
 > Duration : 30 minutes\
 > Type : Research
+> References :
+> - https://www.geeksforgeeks.org/software-engineering-requirements-elicitation/
+> - https://www.apriorit.com/dev-blog/699-requirement-elicitation
+> - https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/1427/An-Overview-of-Requirements-Elicitation.aspx
+> - https://www.sciencedirect.com/topics/computer-science/requirement-engineering
+> - https://www.designrush.com/trends/software-requirements-specification 
+
 
 > Task : Communicated with assistant for clarification about project by asking the questions listed in [this issue](https://github.com/bounswe/2021SpringGroup7/issues/28)\
 > Duration : 15 minutes\
