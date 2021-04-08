@@ -1,3 +1,6 @@
+- [Week 2](#week-2)
+- [Week 1](#week-1)
+
 ## Week 2 (30.03.2021 - 06.03.2021)
 
 > Task: Attended [the weekly group meeting on 2nd of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021)) to distribute this week's assignment tasks to the people\
