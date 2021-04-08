@@ -1,3 +1,5 @@
+
+
 ### Week 1 (23.03.2021 - 30.03.2021)
 
 ##### Efforts
@@ -45,3 +47,46 @@
 * https://git-scm.com/about
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 * https://youtu.be/1ffBJ4sVUb4
+
+## Week 2 (30.03.2021 - 06.03.2021)
+
+##### Efforts
+
+> Task: Attended the weekly group meeting to distribute this week's tasks\
+> Duration : ~1.5 hours\
+> Type : Meeting
+
+> Task : Researched about how to write software requirements\
+> Duration : 1 hour\
+> Type : Research
+
+> Task : Attended the meeting for listing all the requirements in a Google Document\
+> Duration : 2.5 hours\
+> Type : Meeting/Teamwork
+
+> Task : Wrote "Non-Functional" and half of the "Glossary" from Google Docs to wiki page\
+> Duration : 1 hour\
+> Type : Documentation
+
+> Task : Attended the group meeting to review all the work done this week.\
+> Duration : 2.5 hours\
+> Type : Meeting
+
+> Task : Corrected typos and added the given suggestions from other teammates.\
+> Duration : 15 mins\
+> Type : Review/Documentation
+
+> Task : Created a poll for deciding when to do the weekly meetings with assistant.\
+> Duration : 5 minutes\
+> Type : Poll
+
+##### Issues
+
+* [Writing This Week's Personal Effort Page (Elmacı)](https://github.com/bounswe/2021SpringGroup7/issues/34)
+
+##### Research Links
+
+* https://getstream.io/blog/designing-activity-stream-newsfeed-w3c-spec/
+* https://www.w3.org/TR/activitystreams-core/
+* https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/
+
