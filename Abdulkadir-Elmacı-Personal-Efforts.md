@@ -75,7 +75,7 @@ Links to Weeks:
 > Type : Meeting
 
 > Task : Corrected typos and added the given suggestions from other teammates.\
-> Duration : 15 mins\
+> Duration : 15 minutes\
 > Type : Review/Documentation
 
 > Task : Created a poll for deciding when to do the weekly meetings with assistant.\
