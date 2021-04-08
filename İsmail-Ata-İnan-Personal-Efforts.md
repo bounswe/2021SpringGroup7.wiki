@@ -32,7 +32,7 @@
 > Duration : 15 minutes\
 > Type : Communication
 
-> Task : Attended the group meeting on 6th of April to review all the work done this week. We found the mistakes and mistakes in our work and edited our tasks so that they are in accordance with each other.\
+> Task : Attended [the group meeting on 6th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021)) to review all the work done this week. We found the mistakes and mistakes in our work and edited our tasks so that they are in accordance with each other.\
 > Duration : 2,5 hours\
 > Type : Meeting
 
