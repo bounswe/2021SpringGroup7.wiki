@@ -1,4 +1,6 @@
-
+Links to Weeks:
+* [Week 1](#week-1-23032021---30032021)
+* [Week 2](#week-2-01042021---08042021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -48,7 +50,7 @@
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 * https://youtu.be/1ffBJ4sVUb4
 
-## Week 2 (30.03.2021 - 06.03.2021)
+## Week 2 (01.04.2021 - 08.04.2021)
 
 ##### Efforts
 
