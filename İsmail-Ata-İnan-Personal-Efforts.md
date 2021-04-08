@@ -44,6 +44,16 @@
 > Duration : 30 minutes\
 > Type : Meeting
 
+### Issues Worked On
+
+- [Reading Project Descriptions & Voting for Poll](https://github.com/bounswe/2021SpringGroup7/issues/21)
+- [Create Requirements Wiki Page](https://github.com/bounswe/2021SpringGroup7/issues/23)
+- [Determining the requirements](https://github.com/bounswe/2021SpringGroup7/issues/27)
+- [Mail to teaching assistant for clarification](https://github.com/bounswe/2021SpringGroup7/issues/28)
+- [Creating a slack channel for teaching assistant](https://github.com/bounswe/2021SpringGroup7/issues/30)
+- [Decide the time for weekly meetings with the assistant Gökhan](https://github.com/bounswe/2021SpringGroup7/issues/33)
+- [Prepare Weekly Personal Effort for İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/35)
+
 
 ## Week 1 (23.03.2021 - 29.03.2021)
 
