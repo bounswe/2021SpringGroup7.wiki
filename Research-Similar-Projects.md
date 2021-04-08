@@ -107,8 +107,8 @@ If users want to hide their identities, they can use the application anonymously
 - As mentioned above, people under a certain age are prevented from using apps due to the damages that may arise as a result of the ability to track the location of people.
 
 ### Badge System:
-Social networks are mostly driven by user-generated content, e.g., posts, photos and location checkins. To incentivize users’ participations and steer their online activities, many social networks start to offer users various kinds of rewards for their contributions to the networks.
-- 
+
+- Social networks are mostly driven by user-generated content, e.g., posts, photos and location checkins. To incentivize users’ participations and steer their online activities, many social networks start to offer users various kinds of rewards for their contributions to the networks.
 
 ## Similar Applications
 
