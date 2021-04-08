@@ -31,6 +31,10 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 1 hr 30 min\
 > Type of work: Meeting
 
+> Task: Edited [Requirements page](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) to correct my part as we discussed in the meeting and ordered Functional requirement topics based on their importance. \
+> Duration: 45 min\
+> Type of work: Documentation
+
 ##### Issue(s) That I Created
 - [Creating a Slack poll](https://github.com/bounswe/2021SpringGroup7/issues/20)
 - [Reading Project Descriptions & Voting for Poll](https://github.com/bounswe/2021SpringGroup7/issues/21)
