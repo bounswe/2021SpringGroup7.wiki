@@ -7,7 +7,7 @@
 > Duration: 1 hour on 02.04.2021\
 > Type of work: Research
 
-> Task: Finding questions.\
+> Task: Finding questions. We seperately found questions and review them in meeting 4. \
 > Duration: 1 hour on 05.04.2021\
 > Type of work: Documentation
 
@@ -15,12 +15,28 @@
 > Duration: 2 hours on 06.04.2021\
 > Type of work: Meeting
 
-> Task: Documenting meeting notes. \
+> Task: Review and eliminating similar questions in [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions) page. \
+> Duration: 30 minutes on 06.04.2021\
+> Type of work: Documentation
+
+> Task: Documenting [meeting notes](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021)). \
 > Duration: 30 minutes on 07.04.2021\
 > Type of work: Documentation
 
+> Task: Documenting [weekly personal effort](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal-Personal-Efforts). \
+> Duration: 30 minutes on 08.04.2021\
+> Type of work: Documentation
 
+##### Issues worked on
+* [Documenting meeting notes](https://github.com/bounswe/2021SpringGroup7/issues/31)
+* [Determining questions to ask to customer](https://github.com/bounswe/2021SpringGroup7/issues/25)
+* [Documenting personal effort](https://github.com/bounswe/2021SpringGroup7/issues/39)
 
+##### References
+* https://github.com/bounswe/2021SpringGroup7/wiki/Questions
+* https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal-Personal-Efforts
+* https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021)
+* (for analyzing) https://github.com/bounswe/bounswe2018group7
 
 ## Week 1 (23.03.2021 - 30.03.2021)
 
@@ -82,6 +98,5 @@
 - [Summarizing Github Repository Research](https://github.com/bounswe/2021SpringGroup7/issues/7)
 - [Open Personal Effort Pages and Write Efforts Done in This Week](https://github.com/bounswe/2021SpringGroup7/issues/18)
 
-## Week 2 (30.03.2021 - 06.04.2021)
 
 
