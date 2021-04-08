@@ -2,6 +2,43 @@ On this page, I write about the efforts I have made for our project.
 
 # Weeks
 
+## Week 2 (30.03.2021 - 06.04.2021)
+
+#### Efforts
+
+##### 02.04.2021
+> Task: We had a meeting on what we need to do this week and task sharing.\
+> Duration: 1 hours\
+> Type of work: Meeting
+
+##### 03.04.2021
+> Task: Understanding the project and planning research of related projects page\
+> Duration: 1 hours\
+> Type of work: Research
+
+##### 05.04.2021
+
+> Task: I reviewed the research of related project page prepared by my teammate, and made additions and arrangements.\
+> Duration: 1 hours\
+> Type of work: Documentation
+
+##### 05.04.2021
+
+> Task: Researching similar projects and adding informations and my comments to wiki page\
+> Duration: 3 hours\
+> Type of work: Research & Documentation
+
+##### 06.04.2021
+> Task: I explained what I did on the subjects I worked on, and we discussed these issues with my teammates.\
+> Duration: 1 hours\
+> Type of work: Meeting
+
+##### Research Links
+* https://glympse.com/platform/ (Glympse)
+* https://time.com/3694578/you-asked-what-is-yik-yak/ and https://en.wikipedia.org/wiki/Yik_Yak (YikYak)
+* [Research platforms similar to our projects](https://github.com/bounswe/2021SpringGroup7/issues/22)
+* https://www.commonsensemedia.org/app-reviews/gowalla and https://en.wikipedia.org/wiki/Gowalla (Gowalla)
+
 ## Week 1 (23.03.2021 - 30.03.2021)
 
 #### Efforts
