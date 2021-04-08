@@ -91,4 +91,7 @@ Links to Weeks:
 * https://getstream.io/blog/designing-activity-stream-newsfeed-w3c-spec/
 * https://www.w3.org/TR/activitystreams-core/
 * https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/
+* https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document
+* https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5
+* https://gdpr-info.eu
 
