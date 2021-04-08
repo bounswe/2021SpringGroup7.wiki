@@ -13,7 +13,7 @@
 
 > Task : Made some research about the format and general sections for Requirement documentation\
 > Duration : 30 minutes\
-> Type : Research
+> Type : Research\
 > References :
 > - https://www.geeksforgeeks.org/software-engineering-requirements-elicitation/
 > - https://www.apriorit.com/dev-blog/699-requirement-elicitation
