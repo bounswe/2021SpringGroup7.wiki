@@ -1,6 +1,40 @@
 Hi, these are my personal efforts week by week
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
+- [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-30032021---06042021)
+
+### Week 2 (30.03.2021 - 06.04.2021)
+
+#### Efforts
+
+> Task: Attending Meeting for task assignment\
+> Duration: 1 hr 10 min\
+> Type of work: Meeting
+
+> Task: Examining questions of previous groups  \
+> Duration: 30 min\
+> Type of work: Documentation
+
+> Task: Preparing and Documenting Questions \
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Attending Meeting (for review of completed tasks) \
+> Duration: 2 hrs 10 min\
+> Type of work: Meeting
+
+> Task: Classifying Questions\
+> Duration: 1 hr\
+> Type of work: Documentation
+
+##### Issue(s) That I Created
+- [Classifying Questions](https://github.com/bounswe/2021SpringGroup7/issues/32)
+- [Creating Label for Meetings](https://github.com/bounswe/2021SpringGroup7/issues/29)
+
+
+
+
+
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
