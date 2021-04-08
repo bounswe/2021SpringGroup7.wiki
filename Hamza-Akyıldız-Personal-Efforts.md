@@ -33,6 +33,7 @@ Hi, you can find my contribution to our project in this page.
 
 ##### Issues
 * [Issue 25](https://github.com/bounswe/2021SpringGroup7/issues/27)
+* [Issue 38](https://github.com/bounswe/2021SpringGroup7/issues/38)
 
 ##### Research Links
 * [Requirements](https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/)
