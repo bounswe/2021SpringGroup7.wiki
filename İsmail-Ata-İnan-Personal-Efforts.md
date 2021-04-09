@@ -46,7 +46,7 @@
 > Duration : 2,5 hours\
 > Type : Meeting
 
-> Task : Corrected typos, added missing features and sections on [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after the review meeting\
+> Task : Corrected typos, added missing features and sections on [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after the [review meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021))\
 > Duration : 1 hour\
 > Type : Review/Documentation
 
