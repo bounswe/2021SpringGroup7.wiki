@@ -30,7 +30,7 @@
 > Duration : 15 minutes\
 > Type : Wiki Documentation
 
-> Task : Organized a meeting on 4th of April and listed all the Requirements in a Google Document\
+> Task : Organized a meeting on 4th of April and listed all the Requirements in a Google Document with [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın) and [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)\
 > Duration : 2,5 hours\
 > Type : Meeting/Teamwork
 
