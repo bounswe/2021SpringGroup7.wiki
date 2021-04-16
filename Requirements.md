@@ -96,17 +96,19 @@
 ### **1.3 Admin Requirements**
 - **1.3.1** Admins shall be able to login to the system by entering username and password.
 - **1.3.2** Admins shall be able to review any content that is reported by users.
-- **1.3.3** Admins shall be able to ban any account in the application permanently or temporarily.    
-- **1.3.4** Admins shall be able to remove the ban on the users' account that is banned.   
-- **1.3.5** Admins shall be able to delete any of the these :
+- **1.3.3** Admins shall be able to filter reported contents.  
+- **1.3.4** Admins shall be able to ban any account in the application permanently or temporarily.    
+- **1.3.5** Admins shall be able to remove the ban on the users' account that is banned.   
+- **1.3.6** Admins shall be able to delete any of the these :
     - posts
     - comments
     - captions
     - tags
     - locations
-- **1.3.6** Admins shall be able to see deleted contents by admins.  
-- **1.3.7** Admins shall be able to undelete any content that is deleted by admins. 
-- **1.3.8** Admins shall be able to use any search functions that are used by users.   
+- **1.3.7** Admins shall be able to see deleted contents by admins.  
+- **1.3.8** Admins shall be able to undelete any content that is deleted by admins. 
+- **1.3.9** Admins shall be able to use any search functions that are used by users.   
+
   
 
 ### **1.4 System Requirements**
