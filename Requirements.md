@@ -94,7 +94,7 @@
 - **1.2.3** Guests shall be able to search and view locations, shall not be able to search or view users.
 
 ### **1.3 Admin Requirements**
-- **1.3.1** Admins shall be able to do anything users can do.
+- **1.3.1** Admins shall be able to review any content that is reported by users.
 - **1.3.2** Admins shall be able to ban any account in the application permanently.
 - **1.3.3** Admins shall be able to delete any of the these :
     - posts
