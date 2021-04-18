@@ -1,3 +1,5 @@
+Random Guest.png
+
 ## Persona
 - Pelinsu Tilki is a third year university student and she studies Computer Engineering.
 - She is 23 years old.
