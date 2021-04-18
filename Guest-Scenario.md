@@ -1,40 +1,40 @@
 ## Persona
-Pelinsu Tilki is a third year university student and she studies Computer Engineering.
-She is 23 years old.
-She likes music and dancing especially salsa.
-She really likes TikTok.
-She loves going night clubs with her friends but she can hardly find time for it because of the work load of the courses.
+- Pelinsu Tilki is a third year university student and she studies Computer Engineering.
+- She is 23 years old.
+- She likes music and dancing especially salsa.
+- She really likes TikTok.
+- She loves going night clubs with her friends but she can hardly find time for it because of the work load of the courses.
 
 ## Story
-Pelinsu is a computer engineering student at Bogazici University.
-Due to the pandemic, she generally stays home with her family in İzmir.
-She can not stay in İstanbul for long since she does not have a accomodation place.
-She misses her friends and school too much.
-She wants to feel like she is in South Campus by reading some recent stories taking place in South Campus.
+- Pelinsu is a computer engineering student at Bogazici University.
+- Due to the pandemic, she generally stays home with her family in İzmir.
+- She can not stay in İstanbul for long since she does not have a accomodation place.
+- She misses her friends and school too much.
+- She wants to feel like she is in South Campus by reading some recent stories taking place in South Campus.
 
 ## Preconditions
-She is not a currently registered user of the application.
+- She is not a currently registered user of the application.
 
 
 ## Goals
-She wants to do a search to see the posts taking place in Albert Long Hall.
-She wants to read a recent story about Albert Long Hall.
-She wants to see photos of Albert Long Hall since she misses her school in the pandemic.
+- She wants to do a search to see the posts taking place in Albert Long Hall.
+- She wants to read a recent story about Albert Long Hall.
+- She wants to see photos of Albert Long Hall since she misses her school in the pandemic.
 
 ## Acceptance Criteria
-1.2.1 Guests shall be able to create a new account by choosing a password (email confirmation) and providing email, username (name, location, birthday optionally).
-1.2.2 Guests shall be able to login to the system by entering username and password if they already have an account.
-1.2.3 Guests shall be able to search and view locations, shall not be able to search or view users.
+- **1.2.1** Guests shall be able to create a new account by choosing a password (email confirmation) and providing email, username (name, location, birthday optionally).
+- **1.2.2** Guests shall be able to login to the system by entering username and password if they already have an account.
+- **1.2.3** Guests shall be able to search and view locations, shall not be able to search or view users.
 
 ## Scenario
-She enters the application without registering.
-She comes to the main page.
-She sees a “Sign Up” option at the center and a search bar at the top.
-She clicks to the search bar.
-She writes “Albert Long Hall”.
-She clicks the search button.
-From the search results, she selects the first option which corresponds to “Albert Long Hall” in Boğaziçi University.
-She sees posts about “Albert Long Hall” in chronological order.
-She chooses a post to see it in more detail.
-She scrolls through the photos in the post.
-She tries to write a comment to that however a screen appears, which requires her to sign in to application.
+- She enters the application without registering.
+- She comes to the main page.
+- She sees a “Sign Up” option at the center and a search bar at the top.
+- She clicks to the search bar.
+- She writes “Albert Long Hall”.
+- She clicks the search button.
+- From the search results, she selects the first option which corresponds to “Albert Long Hall” in Boğaziçi University.
+- She sees posts about “Albert Long Hall” in chronological order.
+- She chooses a post to see it in more detail.
+- She scrolls through the photos in the post.
+- She tries to write a comment to that however a screen appears, which requires her to sign in to application.
