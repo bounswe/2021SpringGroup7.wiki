@@ -59,18 +59,13 @@ Explore new stations all around the world. (recommendation)
 - He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.
 - He selects the top liked post about a cat named “Cat Abbas”.
 - He likes the story.
-- ![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)\
+- ![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)
 - He comments on the story.
-- ![comment](https://user-images.githubusercontent.com/56518226/115159422-b4e1bd00-a09b-11eb-9aa1-91f34edb24f7.png)\
+- ![comment](https://user-images.githubusercontent.com/56518226/115159422-b4e1bd00-a09b-11eb-9aa1-91f34edb24f7.png)
 - After commenting, he goes to the search page to see recommended places.
 - He sees recommended railroad stations.(Haydarpaşa Tren İstasyonu, Grand Central Terminal, )
 - He sees a post about Grand Central Terminal.
 - He likes the post.
 - ![recomendation (1)](https://user-images.githubusercontent.com/56518226/115159353-692f1380-a09b-11eb-830f-6b481a671f71.png)
-He goes to the search page and clicks “what is nearby button”.
-He sees places that are nearby to him.
-He selects on a place.
-He sees the top liked stories about the place.
-
 
 
