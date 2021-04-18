@@ -15,6 +15,10 @@ Hi, this is my contribution efforts to our project.
 > Duration: 1 hours\
 > Type of work: Meeting
 
+> Task: Creating a team in Figma for simultaneously develop mockup\
+> Duration: 15 minutes\
+> Type of work: Research 
+
 > Task: Preparing scenarios and deciding how we can do mockups\
 > Duration: 2 hours\
 > Type of work: Documentation
@@ -33,6 +37,8 @@ Hi, this is my contribution efforts to our project.
 
 ##### Issues
 
+* [Create Figma Team] (https://github.com/bounswe/2021SpringGroup7/issues/42)
+* [Create Guest Scenarios] (https://github.com/bounswe/2021SpringGroup7/issues/46)
 * [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
 
 ##### Links
