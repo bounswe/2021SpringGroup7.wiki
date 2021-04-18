@@ -16,12 +16,12 @@ Lastly he wants to explore new stations all around the world.
 ## Scenarios
 - **User In Android Scenario**
     - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android))
-    - [**User Searching Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Android))
-    - [**User Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Android))
+    - [**User Searching & Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Android))
+    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Android))
 - **User In Web Scenario**
     - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Web))
-    - [**User Searching Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Web))
-    - [**User Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Web))
+    - [**User Searching & Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Web))
+    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Web))
 ## Precondition
 - He is already logged in to the application.
 - He posted some stories and photos before.
