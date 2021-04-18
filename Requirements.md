@@ -106,8 +106,7 @@
     - tags
     - locations
 - **1.3.7** Admins shall be able to see deleted contents by admins.  
-- **1.3.8** Admins shall be able to undelete any content that is deleted by admins. 
-- **1.3.9** Admins shall be able to use any search functions that are used by users.   
+- **1.3.8** Admins shall be able to use any search functions that are used by users.   
 
   
 
