@@ -10,9 +10,11 @@ He wants to look at *cat* stories of the Haydarpasa Train Station that he recent
 - He is following other users.
 
 ## Goals
-- He He wants to search for cat stories of Haydarpasa Train Station at 2010's and view top stories.
+- He wants to search for cat stories of Haydarpasa Train Station at 2010's and view top stories.
+- He wants to contribute a story by commenting and liking.
 
 ## Acceptance Criteria
+- **1.1.3.12** Users should be able to see the liked posts and comments of other users that they follow or users that have public profile
 - **1.1.4.1** Users shall be able search locations by their name.
 - **1.1.4.2** Users shall be able to do semantic search by using tags.
 - **1.1.4.3** Users shall be able to filter the posts that were shared from a location by time.
@@ -25,11 +27,18 @@ He wants to look at *cat* stories of the Haydarpasa Train Station that he recent
 
 **4.** He searches about Haydarpaşa train station to read about the stories of the past. \
 **5.** He filters the posts to the 2010’s and filters the tags to cats.
-- ![locations])
+- ![locations]
 
 **6.** He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.
 
 - ![başlangıç (2)]
+
+**7.** He selects the top liked post about a cat named “Cat Abbas”. \
+**8.** He likes the story.
+- ![posta basınca]
+
+**9.** He comments on the story.
+- ![comment]
 
 
 
