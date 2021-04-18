@@ -2,7 +2,7 @@
 
 
 ## Persona
-![1freth](https://user-images.githubusercontent.com/56518226/115159089-1acd4500-a09a-11eb-9d93-8f88f18d62eb.jpg =100x20)
+![1freth](https://user-images.githubusercontent.com/56518226/115159089-1acd4500-a09a-11eb-9d93-8f88f18d62eb.jpg)
 Salih YILMAZ is a railroad officer who travelled to lots of cities because of his job. He has a wide variety of memories in different cities. He knows Turkish and a little German. He lives in Ankara now.
 55 years old
 likes to travel and tell stories to his friends, closer ones… Especially he likes to talk about railway stations. 
@@ -12,9 +12,9 @@ Lately he has become nostalgic and He wants to share a photo of a railway statio
 Also wants to look at stories of the Haydarpasa train station that he recently talked with a friend. (searching, filtering)
 Explore new stations all around the world. (recommendation)
 ## Precondition
-He is already logged in to platform
-He posted some stories and photos before.
-He is following other users and places.
+*He is already logged in to platform
+*He posted some stories and photos before.
+*He is following other users and places.
 ## Goals
 He wants to share a story and photo from the 90's about Konya station.
 He wants to search for other stories and photos about railway stations or other places that he is curious about.
