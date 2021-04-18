@@ -2,7 +2,7 @@
 
 
 ## Persona
-![1freth](https://user-images.githubusercontent.com/56518226/115159089-1acd4500-a09a-11eb-9d93-8f88f18d62eb.jpg = 100x20)
+![1freth](https://user-images.githubusercontent.com/56518226/115159089-1acd4500-a09a-11eb-9d93-8f88f18d62eb.jpg =100x20)
 Salih YILMAZ is a railroad officer who travelled to lots of cities because of his job. He has a wide variety of memories in different cities. He knows Turkish and a little German. He lives in Ankara now.
 55 years old
 likes to travel and tell stories to his friends, closer ones… Especially he likes to talk about railway stations. 
