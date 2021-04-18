@@ -12,11 +12,11 @@
 - **User In Android Scenario**
     - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android))
     - [**User Searching & Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Android))
-    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Android))
+    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Android))
 - **User In Web Scenario**
     - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Web))
     - [**User Searching & Interaction Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Web))
-    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Interaction-Scenario-(Web))
+    - [**User Recommendation Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Web))
 
 
 ## Goals
