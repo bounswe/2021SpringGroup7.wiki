@@ -35,13 +35,13 @@ Explore new stations all around the world. (recommendation)
 - He is at the main page.
 - He sees the recent posts about the people and places he followed.
 
-**![başlangıç](https://user-images.githubusercontent.com/56518226/115159247-e8701780-a09a-11eb-9fe0-e4974b103638.png)**
+- ![başlangıç](https://user-images.githubusercontent.com/56518226/115159247-e8701780-a09a-11eb-9fe0-e4974b103638.pngstyle=centerme)
 
 - He clicks to share a new post button.
 - He writes a new story about the Konya Train Station
 - He adds a photo, date, location and tags describing the story
 - Then he posts the story.
-**![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)**
+![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)
 
 - He remembers an additional info about the story that he posted about Konya Train Station.
 - He goes to his profile page.
