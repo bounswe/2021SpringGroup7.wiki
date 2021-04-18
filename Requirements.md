@@ -28,12 +28,13 @@
 **27. Reply :** A function that allows the user to respond to a comment or a reply.  
 **28. Report :** Reporting any content that is in violations of the our Terms of Use.  
 **29. Search :** Trying to find a location, user or a post.  
-**30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.    
-**31. System:** Software of the product.  
-**32. Tag :** Keyword added to a social media post to categorize content.  
-**33. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
-**34. User :** Whoever has an account with which a user can successfully login to the system.  
-**35. Username :** A character string that identify a user.  
+**30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.
+**31. Story :** An account of past event in someone's life.
+**32. System:** Software of the product.  
+**33. Tag :** Keyword added to a social media post to categorize content.  
+**34. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
+**35. User :** Whoever has an account with which a user can successfully login to the system.  
+**36. Username :** A character string that identify a user.  
 
 ## 1. Functional Requirements
 
