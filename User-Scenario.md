@@ -1,26 +1,34 @@
-# User Story (Page Name)
-
-
+![portrait-senior-coffee-mug-16618148](https://user-images.githubusercontent.com/35612610/115160442-cbd6de00-a0a0-11eb-94d7-660e7a081655.jpg)
 ## Persona
-![1freth] (https://user-images.githubusercontent.com/56518226/115159089-1acd4500-a09a-11eb-9d93-8f88f18d62eb.jpg)
-Salih YILMAZ is a railroad officer who travelled to lots of cities because of his job. He has a wide variety of memories in different cities. He knows Turkish and a little German. He lives in Ankara now.
-55 years old
-likes to travel and tell stories to his friends, closer ones… Especially he likes to talk about railway stations. 
-He sees these stories as his heritage, feels responsible to share them with more people.
+- Salih YILDIZ is a railroad officer.
+- He is 55 years old. 
+- He lives in Ankara now.
+- He knows Turkish, English and a little German. 
+- He has travelled lots of cities because of his job and saved many memories from different cities. 
+- He likes to travel and tell stories to his closer ones. Especially he likes to talk about railway stations. 
+- He sees these memories as his heritage, feels responsible to share them with more people.
+
 ## Story
-Lately he has become nostalgic and He wants to share a photo of a railway station that he used to work in. (posting)
-Also wants to look at stories of the Haydarpasa train station that he recently talked with a friend. (searching, filtering)
-Explore new stations all around the world. (recommendation)
+Lately he has become nostalgic and he wants to share a story about Konya Train Station which he used to work in.
+Also he wants to look at *cat* stories of the Haydarpasa Train Station that he recently talked with a friend about this. 
+Lastly he wants to explore new stations all around the world.
+
+## Scenarios
+- [User Story Sharing & Editing]()
+- [User Searching]()
+
 ## Precondition
-- He is already logged in to platform
+- He is already logged in to the application.
 - He posted some stories and photos before.
-- He is following other users and places.
+- He is following other users.
+
 ## Goals
 - He wants to share a story and photo from the 90's about Konya station.
-- He wants to search for other stories and photos about railway stations or other places that he is curious about.
+- He wants to edit the post that he shared to add new information or to fix typos.
+- He wants to search for cat stories of Haydarpasa Train Station.
 - He wants to see recommended places to explore the stories about these places which are recommended by his interest. 
 - He wants to explore nearby places which he is currently close to.
-- He wants to edit the post that he shared to add new information or to fix typos.
+
 ## Acceptance Criteria
 - He shall be able to comment and like posts.
 - He shall view the posts about the users and places that he followed.
