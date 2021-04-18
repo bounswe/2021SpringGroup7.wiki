@@ -37,8 +37,8 @@ Hi, this is my contribution efforts to our project.
 
 ##### Issues
 
-* [Create Figma Team] (https://github.com/bounswe/2021SpringGroup7/issues/42)
-* [Create Guest Scenarios] (https://github.com/bounswe/2021SpringGroup7/issues/46)
+* [Create Figma Team](https://github.com/bounswe/2021SpringGroup7/issues/42)
+* [Create Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/46)
 * [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
 
 ##### Links
