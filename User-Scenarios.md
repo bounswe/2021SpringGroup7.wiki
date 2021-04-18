@@ -14,8 +14,12 @@ Also he wants to look at *cat* stories of the Haydarpasa Train Station that he r
 Lastly he wants to explore new stations all around the world.
 
 ## Scenarios
-- [**User In Android Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-In-Android-Scenario)
-- [**User In Web Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-In-Web-Scenario)
+- **User In Android Scenario**
+    - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android))
+    - [**User Searching Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Android))
+- **User In Web Scenario**
+    - [**User Sharing & Editing Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Web))
+    - [**User Searching Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching-Scenario-(Web))
 
 ## Precondition
 - He is already logged in to the application.
