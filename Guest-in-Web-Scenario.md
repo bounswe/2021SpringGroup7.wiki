@@ -32,6 +32,7 @@
 1. She enters the application without registering.
 2. She comes to the main page.
 3. She sees a “Sign Up” option at the center and a search bar at the top.
+![1  foto](https://user-images.githubusercontent.com/55616483/115159379-88c63c00-a09b-11eb-9d90-ad9a87518bfd.png)
 4. She clicks to the search bar.
 5. She writes “Boğaziçi Manzara”.
 6. She clicks the search button.
