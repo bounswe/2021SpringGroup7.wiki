@@ -50,7 +50,7 @@
 
 - #### **1.1.2 Posting**
     - **1.1.2.1** Users shall be able to create posts with a photo or video.
-    - **1.1.2.2** Users shall be able to add tags and captions to their posts.
+    - **1.1.2.2** Users shall be able to add tags and stories to their posts.
     - **1.1.2.3** Users shall be able to specify time in their posts to declare when the photo or video in the post is filmed.
     - **1.1.2.4** Users shall be able to edit and delete their own posts.
     - **1.1.2.5** Users shall be able to like the post of their followings.
@@ -97,13 +97,13 @@
 ### **1.3 Admin Requirements**
 - **1.3.1** Admins shall be able to login to the system by entering username and password.
 - **1.3.2** Admins shall be able to review any content that is reported by users.
-- **1.3.3** Admins shall be able to filter reported contents for the types of posts, comments, captions, tags and locations.  
+- **1.3.3** Admins shall be able to filter reported contents for the types of posts, comments, stories, tags and locations.  
 - **1.3.4** Admins shall be able to ban any account in the application permanently or temporarily.    
 - **1.3.5** Admins shall be able to remove the ban on the users' account that is banned.   
 - **1.3.6** Admins shall be able to delete any of the these :
     - posts
     - comments
-    - captions
+    - stories
     - tags
     - locations
 - **1.3.7** Admins shall be able to see deleted contents by admins.  
