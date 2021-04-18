@@ -35,7 +35,7 @@ Explore new stations all around the world. (recommendation)
 - He is at the main page.
 - He sees the recent posts about the people and places he followed.
 
-- ![başlangıç](https://user-images.githubusercontent.com/56518226/115159247-e8701780-a09a-11eb-9fe0-e4974b103638.png)
+- ![başlangıç (2)](https://user-images.githubusercontent.com/56518226/115159797-8e248600-a09d-11eb-9e41-03156d5631fb.png)
 
 - He clicks to share a new post button.
 - He writes a new story about the Konya Train Station
