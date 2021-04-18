@@ -1,6 +1,28 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 3 (06.04.2021 - 13.04.2021)
+
+##### Efforts
+
+> Task: We had meeting and talked about what we did and will do.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: We had meeting with assistant to talked about what should be done.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Thinking about potential scenarios\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Research for mockup\
+> Duration: 1 hour\
+> Type of work: Repository
+
 ### Week 2 (30.03.2021 - 06.04.2021)
+
+##### Efforts
 
 > Task: We had meeting and talked about what we will do.\
 > Duration: 1 hours\
