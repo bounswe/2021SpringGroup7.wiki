@@ -29,14 +29,14 @@ Random Guest.png
 - **1.2.3** Guests shall be able to search and view locations, shall not be able to search or view users.
 
 ## Scenario
-- She enters the application without registering.
-- She comes to the main page.
-- She sees a “Sign Up” option at the center and a search bar at the top.
-- She clicks to the search bar.
-- She writes “Albert Long Hall”.
-- She clicks the search button.
-- From the search results, she selects the first option which corresponds to “Albert Long Hall” in Boğaziçi University.
-- She sees posts about “Albert Long Hall” in chronological order.
-- She chooses a post to see it in more detail.
-- She scrolls through the photos in the post.
-- She tries to write a comment to that however a screen appears, which requires her to sign in to application.
+1. She enters the application without registering.
+2. She comes to the main page.
+3. She sees a “Sign Up” option at the center and a search bar at the top.
+4. She clicks to the search bar.
+5. She writes “Albert Long Hall”.
+6. She clicks the search button.
+7. From the search results, she selects the first option which corresponds to “Albert Long Hall” in Boğaziçi University.
+8. She sees posts about “Albert Long Hall” in chronological order.
+9. She chooses a post to see it in more detail.
+10. She scrolls through the photos in the post.
+11. She tries to write a comment to that however a screen appears, which requires her to sign in to application.
