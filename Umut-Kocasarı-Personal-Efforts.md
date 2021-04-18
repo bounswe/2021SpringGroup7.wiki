@@ -1,5 +1,26 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 4 (13.04.2021 - 20.04.2021)
+
+##### Efforts
+
+> Task: We had meeting and talked about what we will do about mockups and scenarios.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: We had meeting and talked about what has been done and told each other.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Creating a scenario\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Preparing the mockup for guest at website\
+> Duration: 8 hours\
+> Type of work: Repository
+
+
 ### Week 3 (06.04.2021 - 13.04.2021)
 
 ##### Efforts
