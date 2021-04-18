@@ -7,6 +7,41 @@ Hi, this is my contribution efforts to our project.
 
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-2-30032021---06042021)
 
+- [3rd Week (13.04.2021 - 19.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-3-13042021---19042021)
+
+### Week 3 (13.04.2021 - 19.04.2021)
+
+> Task: We had meeting, talked about what we will do and distribute issues.\
+> Duration: 1 hours\
+> Type of work: Meeting
+
+> Task: Preparing scenarios and deciding how we can do mockups\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+> Task: Creating docs and we write scenarios related with application users which are guest\
+> Duration: 1 hours\
+> Type of work: Documentation
+
+> Task: Creating mockups in Figma\
+> Duration: 3 hours\
+> Type of work: Research & Documentation
+
+> Task: Reporting personal effort for the third week\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
+
+##### Links
+
+* https://github.com/bounswe/2021SpringGroup7/wiki/Guest-Scenario (Our Works)
+* https://www.figma.com/file/zfyLcx8i3WbGY10M1tfha0/Login (Mobile Mockup Template)
+* https://www.figma.com/file/8e7kO6RHUGDrfffJ198uaF/Untitled (Web Mockup Template)
+* https://docs.google.com/document/d/11amOAZoflhqqpezUSSjwkNyxHB4DyZst55bPZJNh-Jw/edit (Scenario Template Document)
+
 ### Week 2 (30.03.2021 - 06.04.2021)
 
 > Task: We had meeting, talked about what we will do and distribute issues.\
