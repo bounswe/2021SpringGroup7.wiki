@@ -1,4 +1,4 @@
-Random Guest.png
+## [**Guest in Android Scenario**](https://github.com/bounswe/2021SpringGroup7/wiki/Guest-in-Android-Scenario)
 
 ## Persona
 - Pelinsu Tilki is a third year university student and she studies Computer Engineering.
