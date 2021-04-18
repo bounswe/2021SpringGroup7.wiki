@@ -1,4 +1,3 @@
-# Admin Story
 ![](https://images.squarespace-cdn.com/content/v1/5a6fc8452278e782e8ee0133/1543791656154-YTIXFN962W7YW24LWZJJ/ke17ZwdGBToddI8pDm48kDOmZ1hGCsYXOKRiwiNZrHBZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZUJFbgE-7XRK3dMEBRBhUpx7x0F-HGMG2ehFdujU4kSlcWNcvzP6dT7KqGL-xnGQbVLHHhBb1-uDr2GdNN3-sj0/Phoebe+Buffay.jpg?format=500w)
 ## Persona
 - Regina Phalange was born in the USA. She is 22 years old. She moved to Turkey after her mom killed herself. She is a senior Computer Engineering Student at Bogazici University.
