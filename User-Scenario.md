@@ -35,38 +35,38 @@ Explore new stations all around the world. (recommendation)
 - He is at the main page.
 - He sees the recent posts about the people and places he followed.
 
-- ![başlangıç](https://user-images.githubusercontent.com/56518226/115159247-e8701780-a09a-11eb-9fe0-e4974b103638.pngstyle=centerme)
+- ![başlangıç](https://user-images.githubusercontent.com/56518226/115159247-e8701780-a09a-11eb-9fe0-e4974b103638.png)
 
 - He clicks to share a new post button.
 - He writes a new story about the Konya Train Station
 - He adds a photo, date, location and tags describing the story
 - Then he posts the story.
-![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)
+- ![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)
 
 - He remembers an additional info about the story that he posted about Konya Train Station.
 - He goes to his profile page.
 - He selects the edit button on the post about Konya Train Station.
-**![profil](https://user-images.githubusercontent.com/56518226/115159293-21a88780-a09b-11eb-82c2-0dfd65f15578.png)**
+- ![profil](https://user-images.githubusercontent.com/56518226/115159293-21a88780-a09b-11eb-82c2-0dfd65f15578.png)
 - He adds additional information that he remembered.
 - He saves the post.
-**![edit](https://user-images.githubusercontent.com/56518226/115159311-371db180-a09b-11eb-93bd-26b6c72ba52a.png)**
+- ![edit](https://user-images.githubusercontent.com/56518226/115159311-371db180-a09b-11eb-93bd-26b6c72ba52a.png)
 - After saving the post, he goes to the search page.
 - He searches about Haydarpaşa.
-**![search](https://user-images.githubusercontent.com/56518226/115159363-73e9a880-a09b-11eb-84f7-ea18ac34beb9.png)**
+- ![search](https://user-images.githubusercontent.com/56518226/115159363-73e9a880-a09b-11eb-84f7-ea18ac34beb9.png)
 - He searches about Haydarpaşa train station to read about the stories of the past.
 - He filters the posts to the 2010’s and filters the tags to cats.
-**![locations](https://user-images.githubusercontent.com/56518226/115159385-8d8af000-a09b-11eb-9bc2-a42761ebe776.png)**
+- ![locations](https://user-images.githubusercontent.com/56518226/115159385-8d8af000-a09b-11eb-9bc2-a42761ebe776.png)
 - He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.
 - He selects the top liked post about a cat named “Cat Abbas”.
 - He likes the story.
-**![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)\**
+- ![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)\
 - He comments on the story.
-**![comment](https://user-images.githubusercontent.com/56518226/115159422-b4e1bd00-a09b-11eb-9aa1-91f34edb24f7.png)\**
+- ![comment](https://user-images.githubusercontent.com/56518226/115159422-b4e1bd00-a09b-11eb-9aa1-91f34edb24f7.png)\
 - After commenting, he goes to the search page to see recommended places.
 - He sees recommended railroad stations.(Haydarpaşa Tren İstasyonu, Grand Central Terminal, )
 - He sees a post about Grand Central Terminal.
 - He likes the post.
-**![recomendation (1)](https://user-images.githubusercontent.com/56518226/115159353-692f1380-a09b-11eb-830f-6b481a671f71.png)**
+- ![recomendation (1)](https://user-images.githubusercontent.com/56518226/115159353-692f1380-a09b-11eb-830f-6b481a671f71.png)
 He goes to the search page and clicks “what is nearby button”.
 He sees places that are nearby to him.
 He selects on a place.
