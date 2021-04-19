@@ -41,7 +41,7 @@ On this page, I write about the efforts I have made for our project.
 > Type of work: Documentation
 
 ##### Research Links
-* [what is a mockup?](https://design.tutsplus.com/tutorials/what-is-a-mockup--cms-32231)
+* [What is a Mockup?](https://design.tutsplus.com/tutorials/what-is-a-mockup--cms-32231)
 
 ## Week 2 (30.03.2021 - 06.04.2021)
 
