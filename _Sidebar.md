@@ -33,6 +33,7 @@
 - [**Meeting #3 (02.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021))
 - [**Meeting #4 (06.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021))
 - [**Meeting #5 (15.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021))
+- [**Meeting #6 (18.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021))
 
 ## Research on Git and Github
 
