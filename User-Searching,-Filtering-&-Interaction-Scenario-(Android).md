@@ -31,8 +31,6 @@ Salih has met with his close friend recently. While talking about interesting th
 
 **6.** He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.
 
-- ![başlangıç (2)](https://user-images.githubusercontent.com/56518226/115159797-8e248600-a09d-11eb-9e41-03156d5631fb.png) 
-
 **7.** He selects the top liked post about a cat named “Cat Abbas”. \
 **8.** He likes the story.
 - ![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)
