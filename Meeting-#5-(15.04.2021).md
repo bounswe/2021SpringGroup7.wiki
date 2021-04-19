@@ -53,6 +53,8 @@
 |  5  | Ramazan Bulut, Hamza Akyıldız, Efe Şabanoğlu | Creating Admin Scenarios and Mockups | <day>17 <month>April *@17:00<time>* <br /> Saturday<day of the week>|
 |  6  | İsmail Ata İnan | Updating the Glossary in Requirements | <day>18 <month>April *@17:00<time>* <br /> Sunday<day of the week>|
 |  7  | Hamza Akyıldız | Rearrangement of Admin Requirements | <day>18 <month>April *@17:00<time>* <br /> Sunday<day of the week>|
+|  8  | Abdulkadir Elmacı | Take meeting notes and upload it to GitHub | <day>19 <month>April *@23:59<time>* <br /> Sunday<day of the week>|
+
 
 
 
