@@ -5,6 +5,47 @@ On this page, I write about the efforts I have made for our project.
 
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-30032021---06042021)
 
+## Week 4 (13.04.2021 - 20.04.2021)
+
+#### Efforts
+
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu-Personal-Efforts/_edit#week-3-06042021---13042021)
+
+### Week 4 (13.04.2021 - 20.04.2021)
+
+##### Efforts
+
+##### 15.04.2021
+> Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021))  \
+> Duration: 2 hrs\
+> Type of work: Meeting 
+
+##### 17.04.2021
+> Task: Review the admin scenario and suggest edits.\
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+##### 18.04.2021
+> Task: Designing images for admin user mockups.(the reported accounts etc.)
+> Duration: 3 hr\
+> Type of work: Documentation
+
+> Task: [Weekly review meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021))\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+##### 19.04.2021
+> Task: Determining the appropriate locations for the scenario on the admin page and adding mockup images\
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Writing personal efforts for week 4 \
+> Duration: 30 min\
+> Type of work: Documentation
+
+##### Research Links
+* [what is a mockup?](https://design.tutsplus.com/tutorials/what-is-a-mockup--cms-32231)
+
 ## Week 2 (30.03.2021 - 06.04.2021)
 
 
