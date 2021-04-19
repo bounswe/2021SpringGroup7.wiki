@@ -1,5 +1,5 @@
 ## User
-- [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)
+- [Salih YILMAZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)
 
 ## Story
 Salih will be retired in a few years. Lately he has become nostalgic by thinking all the years that he worked as a railroad officer. He remembers a close friend of his who runned a restaurant in Konya Train Station, also where he worked for 5 years in 90's. He wants to tell his friend's contribution to the Konya Train Station to other people.
