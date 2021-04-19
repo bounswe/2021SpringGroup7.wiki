@@ -2,7 +2,7 @@
 - [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenario)
 
 ## Story
-He wants to explore new stations all around the world.
+Salih has worked in train stations for about 30 years and he has a lots of memories from these places. He is quite curious about other stations' stories all around the world and memories that people saved in those stations.
 
 ## Precondition
 - He is already logged in to the application.
@@ -17,7 +17,7 @@ He wants to explore new stations all around the world.
 
 ## Scenario
 **1.** He goes to the search page to see recommended places. \
-**2.** He sees recommended railroad stations.(Haydarpaşa Tren İstasyonu, Grand Central Terminal,..) \
+**2.** He sees recommended railroad stations based on his interest.(Haydarpaşa Tren İstasyonu, Grand Central Terminal,..) \
 **3.** He sees a post about Grand Central Terminal. \
 **4.** He likes the post.
 - ![recomendation (1)](https://user-images.githubusercontent.com/56518226/115159353-692f1380-a09b-11eb-830f-6b481a671f71.png)
