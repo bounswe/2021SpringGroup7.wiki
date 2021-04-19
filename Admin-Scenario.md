@@ -30,7 +30,7 @@ She wants to help people to have a good experience on learning the places’ his
 - She bans the account.
 - She returns to the main page.
 ![reported posts](https://user-images.githubusercontent.com/56563527/115264521-098a4400-a13f-11eb-8562-6fd80bfab99a.jpg)
-- She decides to check reported posts about.
+- She decides to check reported posts.
 - She filters feed into posts.
 - She sees a post. 
 ![reported a post](https://user-images.githubusercontent.com/56563527/115264797-4ce4b280-a13f-11eb-84d7-a9ff42cf21a3.jpg)
