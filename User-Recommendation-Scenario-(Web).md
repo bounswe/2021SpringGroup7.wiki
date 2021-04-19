@@ -2,7 +2,7 @@
 - [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenario)
 
 ## Story
-He wants to explore new stations all around the world.
+Salih has worked in train stations for about 30 years and he has a lots of memories from these places. He is quite curious about other stations' stories all around the world and memories that people saved in those stations.
 
 ## Precondition
 - He is already logged in to the application.
