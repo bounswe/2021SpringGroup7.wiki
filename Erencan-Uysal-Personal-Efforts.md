@@ -1,3 +1,48 @@
+## Week 3 (13.04.2021 - 20.04.2021)
+
+> Task : Had a customer meeting with assistant [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)\
+> Duration : 1.5 hourson 13.04.2021\
+> Type : Meeting
+
+> Task : Attended [the weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)) to distribute this week's assignment tasks to the people\
+> Duration : 2 hours on 15.04.2021\
+> Type : Meeting
+
+> Task : Opened the issues [Create Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/46), [Meeting about user scenarios](https://github.com/bounswe/2021SpringGroup7/issues/53), [Mockup for posting scenario for user (app)](https://github.com/bounswe/2021SpringGroup7/issues/55), [Mockup for search and recomendation scenario for user (app)](https://github.com/bounswe/2021SpringGroup7/issues/56) and [Edit user scenario page](https://github.com/bounswe/2021SpringGroup7/issues/60)\
+> Duration : 30 minutes on different days\
+> Type : Issues
+
+> Task : Attended meeting for user scenarios. We wrote scenarios in this meeting and distribute tasks for mock ups.\
+> Duration : 1.5 hours on 17.04.2021\
+> Type : Meeting/Documentation
+
+> Task : Prepared mockups in app format for user sharing and editing [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android)), user searching, filtering and interaction [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching,-Filtering-&-Interaction-Scenario-(Android)) and user recommendation [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Android)). You can see all project in [figma](https://www.figma.com/file/CuQDP1fSFOytZ0iKhXxMBN/Untitled)\
+> Duration : 6 hours on 18.04.2021\
+> Type : Design\
+
+
+> Task : Attended [the weekly group meeting on 18th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021)) to review our group work done up to now\
+> Duration : 2 hours\
+> Type : Meeting
+
+##### References :
+- https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios
+- https://www.figma.com/file/CuQDP1fSFOytZ0iKhXxMBN/Untitled 
+- https://www.figma.com/file/Kd5DB9muw7lw0bYrAHFYep/Template 
+- https://www.figma.com/file/9p5RxALdkmLWuOEVHFM0Hj/Figma-iOS-UI-Kit-(Free)-(Community)?node-id=45%3A137 
+
+##### Issues Worked On
+
+- user sharing and editing [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android)), 
+- user searching, filtering and interaction [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching,-Filtering-&-Interaction-Scenario-(Android))
+- user recommendation [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Android))
+- [Prepare Weekly Personal Effort for İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/35)
+- [Create Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/46) 
+- [Meeting about user scenarios](https://github.com/bounswe/2021SpringGroup7/issues/53)
+- [Mockup for posting scenario for user (app)](https://github.com/bounswe/2021SpringGroup7/issues/55)
+- [Mockup for search and recomendation scenario for user (app)](https://github.com/bounswe/2021SpringGroup7/issues/56)
+- [Edit user scenario page](https://github.com/bounswe/2021SpringGroup7/issues/60)\
+
 ## Week 2 (23.03.2021 - 30.03.2021)
 > Task: Meeting. Distribution of tasks.\
 > Duration: 1.5 hours on 02.04.2021\
