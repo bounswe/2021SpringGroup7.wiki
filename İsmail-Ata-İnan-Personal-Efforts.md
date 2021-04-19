@@ -40,8 +40,8 @@
 > - https://www.figma.com/file/Kd5DB9muw7lw0bYrAHFYep/Template : A free open project we inspired from
 > - https://www.figma.com/file/9p5RxALdkmLWuOEVHFM0Hj/Figma-iOS-UI-Kit-(Free)-(Community)?node-id=45%3A137 : A free open project we inspired from
 
-> Task : Shared our mockup template to other group members to integrate the design
-> Duration : 10 minutes
+> Task : Shared our mockup template to other group members to integrate the design\
+> Duration : 10 minutes\
 > Type : Design
 
 > Task : Attended [the weekly group meeting on 18th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021)) to review our group work done up to now\
