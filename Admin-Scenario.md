@@ -22,24 +22,29 @@ She wants to help people to have a good experience on learning the places’ his
 - She is already logged in.
 - She is at the main page of admin users.
 - She sees the reported profiles.
+![reported accounts](https://user-images.githubusercontent.com/56563527/115263803-633e3e80-a13e-11eb-8c51-3d61fe622ede.jpg)
 - She clicks the profile that is reported.
 - She sees a content that violates the Terms of Use
 - She decides to ban the account.
 - She attaches a note about the violation.
 - She bans the account.
 - She returns to the main page.
+![reported posts](https://user-images.githubusercontent.com/56563527/115264521-098a4400-a13f-11eb-8562-6fd80bfab99a.jpg)
 - She decides to check reported posts about.
 - She filters feed into posts.
 - She sees a post. 
+![reported a post](https://user-images.githubusercontent.com/56563527/115264797-4ce4b280-a13f-11eb-84d7-a9ff42cf21a3.jpg)
 - She decides that the post does not violate the Terms of Use.
 - She ignores the report.
 - She returns to the main page.
 - She decides to go over on reported comments.
 - She sees a comment that violates the Terms of Use
 - She deletes the comment and attaches a note about the violation.
+![comments](https://user-images.githubusercontent.com/56563527/115265007-7d2c5100-a13f-11eb-9593-a67dd39ffbf2.jpg)
 - She decides to look at users’ messages.
 - She goes to the mailbox.
 - She opens a message.
+![message](https://user-images.githubusercontent.com/56563527/115265207-af3db300-a13f-11eb-9dc5-45ce40baf855.jpg)
 - A banned user explains himself in a way that the action that he took for banning is not a violation to Terms of Use.
 - She reads the note about the violation and user excuse.
 - She decides to remove the ban.
