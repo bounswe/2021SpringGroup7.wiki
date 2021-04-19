@@ -5,8 +5,9 @@
 - He lives in Ankara now.
 - He knows Turkish, English and a little German. 
 - He has travelled lots of cities because of his job and saved many memories from different cities. 
-- He likes to travel and tell stories to his closer ones. Especially he likes to talk about railway stations. 
 - He sees these memories as his heritage, feels responsible to share them with more people.
+- He likes to travel and tell stories to other people. Especially he likes to talk about railway stations. 
+
 
 ## Scenarios
 - **User In Android Scenario**
