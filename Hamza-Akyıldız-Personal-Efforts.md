@@ -8,6 +8,10 @@ Hi, you can find my contribution to our project in this page.
 
 ##### Efforts
 
+> Task : Customer meeting with assistant Gökhan to clarify the [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions) \
+> Duration : 1.5 hours \
+> Type : Meeting
+
 > Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021))  \
 > Duration: 2 hrs\
 > Type of work: Meeting 
