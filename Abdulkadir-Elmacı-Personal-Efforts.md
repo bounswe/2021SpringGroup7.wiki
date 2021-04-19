@@ -1,6 +1,7 @@
 Links to Weeks:
 * [Week 1](#week-1-23032021---30032021)
 * [Week 2](#week-2-01042021---08042021)
+* [Week 3](#week-3-13042021---20042021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -95,3 +96,34 @@ Links to Weeks:
 * https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5
 * https://gdpr-info.eu
 
+### Week 3 (13.04.2021 - 20.04.2021)
+
+##### Efforts
+
+> Task: Had a customer meeting with Gökhan.\
+> Duration: 1.5 hours\
+> Type of work: Meeting
+
+> Task: Attended this weeks meeting to plan the week.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Wrote the notes about 15 April meeting.\
+> Duration: ~30 minutes\
+> Type of work: Documentation
+
+> Task: Discussed and created User scenarios with Rabia and Erencan.\
+> Duration: ~2 hours\
+> Type of work: Meeting
+
+> Task: Prepared the web mockups for user scenarios.\
+> Duration: 2 hour\
+> Type of work: Design
+
+> Task: Wrote my personal effort.\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [Review of the Requirements](https://github.com/bounswe/2021SpringGroup7/issues/43)
