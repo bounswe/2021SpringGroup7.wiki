@@ -8,7 +8,7 @@
 > Duration : 10 minutes\
 > Type : Planning
 
-> Task : Had a customer meeting with assistant Gökhan on 13th of April to ask our [questions]\(https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
+> Task : Had a customer meeting with assistant Gökhan on 13th of April to ask our [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)\
 > Duration : 1.5 hours\
 > Type : Meeting
 
@@ -35,9 +35,9 @@
 > Task : Prepared a mockup for [unregistered Guest in Android application scenario](https://github.com/bounswe/2021SpringGroup7/wiki/Guest-in-Android-Scenario) with [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)\
 > Duration : 5 hours\
 > Type : Design/Research\
-> References :\
-> - https://www.figma.com/file/zfyLcx8i3WbGY10M1tfha0/Login?node-id=0%3A1 : Our Android design project\
-> - https://www.figma.com/file/Kd5DB9muw7lw0bYrAHFYep/Template : A free open project we inspired from\
+> References :
+> - https://www.figma.com/file/zfyLcx8i3WbGY10M1tfha0/Login?node-id=0%3A1 : Our Android design project
+> - https://www.figma.com/file/Kd5DB9muw7lw0bYrAHFYep/Template : A free open project we inspired from
 > - https://www.figma.com/file/9p5RxALdkmLWuOEVHFM0Hj/Figma-iOS-UI-Kit-(Free)-(Community)?node-id=45%3A137 : A free open project we inspired from
 
 > Task : Shared our mockup template to other group members to integrate the design
