@@ -1,8 +1,8 @@
-- [Week 3](#week-3-13042021---20042021)
+- [Week 3 & 4](#week-34-06042021---20042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---29032021)
 
-## Week 3 (13.04.2021 - 20.04.2021)
+## Week 3 & 4 (06.04.2021 - 20.04.2021)
 
 > Task : Communicated with assistant Gökhan to organize a customer meeting\
 > Duration : 10 minutes\
