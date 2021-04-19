@@ -3,7 +3,7 @@
 ||||
 |:-: |   :-:     |:-:       |
 | :calendar: | **Date** | <month>April <day>15, 2021<year> |
-| :clock9:   | **Time** | <start time>21:30-23:3 0<the end time> |
+| :clock9:   | **Time** | <start time>21:30-23:30<the end time> |
 | :round_pushpin: | **Location** | <channel>Google Meets |
 | :dart: | **Purpose** | <topic of the weekly assignment>Scenarios and Mockups |
 
