@@ -20,6 +20,6 @@ Salih has worked in train stations for about 30 years and he has a lots of memor
 **2.** He sees recommended railroad stations.(Haydarpaşa Tren İstasyonu, Grand Central Terminal,..) \
 **3.** He sees a post about Grand Central Terminal. \
 **4.** He likes the post.
-- ![recomendation (1)]
+- ![Screen Shot 2021-04-19 at 21 45 16](https://user-images.githubusercontent.com/55738066/115287098-8aa20500-a158-11eb-80d1-830807f144c7.png)
 
 
