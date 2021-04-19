@@ -1,5 +1,5 @@
 ## User
-- [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)
+- [Salih YILMAZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)
 
 ## Story
 Salih has met with his close friend recently. While talking about interesting things that they witnessed, his friend mentioned a cat he saw in Haydarpasa Train Station in his last visit to Istanbul. Salih wants to learn this cat's story in Haydarpasa Train Station.
