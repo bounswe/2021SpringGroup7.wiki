@@ -2,7 +2,7 @@
 - [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenario)
 
 ## Story
-He wants to look at *cat* stories of the Haydarpasa Train Station that he recently talked with a friend about it. 
+Salih has met with his close friend recently. While talking about interesting things that they witnessed, his friend mentioned a cat he saw in Haydarpasa Train Station in his last visit to Istanbul. Salih wants to learn this cat's story in Haydarpasa Train Station.
 
 ## Precondition
 - He is already logged in to the application.
