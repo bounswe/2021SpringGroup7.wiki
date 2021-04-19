@@ -55,7 +55,6 @@
 - [Update the Glossary in Requirements](https://github.com/bounswe/2021SpringGroup7/issues/50)
 - [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
 - [Review of the Requirements](https://github.com/bounswe/2021SpringGroup7/issues/43)
-- [Decide the time for weekly meetings with the assistant Gökhan](https://github.com/bounswe/2021SpringGroup7/issues/33)
 - [Prepare Weekly Personal Effort for İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/35)
 
 ## Week 2 (30.03.2021 - 06.04.2021)
