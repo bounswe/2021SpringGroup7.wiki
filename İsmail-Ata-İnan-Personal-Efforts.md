@@ -1,7 +1,55 @@
-- [Week 2](#week-2-30032021---06032021)
+- [Week 3](#week-3-13042021---20042021)
+- [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---29032021)
 
-## Week 2 (30.03.2021 - 06.03.2021)
+## Week 3 (13.04.2021 - 20.04.2021)
+
+> Task : Communicated with assistant Gökhan to organize a customer meeting\
+> Duration : 10 minutes\
+> Type : Planning
+
+> Task : Had a customer meeting with assistant Gökhan on 13th of April to ask our [questions]\(https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
+> Duration : 1.5 hours\
+> Type : Meeting
+
+> Task : Attended [the weekly group meeting on 15th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)) to distribute this week's assignment tasks to the people\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Opened the issues [Create User Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/45), [Update the Glossary in Requirements](https://github.com/bounswe/2021SpringGroup7/issues/50), [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58), [Write the Answers of the Questions Asked in Customer Meetings](https://github.com/bounswe/2021SpringGroup7/issues/49) and [Upload Meeting #6 Notes](https://github.com/bounswe/2021SpringGroup7/issues/59)\
+> Duration : 20 minutes\
+> Type : Issues
+
+> Task : Updated the glossary in [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after getting feedback from the instructor and teaching assistant. For example, now it has a definition for "story".\
+> Duration : 20 minutes\
+> Type : Documentation
+
+> Task : After the assistant asked the instructor the questions in our mind that are not clarified, assistant told us the instructors' answers and I updated the [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) accordingly. Now, the locations do not have their own pages.\
+> Duration : 30 minutes\
+> Type : Question/Documentation
+
+> Task : Created [unregistered Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/wiki/Guest-Scenario) with [Umut](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı) and [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)\
+> Duration : 2.5 hours\
+> Type : Teamwork/Documentation
+
+> Task : Prepared a mockup for [unregistered Guest in Android application scenario](https://github.com/bounswe/2021SpringGroup7/wiki/Guest-in-Android-Scenario) with [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)\
+> Duration : 5 hours\
+> Type : Design/Research\
+> References :\
+> - https://www.figma.com/file/zfyLcx8i3WbGY10M1tfha0/Login?node-id=0%3A1 : Our Android design project\
+> - https://www.figma.com/file/Kd5DB9muw7lw0bYrAHFYep/Template : A free open project we inspired from\
+> - https://www.figma.com/file/9p5RxALdkmLWuOEVHFM0Hj/Figma-iOS-UI-Kit-(Free)-(Community)?node-id=45%3A137 : A free open project we inspired from
+
+> Task : Shared our mockup template to other group members to integrate the design
+> Duration : 10 minutes
+> Type : Design
+
+> Task : Attended [the weekly group meeting on 18th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021)) to review our group work done up to now\
+> Duration : 2 hours\
+> Type : Meeting
+
+
+## Week 2 (30.03.2021 - 06.04.2021)
 
 > Task: Attended [the weekly group meeting on 2nd of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021)) to distribute this week's assignment tasks to the people\
 > Duration : 75 minutes\
