@@ -5,11 +5,13 @@ On this page, I write about the efforts I have made for our project.
 
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-30032021---06042021)
 
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-4-13042021---20042021-1)
+
 ## Week 4 (13.04.2021 - 20.04.2021)
 
 #### Efforts
 
-- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu-Personal-Efforts/_edit#week-3-06042021---13042021)
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-4-13042021---20042021-1)
 
 ### Week 4 (13.04.2021 - 20.04.2021)
 
