@@ -24,12 +24,8 @@ Hi, these are my personal efforts week by week
 > Duration: 5 hr 30 min \
 > Type of work: Design
 
-> Task: Editing [User Scenarios page]((https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)) and dividing the scenario we wrote with the User group into [three sub-scenarios](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios#scenarios).\
-> Duration: 1 hr 30 min\
-> Type of work: Documentation
-
-> Task: Attending weekly review to inform our progress on tasks and discuss our work. \
-> Duration: 2 hr\
+> Task: Attending Admin Mockup Group Meeting \
+> Duration: 1 hr\
 > Type of work: Meeting
 
 ##### Issue(s) That I Created
