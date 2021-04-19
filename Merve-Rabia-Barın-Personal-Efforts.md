@@ -2,6 +2,43 @@ Hi, you can find my contribution to our project in this page.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-30032021---06042021)
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
+
+### Week 4 (13.04.2021 - 20.04.2021)
+
+##### Efforts
+
+> Task: Organized a customer meeting with our assistant to ask our requirements related questions. (13th April)\
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+> Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)) where we discussed & shared the assignment items. (15th April)\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Discussed and documented [User Scenarios](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios) with the User group.\
+> Duration: 1 hr 50 min\
+> Type of work: Meeting
+
+> Task: Prepared [Story Sharing](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Web)), [Searching & Filtering](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching,-Filtering-&-Interaction-Scenario-(Web)) Mockups for User Web Scenario. \
+> Duration: 5 hr 30 min \
+> Type of work: Design
+
+> Task: Editing [User Scenarios page]((https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)) and dividing the scenario we wrote with the User group into [three sub-scenarios](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios#scenarios).\
+> Duration: 1 hr 30 min\
+> Type of work: Documentation
+
+> Task: Attending weekly review to inform our progress on tasks and discuss our work. \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+##### Issue(s) That I Created
+- [Create User Scenario](https://github.com/bounswe/2021SpringGroup7/issues/48)
+- [Upload Meeting #5 Notes](https://github.com/bounswe/2021SpringGroup7/issues/51)
+- [Mock Up for Sharing a Story (User-Web) ](https://github.com/bounswe/2021SpringGroup7/issues/54)
+- [Mock up for Editing a Story post (User-Web) (User-Web) ](https://github.com/bounswe/2021SpringGroup7/issues/57)
+- [Mockup for Searching (User-Web) ](https://github.com/bounswe/2021SpringGroup7/issues/61)
+
 
 ### Week 2 (30.03.2021 - 06.04.2021)
 
