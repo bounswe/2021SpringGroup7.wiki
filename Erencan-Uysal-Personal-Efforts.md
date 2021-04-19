@@ -16,6 +16,10 @@
 > Duration : 1.5 hours on 17.04.2021\
 > Type : Meeting/Documentation
 
+> Task : Prepare a template mock up for user app scenarios on figma.\
+> Duration : 1 hour on 18.04.2021\
+> Type : Meeting/Documentation
+
 > Task : Prepared mockups in app format for user sharing and editing [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android)), user searching, filtering and interaction [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching,-Filtering-&-Interaction-Scenario-(Android)) and user recommendation [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Android)). You can see all project in [figma](https://www.figma.com/file/CuQDP1fSFOytZ0iKhXxMBN/Untitled)\
 > Duration : 6 hours on 18.04.2021\
 > Type : Design\
