@@ -31,7 +31,7 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 **5.** He writes a new story about the Konya Train Station.\
 **6.** He adds a photo, date, location and tags describing the story. \
 **7.** Then he posts the story. 
-- ![post]
+- ![post](https://user-images.githubusercontent.com/35612610/115270614-29246b00-a145-11eb-85b4-b8646452bfb4.PNG)
 
 **8.** He remembers an additional info about the story that he posted about Konya Train Station.\
 **9.** He goes to his profile page.\
@@ -40,5 +40,5 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 
 **11.** He adds additional information that he remembered. \
 **12.** He saves the post. 
-- ![edit]
+- ![edit](https://user-images.githubusercontent.com/35612610/115270688-3f322b80-a145-11eb-9afb-7a8f2a97eeae.PNG)
 
