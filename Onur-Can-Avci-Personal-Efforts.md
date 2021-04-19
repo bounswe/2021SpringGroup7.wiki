@@ -11,8 +11,12 @@ Hi, this is my contribution efforts to our project.
 
 ### Week 3 (13.04.2021 - 19.04.2021)
 
-> Task: We had meeting, talked about what we will do and distribute issues.\
-> Duration: 1 hours\
+> Task:  Communicated with assistant Gökhan to organize a customer meeting.\
+> Duration: 10 minutes\
+> Type of work: Planning
+
+> Task: We had meeting [the weekly group meeting on 15th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)), talked about what we will do and distribute issues.\
+> Duration: 2 hours\
 > Type of work: Meeting
 
 > Task: Creating a team in Figma for simultaneously develop mockup\
@@ -23,13 +27,17 @@ Hi, this is my contribution efforts to our project.
 > Duration: 2 hours\
 > Type of work: Documentation
 
-> Task: Creating docs and we write scenarios related with application users which are guest\
-> Duration: 1 hours\
-> Type of work: Documentation
+> Task: Creating docs and we write scenarios related with application users which are guest with [Umut](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı) and [Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)\
+> Duration: 2.5 hours\
+> Type of work: Documentation/Teamwork
 
 > Task: Creating mockups in Figma\
-> Duration: 3 hours\
-> Type of work: Research & Documentation
+> Duration: 5 hours\
+> Type of work: Research & Design
+
+> Task : Shared our mockup template to other group members to integrate the design\
+> Duration : 10 minutes\
+> Type : Design
 
 > Task: Reporting personal effort for the third week\
 > Duration: 15 minutes\
