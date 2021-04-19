@@ -1,8 +1,8 @@
-- [Week 3 & 4](#week-3--4-06042021---20042021)
+- [Week 3](#week-3-13042021---20042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---29032021)
 
-## Week 3 & 4 (06.04.2021 - 20.04.2021)
+## Week 3 (13.04.2021 - 20.04.2021)
 
 > Task : Communicated with assistant Gökhan to organize a customer meeting\
 > Duration : 10 minutes\
@@ -48,6 +48,15 @@
 > Duration : 2 hours\
 > Type : Meeting
 
+### Issues Worked On
+
+- [Determine user roles](https://github.com/bounswe/2021SpringGroup7/issues/41)
+- [Create Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/46)
+- [Update the Glossary in Requirements](https://github.com/bounswe/2021SpringGroup7/issues/50)
+- [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
+- [Review of the Requirements](https://github.com/bounswe/2021SpringGroup7/issues/43)
+- [Decide the time for weekly meetings with the assistant Gökhan](https://github.com/bounswe/2021SpringGroup7/issues/33)
+- [Prepare Weekly Personal Effort for İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/35)
 
 ## Week 2 (30.03.2021 - 06.04.2021)
 
