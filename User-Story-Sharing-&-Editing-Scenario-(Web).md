@@ -25,7 +25,7 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 **2.** He is at the main page. \
 **3.** He sees the recent posts about the people and places he followed. 
 
-- ![başlangıç (2)]
+- ![Untitled](https://user-images.githubusercontent.com/55738066/115286159-6b56a800-a157-11eb-809d-d5b12fd4896d.png)
 
 **4.** He clicks to share a new post button. \
 **5.** He writes a new story about the Konya Train Station.\
@@ -36,7 +36,7 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 **8.** He remembers an additional info about the story that he posted about Konya Train Station.\
 **9.** He goes to his profile page.\
 **10.** He selects the edit button on the post about Konya Train Station.
-- ![profil]
+- ![Untitled 2](https://user-images.githubusercontent.com/55738066/115286416-b670bb00-a157-11eb-9104-42a8d9576df5.png)
 
 **11.** He adds additional information that he remembered. \
 **12.** He saves the post. 
