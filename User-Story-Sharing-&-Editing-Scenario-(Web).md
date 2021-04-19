@@ -2,7 +2,7 @@
 - [Salih YILDIZ](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenario)
 
 ## Story
-Lately he has become nostalgic and he wants to share a story about Konya Train Station which he used to work in.
+Salih will be retired in a few years. Lately he has become nostalgic by thinking all the years that he worked as a railroad officer. He remembers a close friend of his who runned a restaurant in Konya Train Station, also where he worked for 5 years in 90's. He wants to tell his friend's contribution to the Konya Train Station to other people.
 
 ## Precondition
 - He is already logged in to the application.
