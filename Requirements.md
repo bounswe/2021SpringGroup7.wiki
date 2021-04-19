@@ -45,7 +45,7 @@
     - **1.1.1.3** Users shall be able to view, edit any of their personal information (email, username and name, location, birthday if provided). 
     - **1.1.1.4** Users shall be able to view the posts that they posted, liked, commented and saved.
     - **1.1.1.5** Users shall be able to see users that they follow and are followed by.
-    - **1.1.1.6** Users shall be able to see locations that they follow.
+    - **1.1.1.6** Users shall be able to see posts in the locations that they like.
     - **1.1.1.7** Users shall be able to delete their accounts.
 
 - #### **1.1.2 Posting**
@@ -70,12 +70,11 @@
     - **1.1.3.6** Users should be able to mute other users to not get a notification about their actions.
     - **1.1.3.7** Users shall be able to follow other users.
     - **1.1.3.8** Users shall be able to unfollow other users.
-    - **1.1.3.9** Users should be able to follow specific locations.
-    - **1.1.3.10** Users should be able to unfollow specific locations.
-    - **1.1.3.11** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
-    - **1.1.3.12** Users should be able to see the liked posts and comments of other users that they follow or users that have public profile.
-    - **1.1.3.13** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
-    - **1.1.3.14** Users shall be able to see the locations that is followed by other users that they follow or users that have public profile.
+    - **1.1.3.9** Users should be able to display the users posted from specific locations.
+    - **1.1.3.10** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
+    - **1.1.3.11** Users should be able to see the liked posts and comments of other users that they follow or users that have public profile.
+    - **1.1.3.12** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
+    - **1.1.3.13** Users shall be able to see the locations that is followed by other users that they follow or users that have public profile.
 
 - #### **1.1.4 Searching**
     - **1.1.4.1** Users shall be able search other users by their username and locations by their name.
@@ -138,8 +137,7 @@
             - **1.4.4.2.2.3** The user following request gets accepted
 
 - **1.4.5 Locations**
-    - **1.4.5.1** The system should allow users to create location pages.
-    - **1.4.5.2** The system shall provide filtering location posts based on their time information to users.
+    - **1.4.5.1** The system shall provide filtering location posts based on their time information to users.
 
 ## 2. Nonfunctional Requirements
 
