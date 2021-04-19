@@ -2,6 +2,40 @@ Hi, these are my personal efforts week by week
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-30032021---06042021)
+- [3nd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021### )
+
+### Week 3 (13.04.2021 - 20.04.2021)
+
+##### Efforts
+
+> Task: Meeting with responsible assistant (13th April)\
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+> Task: Meeting for assigning jobs (15th April)\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Preparing Scenario for Admin User\
+> Duration: 1 hr 15 min\
+> Type of work: Meeting
+
+> Task: Preparing Web Mockup for Admin User 
+> Duration: 5 hr 30 min \
+> Type of work: Design
+
+> Task: Editing [User Scenarios page]((https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios)) and dividing the scenario we wrote with the User group into [three sub-scenarios](https://github.com/bounswe/2021SpringGroup7/wiki/User-Scenarios#scenarios).\
+> Duration: 1 hr 30 min\
+> Type of work: Documentation
+
+> Task: Attending weekly review to inform our progress on tasks and discuss our work. \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+##### Issue(s) That I Created
+
+
+
 
 ### Week 2 (30.03.2021 - 06.04.2021)
 
