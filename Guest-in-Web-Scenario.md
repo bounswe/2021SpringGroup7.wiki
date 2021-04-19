@@ -4,8 +4,7 @@
 - Pelinsu Tilki is a third year university student and she studies Computer Engineering.
 - She is 23 years old.
 - She likes music and dancing especially salsa.
-- She really likes TikTok.
-- She loves going night clubs with her friends but she can hardly find time for it because of the work load of the courses.
+- She liked going clubs with her friends but she could hardly find time for it because of the work load of the courses.
 
 ## Story
 - Pelinsu is a computer engineering student at Bogazici University.
