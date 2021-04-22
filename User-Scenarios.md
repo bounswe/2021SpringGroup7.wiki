@@ -1,4 +1,4 @@
-![portrait-senior-coffee-mug-16618148](https://user-images.githubusercontent.com/35612610/115160442-cbd6de00-a0a0-11eb-94d7-660e7a081655.jpg)
+<!--- ![portrait-senior-coffee-mug-16618148](https://user-images.githubusercontent.com/35612610/115160442-cbd6de00-a0a0-11eb-94d7-660e7a081655.jpg) --->
 ## Persona
 - Salih YILMAZ is a railroad officer.
 - He is 55 years old. 
