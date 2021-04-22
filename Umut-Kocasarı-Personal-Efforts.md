@@ -1,5 +1,13 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 5 (20.04.2021 - 27.04.2021)
+
+##### Efforts
+
+> Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
+> Duration: 1 hour\
+> Type of work: Meeting
+
 ### Week 4 (13.04.2021 - 20.04.2021)
 
 ##### Efforts
