@@ -104,7 +104,6 @@
     - comments
     - stories
     - tags
-    - locations
 - **1.3.7** Admins shall be able to use any search functions that are used by users.   
 
   
