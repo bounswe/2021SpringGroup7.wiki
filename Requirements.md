@@ -50,15 +50,16 @@
 - #### **1.1.2 Posting**
     - **1.1.2.1** Users shall be able to create posts with a photo or video.
     - **1.1.2.2** Users shall be able to add tags and stories to their posts.
-    - **1.1.2.3** Users shall be able to specify time in their posts to declare when the photo or video in the post is filmed.
-    - **1.1.2.4** Users shall be able to edit and delete their own posts.
-    - **1.1.2.5** Users shall be able to like the post of their followings.
-    - **1.1.2.6** Users shall be able to comment on the post of their followings.
-    - **1.1.2.7** Users should be able to save the posts of their followings.
-    - **1.1.2.8** Users shall be able to review likes and comments of their own posts.
-    - **1.1.2.9** Users should be able pin comments made to their own posts to the top.
-    - **1.1.2.10** Users shall be able to delete comments made to their own posts.
-    - **1.1.2.11** Users shall be able to reply comments made by other users.
+    - **1.1.2.3** Users shall be able to add multiple locations related to their story.
+    - **1.1.2.4** Users shall be able to specify time in their posts to declare when the photo or video in the post is filmed.
+    - **1.1.2.5** Users shall be able to edit and delete their own posts.
+    - **1.1.2.6** Users shall be able to like the post of their followings.
+    - **1.1.2.7** Users shall be able to comment on the post of their followings.
+    - **1.1.2.8** Users should be able to save the posts of their followings.
+    - **1.1.2.9** Users shall be able to review likes and comments of their own posts.
+    - **1.1.2.10** Users should be able pin comments made to their own posts to the top.
+    - **1.1.2.11** Users shall be able to delete comments made to their own posts.
+    - **1.1.2.12** Users shall be able to reply comments made by other users.
 
 - #### **1.1.3  User to User Interaction**
     - **1.1.3.1** Users shall be able to review the posts of their following accounts.
