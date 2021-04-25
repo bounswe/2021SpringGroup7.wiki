@@ -4,6 +4,14 @@
 
 ##### Efforts
 
+> Task: We had meeting and talked about class diagrams and divided the jobs between us.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: I examined use case diagrams and looked for some improvements.\
+> Duration: 5 hours\
+> Type of work: Repository
+
 > Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
 > Duration: 1 hour\
 > Type of work: Meeting
