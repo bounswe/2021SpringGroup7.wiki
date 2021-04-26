@@ -22,7 +22,7 @@
 
 > Task : Prepared mockups in app format for user sharing and editing [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Story-Sharing-&-Editing-Scenario-(Android)), user searching, filtering and interaction [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Searching,-Filtering-&-Interaction-Scenario-(Android)) and user recommendation [scenario](https://github.com/bounswe/2021SpringGroup7/wiki/User-Recommendation-Scenario-(Android)). You can see all project in [figma](https://www.figma.com/file/CuQDP1fSFOytZ0iKhXxMBN/Untitled)\
 > Duration : 6 hours on 18.04.2021\
-> Type : Design\
+> Type : Design
 
 
 > Task : Attended [the weekly group meeting on 18th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021)) to review our group work done up to now\
