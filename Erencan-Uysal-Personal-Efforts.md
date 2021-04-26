@@ -47,7 +47,7 @@
 - [Mockup for search and recomendation scenario for user (app)](https://github.com/bounswe/2021SpringGroup7/issues/56)
 - [Edit user scenario page](https://github.com/bounswe/2021SpringGroup7/issues/60)\
 
-## Week 2 (23.03.2021 - 30.03.2021)
+## Week 2 (30.03.2021 - 06.04.2021)
 > Task: Meeting. Distribution of tasks.\
 > Duration: 1.5 hours on 02.04.2021\
 > Type of work: Meeting
