@@ -23,7 +23,51 @@
 > References :
 > - https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit : Our Google Doc on Use Case Diagram
 
-> Task : Discussed 
+> Task : Drew the first draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with my teammates [Eren](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız), [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın), [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci) and [Umut](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)\
+> Duration : 4 hours\
+> Type : UML Diagram Design\
+> References :
+> - https://www.omg.org/spec/UML/2.5.1/PDF
+> - The Lecture Slides
+> - https://lucid.app/lucidchart/invitations/accept/inv_17f013ec-ffd6-4d49-87fa-943874209c75?viewport_loc=-11%2C-11%2C1424%2C773%2C0_0
+
+> Task : Communicated with our assistant Gökhan to get feedback for [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) and noted our mistakes\
+> Duration : 15 minutes
+> Type : Question/Feedback
+
+> Task : Determined the key use cases of our project and listed them on our Google Doc to discuss them with my teammates and draw their [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration : 1 hour\
+> Type : Planning/Documentation\
+> References :
+> - https://docs.google.com/document/d/16oNLsl10ADVqS2ocYAIMyGkx1VCnXUCaRbw0yw0oj1U/edit : Our Google Doc on making reviews
+
+> Task : Discussed the details of key use cases with my teammates [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu), [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız) and [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)\
+> Duration : 1 hour\
+> Type : Planning/Documentation
+
+> Task : Drew the Sequence Diagram for "Sign In" use case with my teammates [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu), [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız), [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci) and determined on the format of the [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration : 1 hour\
+> Type : UML Diagram Design
+> References :
+> - https://www.omg.org/spec/UML/2.5.1/PDF
+> - The Lecture Slides
+> - https://lucid.app/lucidchart/invitations/accept/inv_d600f474-8ea4-47bb-8c83-67554df1085b?viewport_loc=2636%2C763%2C3607%2C2078%2C0_0
+
+> Task : Drew the Sequence Diagrams for "Edit Profile Information", "Delete Own Profile", "Like a Story" and "Comment a Story" use cases and left them for review to [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)\
+> Duration : 2 hours\
+> Type : UML Diagram Design
+
+> Task : Reviewed the final draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)\
+> Duration : 15 minutes\
+> Type : Review
+
+### Issues Worked On
+
+- [Upload Meeting #7 Notes](https://github.com/bounswe/2021SpringGroup7/issues/64)
+- [Determine Use Case Diagram Components](https://github.com/bounswe/2021SpringGroup7/issues/68)
+- [Determining Key Use Cases](https://github.com/bounswe/2021SpringGroup7/issues/66)
+- [Determining and Drawing Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/65)
+
 
 ## Week 3 (13.04.2021 - 20.04.2021)
 
