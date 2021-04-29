@@ -1,6 +1,29 @@
+- [Week 4](#week-4-20042021---30042021)
 - [Week 3](#week-3-13042021---20042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---29032021)
+
+## Week 4 (20.04.2021 - 30.04.2021)
+
+> Task : Attended [the weekly group meeting on 22nd of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) to review our group work done up to now\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Took notes at [the weekly group meeting on 22nd of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) and documented them to the Wiki pages\
+> Duration : 30 minutes\
+> Type : Documentation
+
+> Task : Opened the issues [Upload Meeting #7 Notes](https://github.com/bounswe/2021SpringGroup7/issues/64), [Determine Use Case Diagram Components](https://github.com/bounswe/2021SpringGroup7/issues/68), [Upload Use Case Diagram to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/70), [Upload Class Diagram to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/71) and [Upload Sequence Diagrams to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/72)\
+> Duration : 10 minutes\
+> Type : Issuing
+
+> Task : Worked on and listed the components of the [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) on a Google Doc\
+> Duration : 1 hour
+> Type : Planning/
+> References :
+> - https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit : Our Google Doc on Use Case Diagram
+
+> Task : Discussed 
 
 ## Week 3 (13.04.2021 - 20.04.2021)
 
