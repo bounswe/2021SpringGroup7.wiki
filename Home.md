@@ -41,6 +41,9 @@ You can access any of our meeting notes from the below links. All meeting notes 
 - [**Meeting Notes #2 (28.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%232-(28.03.2021))
 - [**Meeting Notes #3 (02.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%233-(02.04.2021))
 - [**Meeting Notes #4 (06.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%234-(06.04.2021))
+- [**Meeting Notes #5 (15.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021))
+- [**Meeting Notes #6 (18.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%236-(18.04.2021))
+- [**Meeting Notes #7 (22.04.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021))
 
 ## 💻 Favorite Github Repositories 💻 
 
