@@ -12,6 +12,7 @@
 - [**Requirements**](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements)
 - [**Questions**](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
 - [**Scenarios and Mockups**](https://github.com/bounswe/2021SpringGroup7/wiki/Scenarios-and-Mockups)
+- [**Use Case Diagram**](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)
 
 ## Team Members
 
