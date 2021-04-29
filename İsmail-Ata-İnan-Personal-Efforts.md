@@ -18,7 +18,7 @@
 > Type : Issuing
 
 > Task : Worked on and listed the components of the [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) on a Google Doc\
-> Duration : 1 hour
+> Duration : 1 hour\
 > Type : Planning/
 > References :
 > - https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit : Our Google Doc on Use Case Diagram
