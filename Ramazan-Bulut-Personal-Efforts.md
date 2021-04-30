@@ -2,7 +2,73 @@ Hi, these are my personal efforts week by week
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-30032021---06042021)
-- [3nd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021### )
+- [3nd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021###)
+- [4th Week(20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-20042021---30042021)
+
+### Week 4 (20.04.2021 - 30.04.2021)
+
+##### Efforts
+
+> Task: Attending [team meating](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) that we assigned jobs to 3 separate group (each of us assigned to two group for communication issues)  (22th April)\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Preparing some cheatsheet for Class Diagram  
+> Duration: 30 min \
+> Type of work: Research\Documentation
+
+> Task: Meeting with Class Diagram Group (prepared some example classes and assigned jobs to team members) \
+> Duration: 2.5 hr\
+> Type of work: Meeting\Planning
+
+> Task: Preparing some classes (Story and StoryTime Classes\
+> Duration: 1 hr\
+> Type of work: Documentation, Design,
+
+> Task: Meeting with Class Diagram Group to connect classes to others \
+> Duration: 2 hr \
+> Type of work: Meeting, Discussion, Design
+
+> Task: Meeting with Sequence Diagram Group (prepared example sequence diagrams and assigned jobs to group members\
+> Duration: 2 hr\
+> Type of work: Meeting\Discussion
+
+> Task: Research on sequence Diagram\
+> Duration: 1.5 hr\
+> Type of work: Documentation, Design, Discussion
+
+> Task: Preparing 2 sequence diagram \
+> Duration: 3 hr + 1 hr\
+> Type of work: Documentation, Design, Discussion
+
+
+> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+
+
+##### Research Links
+- Class Diagram
+    - https://www.tutorialspoint.com/uml/uml_class_diagram.htm
+    - Diagram Slides of the Course
+    - http://etutorials.org/Programming/UML/Chapter+4.+Class+Diagrams+The+Essentials/Attributes/
+
+- Sequence Diagram
+    - https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
+    - Diagram Slides of the Course
+    - http://etutorials.org/Programming/UML/Chapter+4.+Class+Diagrams+The+Essentials/Attributes/
+    - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/
+
+
+##### My Works
+
+ - Class Diagram 
+    - [ Story and StoryTime Class ](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram)
+- Sequence Diagram
+    - [ 3,4,5,6 cases ] (https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)
+
 
 ### Week 3 (13.04.2021 - 20.04.2021)
 
