@@ -101,7 +101,7 @@ Links to Weeks:
 
 ### Week 3 (13.04.2021 - 20.04.2021)
 
-> Task : Reviewed the requirements.
+> Task : Reviewed the requirements.\
 > Duration :30 minutes\
 > Type : Review/Documentation
 
@@ -174,6 +174,10 @@ Links to Weeks:
 > Duration: ~2 hours\
 > Type of work: Meeting
 
+> Task: Watched some of the design patterns videos in [this playlist](https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc).\
+> Duration: 1.5 hour\
+> Type of work: Researc
+
 > Task: Wrote my weekly effort.\
 > Duration: 10 minutes\
 > Type of work: Documentation
@@ -187,6 +191,7 @@ Links to Weeks:
 
 * https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/
 * https://www.omg.org/spec/UML/2.5.1/PDF
+* https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc
 
 ### Week 6 (27.04.2021 - 04.05.2021)
 
@@ -211,5 +216,6 @@ Links to Weeks:
 
 * https://www.omg.org/spec/UML/2.5.1/PDF
 * https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
+* https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc
 
 
