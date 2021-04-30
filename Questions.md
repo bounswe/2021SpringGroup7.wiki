@@ -3,10 +3,13 @@
 ### Location/Place Object Issues
 
 **1. Do admins predetermine possible places to send pictures?**
+No, it is a crowdsource platform.
 
 **2. Many users can send different pictures about the same place but they may not be in the same place on the website. How do we ensure the singularity and who will check it(admins, users, or someone else)?**
+We will trust to users because it is a crowdsource platform.
 
 **3. If users don't enter the address of some places, how do we know the exact address of that place by just looking at its name? Because we are wanted to do that people will be able to search for content near a desired location.**
+
 
 **4. How do we differentiate two different places with the same name such as Birmingham(there is a Birmingham in both UK and USA)?**
 >Address information could be used
