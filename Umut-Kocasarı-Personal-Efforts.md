@@ -28,7 +28,8 @@
 > Task: I examined use case diagrams and looked for some improvements.\
 > Duration: 5 hours\
 > Type of work: Repository
-> Link: [](https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit)
+> Link: [Document](https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit)
+> Link: [Use Case Diagram](https://lucid.app/lucidchart/607938dd-bb01-46c1-953b-a9f2d4fce53a/edit?shared=true&page=0_0#)
 
 > Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
 > Duration: 1 hour\
