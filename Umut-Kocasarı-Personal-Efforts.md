@@ -1,5 +1,22 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 6 (27.04.2021 - 04.05.2021)
+
+##### Efforts
+
+> Task: We had meeting and talked about class diagrams and divided the jobs between us.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: I examined use case diagrams and looked for some improvements.\
+> Duration: 5 hours\
+> Type of work: Repository
+
+> Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+
 ### Week 5 (20.04.2021 - 27.04.2021)
 
 ##### Efforts
@@ -11,6 +28,7 @@
 > Task: I examined use case diagrams and looked for some improvements.\
 > Duration: 5 hours\
 > Type of work: Repository
+> Link: [](https://docs.google.com/document/d/1MfRuSMJTfp6h1Fj35mQUAoP-UCCeVKULet11NT2oL78/edit)
 
 > Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
 > Duration: 1 hour\
