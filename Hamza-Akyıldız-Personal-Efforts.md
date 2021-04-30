@@ -7,8 +7,43 @@ Hi, you can find my contribution to our project in this page.
 
 ### Week 4 (20.04.2021 - 30.04.2021)
 ##### Efforts
-##### Issues
+> Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021))  \
+> Duration: 2 hrs\
+> Type of work: Meeting 
+
+> Task: Drawing [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)\
+> Duration: 4 hrs\
+> Type of work: Documentation
+
+> Task: Reviewing requirements for synchronization of the diagrams\
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+> Task: Determining Use cases for the meeting of sequence diagram on [Google Doc](https://docs.google.com/document/d/16oNLsl10ADVqS2ocYAIMyGkx1VCnXUCaRbw0yw0oj1U/edit?usp=sharing) \
+> Duration: 2 hrs\
+> Type of work: Documentation
+
+> Task: Work on class diagrams to clarify sequences\
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Drawing [Sequence Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams) \
+> Duration: 2 hrs\
+> Type of work: Meeting/ Documentation
+
+> Task : Meeting with assistant Gökhan\
+> Duration : 2 hours \
+> Type : Meeting
+
+> Task: Writing personal wiki page for this week \
+> Duration: 30 min\
+> Type of work: Documentation
+##### Issues I Opened
+* [Issue 65](https://github.com/bounswe/2021SpringGroup7/issues/65)
 ##### Research Links
+* [UML](https://www.omg.org/spec/UML/2.5.1/PDF)
+* [Use Case](https://searchsoftwarequality.techtarget.com/definition/use-case)
+* [Sequence Diagram](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)
 
 ### Week 3 (13.04.2021 - 20.04.2021)
 
@@ -46,7 +81,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 30 min\
 > Type of work: Documentation
 
-##### Issues
+##### Issues I Opened
 * [Issue 52](https://github.com/bounswe/2021SpringGroup7/issues/52)
 * [Issue 47](https://github.com/bounswe/2021SpringGroup7/issues/47)
 
@@ -81,7 +116,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 30 min\
 > Type of work: Documentation
 
-##### Issues
+##### Issues I Opened
 * [Issue 25](https://github.com/bounswe/2021SpringGroup7/issues/27)
 * [Issue 38](https://github.com/bounswe/2021SpringGroup7/issues/38)
 
@@ -121,7 +156,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 20 minutes\
 > Type of work: Documentation
 
-##### Issues
+##### Issues I Opened
 
 ##### Research Links
 * [DeepFaceLab](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories#deepfacelab)
