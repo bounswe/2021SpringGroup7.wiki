@@ -2,9 +2,61 @@ Hi, you can find my contribution to our project in this page.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-30032021---06042021)
-- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
+- [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
+- [4th Week (20.04.2021 - 30.04.2021)]()
 
-### Week 4 (13.04.2021 - 20.04.2021)
+### Week 4 (20.04.2021 - 30.04.2021)
+
+##### Efforts
+
+> Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) where we discussed & divided into 3 groups for drawing Diagrams. (22th April)\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Prepared to our Use Case Diagram Meeting by listing some of the Use Case components. [**Links**]() \ 
+> Duration: 30 min\
+> Type of work: Research\Documentation
+
+> Task: Firstly, discussed and documented Use Case components to Google Docs then drew [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with the Use Case group. (23th April)\
+> Duration: 4 hr\
+> Type of work: Meeting\Planning
+
+> Task: Gathered with our Class Diagram group to determine Classes in the diagram, noted them in a LucidChart. Distributed Classes to each member to write attributes and methods of the classes. (25th April)\
+> Duration: 2 hr\
+> Type of work: Meeting\Planning
+
+> Task: Wrote Notification and Notification Controller's attributes and methods. (25th April) \
+> Duration: 30 min \
+> Type of work: Meeting 
+
+> Task: Gathered with Class Diagram group to show our individual work, discussed attributes & methods item by item for each class. (26th April)\
+> Duration: 2 hr\
+> Type of work: Meeting\Discussion
+
+> Task: Did a research about how to show relationships between classes in the Class Diagram. [**Links**]()  (27th April) \
+> Duration: 45 min\
+> Type of work: Research
+
+> Task: Hold a meeting with Class Diagram group to finalize our diagram. Added arrows to our diagram to show class relationships. (27th April) \
+> Duration: 2 hr\
+> Type of work: Meeting\Discussion
+
+> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+##### Research Links
+- Use Case Diagram
+    - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/
+    - https://www.omg.org/spec/UML/2.5.1/PDF
+    - Diagram Slides of the Course
+- Class Diagram
+    - https://www.smartdraw.com/class-diagram/
+    - https://www.tutorialspoint.com/uml/uml_class_diagram.htm
+    - Diagram Slides of the Course
+
+
+### Week 3 (13.04.2021 - 20.04.2021)
 
 ##### Efforts
 
