@@ -4,22 +4,33 @@
 
 ##### Efforts
 
-> Task: We had meeting and talked about class diagrams and divided the jobs between us.\
-> Duration: 2 hours\
-> Type of work: Meeting
-
-> Task: I examined use case diagrams and looked for some improvements.\
-> Duration: 5 hours\
+> Task: Checking the diagrams and uploading them to github.\
+> Duration: 30 minutes\
 > Type of work: Repository
 
-> Task: We had meeting and talked about how we divide jobs between us and how we proceed.\
-> Duration: 1 hour\
+> Task: We had meeting and talked with assistant about our use case diagram and other diagrams. We took some feedbacks and made necessary changes.\
+> Duration: 2 hours\
 > Type of work: Meeting
+> Link: [Use Case Diagram](https://lucid.app/lucidchart/607938dd-bb01-46c1-953b-a9f2d4fce53a/edit?shared=true&page=0_0#)
+
 
 
 ### Week 5 (20.04.2021 - 27.04.2021)
 
 ##### Efforts
+
+> Task: We had meeting and talked about class diagrams and changes made. We combined all of them with our collaborative effort. We tried to be as clear as possible.\
+> Duration: 3 hours\
+> Type of work: Meeting
+
+> Task: I examined what other team members did about class diagrams and tried to be consistent with them.\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: I had research about class diagrams from slides, previous years' repositories and internet. I have found useful resources to learn its details. The one in the link was very useful to me.\
+> Duration: 4 hours\
+> Type of work: Research
+> Link: [Class Diagram Research](https://www.smartdraw.com/class-diagram/)
 
 > Task: We had meeting and talked about class diagrams and divided the jobs between us.\
 > Duration: 2 hours\
