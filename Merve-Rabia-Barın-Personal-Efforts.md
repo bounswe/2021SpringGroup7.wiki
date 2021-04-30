@@ -3,7 +3,7 @@ Hi, you can find my contribution to our project in this page.
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-30032021---06042021)
 - [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
-- [4th Week (20.04.2021 - 30.04.2021)]()
+- [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-20042021---30042021)
 
 ### Week 4 (20.04.2021 - 30.04.2021)
 
@@ -13,8 +13,8 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting
 
-> Task: Prepared to our Use Case Diagram Meeting by listing some of the Use Case components. [**Links**]() \ 
-> Duration: 30 min\
+> Task: Prepared to our Use Case Diagram Meeting by listing some of the Use Case components. [**Links**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#research-links)  (23th April)  
+> Duration: 30 min \
 > Type of work: Research\Documentation
 
 > Task: Firstly, discussed and documented Use Case components to Google Docs then drew [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with the Use Case group. (23th April)\
@@ -33,7 +33,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting\Discussion
 
-> Task: Did a research about how to show relationships between classes in the Class Diagram. [**Links**]()  (27th April) \
+> Task: Did a research about how to show relationships between classes in the Class Diagram. [**Links**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#research-links)  (27th April) \
 > Duration: 45 min\
 > Type of work: Research
 
