@@ -1,7 +1,10 @@
 Links to Weeks:
 * [Week 1](#week-1-23032021---30032021)
-* [Week 2](#week-2-01042021---08042021)
-* [Week 3](#week-3-13042021---20042021)
+* [Week 2](#week-2-30042021---06042021)
+* [Week 3](#week-3-06042021---13042021)
+* [Week 4](#week-4-13042021---20042021)
+* [Week 5](#week-5-20042021---27042021)
+* [Week 6](#week-6-27042021---04052021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -51,7 +54,7 @@ Links to Weeks:
 * https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 * https://youtu.be/1ffBJ4sVUb4
 
-## Week 2 (01.04.2021 - 08.04.2021)
+## Week 2 (30.04.2021 - 06.04.2021)
 
 ##### Efforts
 
@@ -75,7 +78,7 @@ Links to Weeks:
 > Duration : 2.5 hours\
 > Type : Meeting
 
-> Task : Corrected typos and added the given suggestions from other teammates.\
+> Task : Corrected typos and added the given suggestions from other teammates to Glossary.\
 > Duration : 15 minutes\
 > Type : Review/Documentation
 
@@ -97,6 +100,17 @@ Links to Weeks:
 * https://gdpr-info.eu
 
 ### Week 3 (13.04.2021 - 20.04.2021)
+
+> Task : Reviewed the requirements.
+> Duration :30 minutes\
+> Type : Review/Documentation
+
+##### Research Links
+
+* https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/
+* https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document
+
+### Week 4 (13.04.2021 - 20.04.2021)
 
 ##### Efforts
 
@@ -127,3 +141,75 @@ Links to Weeks:
 ##### Issues
 
 * [Review of the Requirements](https://github.com/bounswe/2021SpringGroup7/issues/43)
+
+### Week 5 (20.04.2021 - 27.04.2021)
+
+##### Efforts
+
+> Task: Attended this weeks meeting to plan the week.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Reviewed the use case diagram.\
+> Duration: 15 mins\
+> Type of work: Review
+
+> Task: Class diagram meeting for determining classes.\
+> Duration: ~2 hours\
+> Type of work: Meeting
+
+> Task: Wrote some of classes methods and fields.\
+> Duration: ~1 hour\
+> Type of work: Design
+
+> Task: Discussed about the class diagrams and how to connect them.\
+> Duration: ~2 hours\
+> Type of work: Meeting
+
+> Task: Connected the class according to the relationships.\
+> Duration: ~1 hour\
+> Type of work: Design
+
+> Task: Reviewed the class relationships.\
+> Duration: ~2 hours\
+> Type of work: Meeting
+
+> Task: Wrote my weekly effort.\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [Determining Class Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/67)
+* [Creating Lucidchart Teams](https://github.com/bounswe/2021SpringGroup7/issues/69)
+
+##### Research Links
+
+* https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/
+* https://www.omg.org/spec/UML/2.5.1/PDF
+
+### Week 6 (27.04.2021 - 04.05.2021)
+
+##### Efforts
+
+> Task: Determined the key use cases and divided the work as groups of two.\
+> Duration: ~2 hours\
+> Type of work: Meeting
+
+> Task: Created sequence diagram.\
+> Duration: 1.5 hour\
+> Type of work: Design
+
+> Task: Added some methods needed while creating sequence diagram.\
+> Duration: 30 mins\
+> Type of work: Design
+
+##### Issues
+
+
+##### Research Links
+
+* https://www.omg.org/spec/UML/2.5.1/PDF
+* https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
+
+
