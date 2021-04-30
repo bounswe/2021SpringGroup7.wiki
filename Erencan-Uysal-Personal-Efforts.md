@@ -1,4 +1,4 @@
-## Week 4 (20.04.2021 - 30.04.2021)
+## Week 4 (20.04.2021 - 27.04.2021)
 
 > Task : Attended the group [meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) to discuss and distribute the tasks and plan our schedule for the week\
 > Duration : 2 hours on 22.04.2021\
