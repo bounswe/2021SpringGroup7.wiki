@@ -14,20 +14,24 @@
 > Duration : 1 hour on 23.04.2021\
 > Type : Research
 
-> Task : Discuss use cases and determine them on google docs with my friends.\
+> Task :Review diagrams of previous years [group](https://github.com/bounswe/bounswe2020group7/wiki).\
 > Duration : 1 hour on 23.04.2021\
-> Type : Documentation
+> Type : Research
+
+> Task : Discuss use cases and determine them on google docs with my friends. We used google docs to be able to edit same time.\
+> Duration : 1 hour on 23.04.2021\
+> Type : Meeting
 
 > Task : Drew the first draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) in a meeting with my teammates.\
 > Duration : 4 hours on 23.04.2021\
-> Type : Documentation/meeting \
+> Type : Documentation/Meeting \
 
 
-> Task : Meeting about class hierarchy with my friends. We also distributed classes to fill them.\
+> Task : Meeting about class hierarchy with my friends. We decided to distribute classes between us to fill them.\
 > Duration : 2 hours on 25.04.2021\
 > Type : Meeting/Documentation
 
-> Task : Research for class diagram in UML. Then I filled admin, guest and report classes.\
+> Task : Research for class diagram in UML. Then I filled admin, guest and report and user classes.\
 > Duration : 1 hour on 25.04.2021\
 > Type : Research/Documentation
 
