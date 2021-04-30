@@ -2,7 +2,7 @@
 
 ### Location/Place Object Issues
 
-**1. Do admins predetermine possible places to send pictures?**
+**1. Do admins predetermine possible places to send pictures?** \
 No, it is a crowdsource platform.
 
 **2. Many users can send different pictures about the same place but they may not be in the same place on the website. How do we ensure the singularity and who will check it(admins, users, or someone else)?**
