@@ -1,3 +1,9 @@
+## Week 5 (27.04.2021 - 04.05.2021)
+
+> Task : Meeting with assistant.\
+> Duration : 1.5 hours on 30.04.2021\
+> Type : Meeting/Review\
+
 ## Week 4 (20.04.2021 - 27.04.2021)
 
 > Task : Attended the group [meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) to discuss and distribute the tasks and plan our schedule for the week\
@@ -29,12 +35,8 @@
 > Duration : 2 hours on 26.04.2021\
 > Type : Meeting/Documentation
 
-> Task : Meeting with assistant.\
-> Duration : 1.5 hours on 30.04.2021\
-> Type : Meeting/Review\
-
 > Task : Reviewed the final draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)\
-> Duration : 15 minutes on 30.04.2021\
+> Duration : 15 minutes on 26.04.2021\
 > Type : Review
 
 ##### Issues Worked On
