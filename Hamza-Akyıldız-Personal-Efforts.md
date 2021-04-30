@@ -1,6 +1,6 @@
 Hi, you can find my contribution to our project in this page.
 ## Weeks
-- [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-1-23032021---30032021)
+- [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-2-30032021---06042021)
 - [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-3-06042021---13042021)
 - [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts/_edit#week-4-20042021---30042021)
