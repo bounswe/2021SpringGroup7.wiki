@@ -99,7 +99,7 @@ Links to Weeks:
 * https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5
 * https://gdpr-info.eu
 
-### Week 3 (13.04.2021 - 20.04.2021)
+### Week 3 (06.04.2021 - 13.04.2021)
 
 > Task : Reviewed the requirements.\
 > Duration :30 minutes\
