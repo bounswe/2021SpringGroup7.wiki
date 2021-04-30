@@ -57,9 +57,13 @@
 > Duration : 2 hours\
 > Type : UML Diagram Design
 
-> Task : Reviewed the final draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)\
-> Duration : 15 minutes\
-> Type : Review
+> Task : Met with our assistant Gökhan to talk about our misunderstandings and mistakes in [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram), [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration : 2 hours\
+> Type : Meeting/Question
+
+> Task : Prepared the final modified version of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)\
+> Duration : 20 minutes\
+> Type : Review/Modification
 
 ### Issues Worked On
 
