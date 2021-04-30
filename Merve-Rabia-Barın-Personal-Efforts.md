@@ -45,6 +45,10 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting
 
+> Task: Edited our Use Case Diagram after assistan's feedback. (30th April) \
+> Duration: 15 min\
+> Type of work: Editing
+
 ##### Research Links
 - Use Case Diagram
     - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/
