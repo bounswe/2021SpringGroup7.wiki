@@ -17,8 +17,16 @@
 > Type : Documentation/meeting \
 
 
-> Task : Meeting about class hierarchy and drew first draft of [class diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
-> Duration : 4 hours on 25.04.2021\
+> Task : Meeting about class hierarchy with my friends. We also distributed classes to fill them.\
+> Duration : 2 hours on 25.04.2021\
+> Type : Meeting/Documentation
+
+> Task : Research for class diagram in UML. Then I filled admin, guest and report classes.\
+> Duration : 1 hour on 25.04.2021\
+> Type : Research/Documentation
+
+> Task : Drew first draft of [class diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
+> Duration : 2 hours on 26.04.2021\
 > Type : Meeting/Documentation
 
 > Task : Meeting with assistant.\
