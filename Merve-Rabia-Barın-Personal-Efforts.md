@@ -21,7 +21,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 4 hr\
 > Type of work: Meeting\Planning
 
-> Task: Gathered with our Class Diagram group to determine Classes in the diagram, noted them in a LucidChart. Distributed Classes to each member to write attributes and methods of the classes. (25th April)\
+> Task: Gathered with our Class Diagram group to determine Classes in the diagram, noted them in a LucidChart. Distributed Classes to each member to write attributes and methods of the these classes. (25th April)\
 > Duration: 2 hr\
 > Type of work: Meeting\Planning
 
@@ -37,7 +37,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 45 min\
 > Type of work: Research
 
-> Task: Hold a meeting with Class Diagram group to finalize our diagram. Added arrows to our diagram to show class relationships. (27th April) \
+> Task: Hold a meeting with Class Diagram group to finalize our [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram). Added arrows to our diagram to show class relationships. (27th April) \
 > Duration: 2 hr\
 > Type of work: Meeting\Discussion
 
