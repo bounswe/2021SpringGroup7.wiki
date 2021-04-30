@@ -1,1 +1,2 @@
-.
+You can find out class diagram [here](https://lucid.app/lucidchart/68303da9-e502-47b1-93e1-25292586df97/edit?shared=true&page=.Q4MUjXso07N#). Also, there is a photo of it below.
+![](https://user-images.githubusercontent.com/55616483/116740049-21927b00-a9fd-11eb-8b5d-c8c9afea6479.png)
