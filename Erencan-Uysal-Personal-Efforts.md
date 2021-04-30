@@ -24,7 +24,7 @@
 
 > Task : Drew the first draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) in a meeting with my teammates.\
 > Duration : 4 hours on 23.04.2021\
-> Type : Documentation/Meeting \
+> Type : Documentation/Meeting 
 
 
 > Task : Meeting about class hierarchy with my friends. We decided to distribute classes between us to fill them.\
@@ -35,7 +35,7 @@
 > Duration : 1 hour on 25.04.2021\
 > Type : Research/Documentation
 
-> Task : Drew first draft of [class diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
+> Task : Drew first draft of [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
 > Duration : 2 hours on 26.04.2021\
 > Type : Meeting/Documentation
 
