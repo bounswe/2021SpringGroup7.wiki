@@ -2,7 +2,7 @@
 
 > Task : Meeting with assistant.\
 > Duration : 1.5 hours on 30.04.2021\
-> Type : Meeting/Review\
+> Type : Meeting/Review
 
 ## Week 4 (20.04.2021 - 27.04.2021)
 
