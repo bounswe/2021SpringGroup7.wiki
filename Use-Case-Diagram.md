@@ -1,1 +1,2 @@
-.
+You can find out use case diagram [here](https://lucid.app/lucidchart/607938dd-bb01-46c1-953b-a9f2d4fce53a/edit?shared=true&page=0_0#). Also, there is a photo of it below.
+![](https://user-images.githubusercontent.com/55616483/116741031-77b3ee00-a9fe-11eb-8248-5893ed43e37c.png)
