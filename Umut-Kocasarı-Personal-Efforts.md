@@ -13,6 +13,10 @@
 > Type of work: Meeting
 > Link: [Use Case Diagram](https://lucid.app/lucidchart/607938dd-bb01-46c1-953b-a9f2d4fce53a/edit?shared=true&page=0_0#)
 
+> Task: Updating the answer of TA to the questions.\
+> Duration: 30 minutes\
+> Type of work: Repository
+
 
 
 ### Week 5 (20.04.2021 - 27.04.2021)
