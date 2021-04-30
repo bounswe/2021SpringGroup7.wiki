@@ -15,8 +15,7 @@
 > Task : Drew the first draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) in a meeting with my teammates.\
 > Duration : 4 hours on 23.04.2021\
 > Type : Documentation/meeting \
-> References :
-> - https://lucid.app/lucidchart/invitations/accept/inv_17f013ec-ffd6-4d49-87fa-943874209c75?viewport_loc=-11%2C-11%2C1424%2C773%2C0_0
+
 
 > Task : Meeting about class hierarchy and drew first draft of [class diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
 > Duration : 4 hours on 25.04.2021\
@@ -41,6 +40,7 @@
 - https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram
 - https://online.visual-paradigm.com/diagrams/tutorials/use-case-diagram-tutorial/
 - https://creately.com/blog/diagrams/class-diagram-tutorial/
+- https://lucid.app/lucidchart/invitations/accept/inv_17f013ec-ffd6-4d49-87fa-943874209c75?viewport_loc=-11%2C-11%2C1424%2C773%2C0_0
 
 ##### Week 3 (13.04.2021 - 20.04.2021)
 
