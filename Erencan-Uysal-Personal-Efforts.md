@@ -1,4 +1,48 @@
-## Week 3 (13.04.2021 - 20.04.2021)
+## Week 4 (20.04.2021 - 30.04.2021)
+
+> Task : Attended the group [meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) to discuss and distribute the tasks and plan our schedule for the week\
+> Duration : 2 hours on 22.04.2021\
+> Type : Meeting
+
+> Task : Research about UML.\
+> Duration : 1 hour on 23.04.2021\
+> Type : Research
+
+> Task : Discuss use cases and determine them on google docs with my friends.\
+> Duration : 1 hour on 23.04.2021\
+> Type : Documentation
+
+> Task : Drew the first draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) in a meeting with my teammates.\
+> Duration : 4 hours on 23.04.2021\
+> Type : Documentation/meeting \
+> References :
+> - https://lucid.app/lucidchart/invitations/accept/inv_17f013ec-ffd6-4d49-87fa-943874209c75?viewport_loc=-11%2C-11%2C1424%2C773%2C0_0
+
+> Task : Meeting about class hierarchy and drew first draft of [class diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) with my friends.\
+> Duration : 4 hours on 25.04.2021\
+> Type : Meeting/Documentation
+
+> Task : Meeting with assistant.\
+> Duration : 1.5 hours on 30.04.2021\
+> Type : Meeting/Review\
+
+> Task : Reviewed the final draft of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)\
+> Duration : 15 minutes on 30.04.2021\
+> Type : Review
+
+##### Issues Worked On
+
+- [Determining class diagram](https://github.com/bounswe/2021SpringGroup7/issues/67)
+- [Determine Use Case Diagram Components](https://github.com/bounswe/2021SpringGroup7/issues/68)
+
+##### References
+
+- https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram
+- https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram
+- https://online.visual-paradigm.com/diagrams/tutorials/use-case-diagram-tutorial/
+- https://creately.com/blog/diagrams/class-diagram-tutorial/
+
+##### Week 3 (13.04.2021 - 20.04.2021)
 
 > Task : Had a customer meeting with assistant [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)\
 > Duration : 1.5 hourson 13.04.2021\
