@@ -9,6 +9,39 @@ Hi, this is my contribution efforts to our project.
 
 - [3rd Week (13.04.2021 - 19.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-3-13042021---19042021)
 
+- [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-4-20042021---30042021)
+
+### Week 4 (20.04.2021 - 30.04.2021)
+
+> Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) where we discussed & divided into 3 groups for drawing Diagrams. (22th April)\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Working to Use Case Diagram and research Use Case examples. \
+> Duration: 30 min \
+> Type of work: Research
+
+> Task: Firstly, discussed and documented Use Case components to Google Docs then drew [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with the Use Case Group( [Eren](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız), [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın), [Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan) and [Umut](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı))\
+> Duration: 4 hr\
+> Type of work: Meeting\Planning
+
+
+> Task : Discussed the details of key use cases with my teammates [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu), [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız) and [Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)\
+> Duration : 1 hour\
+> Type : Planning/Documentation
+
+> Task : Drew the Sequence Diagram for "Sign In" use case with my teammates [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu), [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız), [Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan) and determined on the format of the [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration : 1 hour\
+> Type : UML Diagram Design
+
+> Task : Drew the Sequence Diagrams for "Follow Other Users", "Review Reported Contents" and "Add Someone to Blacklist" use cases with [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu)\
+> Duration : 3 hours\
+> Type : UML Diagram Design
+
+> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
+> Duration: 2 hr\
+> Type of work: Meeting
+
 ### Week 3 (13.04.2021 - 19.04.2021)
 
 > Task:  Communicated with assistant Gökhan to organize a customer meeting.\
