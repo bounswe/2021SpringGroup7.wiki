@@ -4,6 +4,14 @@
 
 ##### Efforts
 
+> Task: Writing the meeting notes and uploading them to Github.\
+> Duration: 30 minutes\
+> Type of work: Meeting
+
+> Task: We talked about milestone reports, how they should be done, which parts are missing and how we should proceed.\
+> Duration: 1 hour 30 minutes\
+> Type of work: Meeting
+
 > Task: Checking the diagrams and uploading them to github.\
 > Duration: 30 minutes\
 > Type of work: Repository
