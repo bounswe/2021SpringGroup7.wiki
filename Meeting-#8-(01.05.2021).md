@@ -2,7 +2,7 @@
 
 ||||
 |:-: |   :-:     |:-:       |
-| :calendar: | **Date** | <month> May<day>, 1 |
+| :calendar: | **Date** | <month> May<day> 1 2021<year>|
 | :clock9:   | **Time** | <start time>13:00 - <the end time>14:30 |
 | :round_pushpin: | **Location** |Google Meets <channel> |
 | :dart: | **Purpose** | <topic of the weekly assignment> Making plan about milestone 1  |
@@ -15,7 +15,6 @@
 - [x] [İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)
 - [x] [Merve Rabia Barın](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
 - [x] [Onur Can Avcı](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avcı)
-- [] [Ramazan Bulut](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
 - [x] [Umut Kocasarı](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
 
 
