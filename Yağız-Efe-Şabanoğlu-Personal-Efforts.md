@@ -7,6 +7,62 @@ On this page, I write about the efforts I have made for our project.
 
 - [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-4-13042021---20042021-1)
 
+- [5th-6th Week (20.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-5-6-20042021---04052021)
+
+### Week 5-6 (20.04.2021 - 04.05.2021)
+
+##### Efforts
+
+> Task: Gathering to share our ideas and share tasks [Meeting #7](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021))\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+> Task: Researching the use case and sequence diagram.\
+> Duration: 2 hr\
+> Type of work: Research
+
+
+> Task: Meeting with team members responsible for class diagram from the team to determine classes and task shares.\
+> Duration: 2.5 hr\
+> Type of work: Meeting
+
+> Task: Preparing some classes (Story, Search, Report and SignIn Controllers) and Later, distributing the functions in the controller classes and transferred them to the classes they are responsible for.\
+> Duration: 2 hr\
+> Type of work: Design
+
+> Task: Adding the transitions and links between classes. \
+> Duration: 2 hr \
+> Type of work: Meeting
+
+
+> Task: Meeting with team members responsible for sequence from the team to determine classes and task shares.\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+> Task: Preparing 3 sequence diagram : [ cases 8, 11 and 12](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration: 3hr\
+> Type of work: Design
+
+
+> Task: Adding some functions we think we need while creating sequence diagrams to the class diagram.\
+> Duration: 1 hr\
+> Type of work: Design
+
+
+> Task: Meeting with our assistant and exchange ideas on diagrams \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+##### Research Links
+ - [ UML Notation ](http://www-sop.inria.fr/axis/cbrtools/usermanual-eng/Print/UMLNotationPrint.html#:~:text=The%20UML%20notation%20is%20a,classes%2C%20objects%20and%20sequence%20diagrams.)
+ - [ What is class diagram ](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/)
+ - [ What is sequence diagram ](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
+
+
+
 ### Week 4 (13.04.2021 - 20.04.2021)
 
 
