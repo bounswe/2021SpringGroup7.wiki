@@ -27,7 +27,7 @@ User tries to edit the contents of their on post.
 
 # 8. Follow Other Users
 User tries to another follow users.
-![8](https://user-images.githubusercontent.com/34331026/116757642-1e0bed80-aa17-11eb-94dc-64cf258f3c10.png)
+![8sequence](https://user-images.githubusercontent.com/34331026/116826679-ec715e80-ab9d-11eb-887f-157e1e02e75c.png)
 
 # 9. Search Other Users
 User searches for other users in the application.
@@ -38,8 +38,8 @@ User searches for posts in a specific location and filters the results by their 
 ![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%2010.png)
 # 11. Review Reported Contents
 Admin reviews the reported contents in the application.
-![11](https://user-images.githubusercontent.com/34331026/116757713-472c7e00-aa17-11eb-96fe-54f8f86e766c.png)
+![11sequence](https://user-images.githubusercontent.com/34331026/116826692-f7c48a00-ab9d-11eb-92e5-088566beb4ca.png)
 
 # 12. Add Someone to Blacklist
 Admin adds someone to blacklist, stopping his/her access to the application.
- ![12](https://user-images.githubusercontent.com/34331026/116757743-5ad7e480-aa17-11eb-93f1-28e230b14ffa.png)
+![12Sequence Diagram - Page 2](https://user-images.githubusercontent.com/34331026/116826703-00b55b80-ab9e-11eb-93b1-c9173ccb5d17.png)
