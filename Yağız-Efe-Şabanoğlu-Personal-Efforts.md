@@ -41,7 +41,7 @@ On this page, I write about the efforts I have made for our project.
 > Type of work: Meeting
 
 
-> Task: Preparing 3 sequence diagram : [ cases 8, 11 and 12](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Task: Preparing 3 sequence diagrams : [ cases 8, 11 and 12](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
 > Duration: 3hr\
 > Type of work: Design
 
