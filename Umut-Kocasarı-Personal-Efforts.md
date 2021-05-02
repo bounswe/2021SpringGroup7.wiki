@@ -4,6 +4,10 @@
 
 ##### Efforts
 
+> Task: Trying to find an appropriate way to combine all markdown files. I firstly tried in Latex however it is not possible to do it easily. So, I found another technique to combine them and it automatically takes current files in Github and creates the report.\
+> Duration: 4 hours\
+> Type of work: Documentation
+
 > Task: Writing the meeting notes and uploading them to Github.\
 > Duration: 30 minutes\
 > Type of work: Meeting
