@@ -47,7 +47,7 @@
 
 > Task : Drew the Sequence Diagram for "Sign In" use case with my teammates [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı), [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu), [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut), [Hamza](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız), [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci) and determined on the format of the [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
 > Duration : 1 hour\
-> Type : UML Diagram Design
+> Type : UML Diagram Design\
 > References :
 > - https://www.omg.org/spec/UML/2.5.1/PDF
 > - The Lecture Slides
