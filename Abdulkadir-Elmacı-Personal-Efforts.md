@@ -176,7 +176,7 @@ Links to Weeks:
 
 > Task: Watched some of the design patterns videos in [this playlist](https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc).\
 > Duration: 1.5 hour\
-> Type of work: Researc
+> Type of work: Research
 
 > Task: Wrote my weekly effort.\
 > Duration: 10 minutes\
@@ -209,8 +209,14 @@ Links to Weeks:
 > Duration: 30 mins\
 > Type of work: Design
 
-##### Issues
+> Task: Created a chart for RAM at Google Sheet and added names.\
+> Duration: 15 mins\
+> Type of work: Documentation
 
+
+##### Issues
+* https://github.com/bounswe/2021SpringGroup7/issues/79
+* https://github.com/bounswe/2021SpringGroup7/issues/82
 
 ##### Research Links
 
