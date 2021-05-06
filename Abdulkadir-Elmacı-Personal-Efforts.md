@@ -5,6 +5,7 @@ Links to Weeks:
 * [Week 4](#week-4-13042021---20042021)
 * [Week 5](#week-5-20042021---27042021)
 * [Week 6](#week-6-27042021---04052021)
+* [Week 7](#week-7-04052021---11052021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -224,4 +225,21 @@ Links to Weeks:
 * https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
 * https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc
 
+### Week 7 (04.05.2021 - 11.05.2021)
 
+##### Efforts
+
+> Task: Had a meeting with Gökhan\
+> Duration: 1.5 hours\
+> Type of work: Meeting
+
+
+##### Issues
+* https://github.com/bounswe/2021SpringGroup7/issues/79
+* https://github.com/bounswe/2021SpringGroup7/issues/82
+
+##### Research Links
+
+* https://www.omg.org/spec/UML/2.5.1/PDF
+* https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
+* https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc
