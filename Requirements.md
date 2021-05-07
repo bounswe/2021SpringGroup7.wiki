@@ -1,40 +1,42 @@
 ## Glossary
 **1. Account Information :** A user’s personal data such as name, email, username, location, birthday etc.  
 **2. Admin :** A user of the system that organizes and manages other users’ activities.  
-**3. Banning :** Prohibiting a user’s access to the system.  
-**4. Blocking :** Event that represents a user(blocker) prohibiting another user’s(blocked) interaction to herself.  
-**5. Caption :** A title or a brief explanatory text.  
-**6. Comment :** Messages that users leave to a post.  
-**7. Downtime :** Time during when the system is unavailable for use.  
-**8. Email :** A Message that is sent from a computer user to other user or users via a network electronically.  
-**9. Failure :** An unsuccessful event in the system.  
-**10. Follow :** Where a user chooses to see another user's or location's posts in feed.  
-**11. Guest :** A person in the system that has not logged in.  
-**12. HTTPS :** Stands for Hypertext Transfer Protocol Secure.  
-**13. Like :** A user showing their approval to another user’s activity.  
-**14. Location :** A real place in the world that has been added to the system.  
-**15. Maintenance :** A scheduled event that is for keeping the system in a good condition.  
-**16. Mute :** A user disabling the notifications of a user or a place.  
-**17. Notification :** A message sent by the system to a user.  
-**18. Notifications Box :** Where all the notifications are kept together.  
-**19. Password :** A character string that enables a user to login.   
-**20. Pinning :** The way of highlighting the desired content by user.  
-**21. Post :** Social media content that is uploaded the system such as photo, video, or story.  
-**22. Privacy Policy :** Legal document that states how the system discloses the usage of data gathered from users. 
-**23. Private Account:** Only followers who the account approves can see its profile and posts.  
-**24. Profile :** It is a unique page for each users showing their personal information.  
-**25. Public Account:** Anyone can see the account’s post.  
-**26. Recommendation :** Recommending the other users or locations according to user’s interests.  
-**27. Reply :** A function that allows the user to respond to a comment or a reply.  
-**28. Report :** Reporting any content that is in violations of the our Terms of Use.  
-**29. Search :** Trying to find a location, user or a post.  
-**30. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.
-**31. Story :** An account of past event in someone's life.
-**32. System:** Software of the product.  
-**33. Tag :** Keyword added to a social media post to categorize content.  
-**34. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
-**35. User :** Whoever has an account with which a user can successfully login to the system.  
-**36. Username :** A character string that identify a user.  
+**3. Banning :** Prohibiting a user’s access to the system. 
+**4.Black List :**  The list of users who are not allowed the login the system.
+**5. Blocking :** Event that represents a user(blocker) prohibiting another user’s(blocked) interaction to herself.  
+**6. Caption :** A title or a brief explanatory text.  
+**7. Comment :** Messages that users leave to a post.  
+**8. Downtime :** Time during when the system is unavailable for use.  
+**9. Email :** A Message that is sent from a computer user to other user or users via a network electronically.  
+**10. Failure :** An unsuccessful event in the system.  
+**11. Follow :** Where a user chooses to see another user's or location's posts in feed.  
+**12. Guest :** A person in the system that has not logged in.  
+**13. HTTPS :** Stands for Hypertext Transfer Protocol Secure.  
+**14. Like :** A user showing their approval to another user’s activity.  
+**15. Location :** A real place in the world that has been added to the system.  
+**16. Maintenance :** A scheduled event that is for keeping the system in a good condition.  
+**17. Mute :** A user disabling the notifications of a user or a place.  
+**18. Notification :** A message sent by the system to a user.  
+**19. Notifications Box :** Where all the notifications are kept together.  
+**20. Password :** A character string that enables a user to login.   
+**21. Pinning :** The way of highlighting the desired content by user.  
+**22. Post :** Social media content that is uploaded the system such as photo, video, or story.  
+**23. Privacy Policy :** Legal document that states how the system discloses the usage of data gathered from users. 
+**24. Private Account:** Only followers who the account approves can see its profile and posts.  
+**25. Profile :** It is a unique page for each users showing their personal information.  
+**26. Public Account:** Anyone can see the account’s post.  
+**27. Recommendation :** Recommending the other users or locations according to user’s interests.  
+**28. Reply :** A function that allows the user to respond to a comment or a reply.  
+**29. Report :** Reporting any content that is in violations of the our Terms of Use.  
+**30. Search :** Trying to find a location, user or a post.  
+**31. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.
+**32. Story :** An account of past event in someone's life.
+**33.Spam Folder :** The folder, in which users cannot access the contents, containing spam contents.
+**34. System:** Software of the product.  
+**35. Tag :** Keyword added to a social media post to categorize content.  
+**36. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
+**37. User :** Whoever has an account with which a user can successfully login to the system.  
+**38. Username :** A character string that identify a user.  
 
 ## 1. Functional Requirements
 
@@ -64,29 +66,21 @@
 - #### **1.1.3  User to User Interaction**
     - **1.1.3.1** Users shall be able to review the posts of their following accounts.
     - **1.1.3.2** Users shall be able to report other users for inappropriate posts, comments or profile.
-    - **1.1.3.3** Users shall be able to block other users to cut off all communication ways with them.
-    - **1.1.3.4** Blocked users shall not able to send and receive messages to/from users who blocked them.
-    - **1.1.3.5** Blocked users shall not able to see the profiles and posts of a user who blocked them.
-    - **1.1.3.6** Users should be able to mute other users to not get a notification about their actions.
-    - **1.1.3.7** Users shall be able to follow other users.
-    - **1.1.3.8** Users shall be able to unfollow other users.
-    - **1.1.3.9** Users should be able to display the users posted from specific locations.
-    - **1.1.3.10** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
-    - **1.1.3.11** Users should be able to see the liked posts and comments of other users that they follow or users that have public profile.
-    - **1.1.3.12** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
-    - **1.1.3.13** Users shall be able to see the locations that is followed by other users that they follow or users that have public profile.
+    - **1.1.3.3** Users shall be able to follow other users.
+    - **1.1.3.4** Users shall be able to unfollow other users.
+    - **1.1.3.5** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
+    - **1.1.3.6** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
+
 
 - #### **1.1.4 Searching**
-    - **1.1.4.1** Users shall be able search other users by their username and locations by their name.
-    - **1.1.4.2** Users shall be able to do semantic search by using tags.
-    - **1.1.4.3** Users shall be able to filter the posts that were shared from a location by time.
+    - **1.1.4.1** Users shall be able search other users by their username.
+    - **1.1.4.2** Users shall be able search locations by their name.
+    - **1.1.4.3** Users shall be able to specify the searched location on the map.
+    - **1.1.4.4** Users shall be able to do semantic search by using tags.
+    - **1.1.4.5** Users shall be able to filter the search results according to time.
 
 - #### **1.1.5 Recommendation**
     - **1.1.5.1** Users shall be able to view recommended locations based on their system activity and current location. 
-
-- #### **1.1.6 Communication**
-    - **1.1.6.1** Users shall be able send/receive messages, photos and posts _to/from_ other users or admins using Direct Message (DM) box.
-    - **1.1.6.2** Users shall be able to share their or public users’ posts in other social media applications.
 
 ### **1.2 Guest Requirements**
 - **1.2.1** Guests shall be able to create a new account by choosing a password (email confirmation) and providing email, username (_name_, _location_, _birthday_ optionally).
@@ -96,16 +90,13 @@
 ### **1.3 Admin Requirements**
 - **1.3.1** Admins shall be able to login to the system by entering username and password.
 - **1.3.2** Admins shall be able to review any content that is reported by users.
-- **1.3.3** Admins shall be able to filter reported contents for the types of posts, comments, and accounts.  
-- **1.3.4** Admins shall be able to ban any account in the application permanently or temporarily.    
-- **1.3.5** Admins shall be able to remove the ban on the users' account that is banned.   
-- **1.3.6** Admins shall be able to delete any of the these :
-    - posts
-    - comments
-    - stories
-    - tags
-- **1.3.7** Admins shall be able to use any search functions that are used by users.   
-
+- **1.3.3** Admins shall be able to filter reported contents for the types of posts, comments,tags and accounts.  
+- **1.3.4** Admins shall be able to add users to Black List
+- **1.3.5** Admins shall be able to remove the users from Black List
+- **1.3.6** Admins shall be able to add the content of post, comment, and tags into the spam folder.
+- **1.3.7** Admins shall be able to use any search functions that are used by users.  
+- **1.3.8** Admins shall be able to receive messages from users.
+- **1.3.9** Admins shall be able to reply to messages of users.
   
 
 ### **1.4 System Requirements**
