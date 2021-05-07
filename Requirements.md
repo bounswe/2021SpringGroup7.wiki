@@ -45,9 +45,8 @@
     - **1.1.1.1** Users shall be able to hide their profile from other users. 
     - **1.1.1.2** The profile visibility of users shall be public in default.
     - **1.1.1.3** Users shall be able to view, edit any of their personal information (email, username and name, location, birthday if provided). 
-    - **1.1.1.4** Users shall be able to view the posts that they posted, liked, commented and saved.
-    - **1.1.1.5** Users shall be able to see users that they follow and are followed by.
-    - **1.1.1.6** Users shall be able to delete their accounts.
+    - **1.1.1.4** Users shall be able to see users that they follow and are followed by.
+    - **1.1.1.5** Users shall be able to delete their accounts.
 
 - #### **1.1.2 Posting**
     - **1.1.2.1** Users shall be able to create posts with a photo or video.
