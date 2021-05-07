@@ -2,7 +2,7 @@
 **1. Account Information :** A user’s personal data such as name, email, username, location, birthday etc.  
 **2. Admin :** A user of the system that organizes and manages other users’ activities.  
 **3. Banning :** Prohibiting a user’s access to the system. 
-**4.Black List :**  The list of users who are not allowed the login the system.
+**4.Black List :**  The list of users who are not allowed the login the system.  
 **5. Blocking :** Event that represents a user(blocker) prohibiting another user’s(blocked) interaction to herself.  
 **6. Caption :** A title or a brief explanatory text.  
 **7. Comment :** Messages that users leave to a post.  
@@ -21,7 +21,7 @@
 **20. Password :** A character string that enables a user to login.   
 **21. Pinning :** The way of highlighting the desired content by user.  
 **22. Post :** Social media content that is uploaded the system such as photo, video, or story.  
-**23. Privacy Policy :** Legal document that states how the system discloses the usage of data gathered from users. 
+**23. Privacy Policy :** Legal document that states how the system discloses the usage of data gathered from users.   
 **24. Private Account:** Only followers who the account approves can see its profile and posts.  
 **25. Profile :** It is a unique page for each users showing their personal information.  
 **26. Public Account:** Anyone can see the account’s post.  
@@ -29,9 +29,9 @@
 **28. Reply :** A function that allows the user to respond to a comment or a reply.  
 **29. Report :** Reporting any content that is in violations of the our Terms of Use.  
 **30. Search :** Trying to find a location, user or a post.  
-**31. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.
-**32. Story :** An account of past event in someone's life.
-**33.Spam Folder :** The folder, in which users cannot access the contents, containing spam contents.
+**31. Semantic Search :** Searching process with understanding a searcher’s intent through contextual meaning.  
+**32. Story :** An account of past event in someone's life.  
+**33.Spam Folder :** The folder, in which users cannot access the contents, containing spam contents.  
 **34. System:** Software of the product.  
 **35. Tag :** Keyword added to a social media post to categorize content.  
 **36. Terms of Use :**  The legal agreements that clarifies the legal obligations of the user, which is declared by service provider, in case of using the service.  
