@@ -1,5 +1,17 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 7 (04.05.2021 - 11.05.2021)
+
+##### Efforts
+
+> Task: Planning the backend for future work with the backend team.\
+> Duration: 1 hour 30 minutes\
+> Type of work: Meeting
+
+> Task: General meeting. Everyone talked about what they did and we talked about what we should do more.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
 ### Week 6 (27.04.2021 - 04.05.2021)
 
 ##### Efforts
