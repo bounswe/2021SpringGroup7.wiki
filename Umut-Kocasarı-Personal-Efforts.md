@@ -4,6 +4,10 @@
 
 ##### Efforts
 
+> Task: Improving the quality of the report and creating the structure in a nice and automatic way.\
+> Duration: 3 hours\
+> Type of work: Documentation
+
 > Task: Planning the backend for future work with the backend team.\
 > Duration: 1 hour 30 minutes\
 > Type of work: Meeting
