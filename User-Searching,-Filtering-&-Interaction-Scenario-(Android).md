@@ -30,8 +30,7 @@ Salih has met with his close friend recently. While talking about interesting th
 **5.** He filters the posts to the 2010’s and filters the tags to cats.
 
 - ![posta basınca](https://user-images.githubusercontent.com/56518226/115159402-9ed3fc80-a09b-11eb-8581-3cf9d0d577a0.png)\
-**6.** He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.
-
+**6.** He sees the top liked posts from the 2010’s which are about cats in Haydarpaşa Train Station.\
 **7.** He selects the top liked post about a cat named “Cat Abbas”. \
 **8.** He likes the story.
 
