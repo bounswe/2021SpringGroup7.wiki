@@ -4,6 +4,11 @@
 
 ##### Efforts
 
+> Task: Planning the last part of the milestone report.\
+> Duration: 1 hour 30 minutes\
+> Type of work: Meeting
+
+
 > Task: Improving the quality of the report and creating the structure in a nice and automatic way.\
 > Duration: 3 hours\
 > Type of work: Documentation
