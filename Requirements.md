@@ -2,7 +2,7 @@
 **1. Account Information :** A user’s personal data such as name, email, username, location, birthday etc.  
 **2. Admin :** A user of the system that organizes and manages other users’ activities.  
 **3. Banning :** Prohibiting a user’s access to the system. 
-**4.Black List :**  The list of users who are not allowed the login the system.  
+**4. Black List :**  The list of users who are not allowed the login the system.  
 **5. Blocking :** Event that represents a user(blocker) prohibiting another user’s(blocked) interaction to herself.  
 **6. Caption :** A title or a brief explanatory text.  
 **7. Comment :** Messages that users leave to a post.  
