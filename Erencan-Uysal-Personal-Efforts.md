@@ -1,7 +1,7 @@
 ## Week 6 (04.05.2021 - 11.05.2021)
 
 > Task : Meeting with TA.\
-> Duration : 1.5 hour on 05.05.2021\
+> Duration : 1.5 hours on 05.05.2021\
 > Type : Meeting
 
 > Task : Bring together executive summary with my teammate [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan).\
