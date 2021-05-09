@@ -5,6 +5,45 @@ Hi, you can find my contribution to our project in this page.
 - [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-3-13042021---20042021)
 - [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-4-20042021---30042021)
 
+### Week 5 (30.04.2021 - 09.05.2021)
+##### Efforts
+
+> Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021))  \
+> Duration: 1.5 hrs\
+> Type of work: Meeting 
+
+> Task: Review the example of milestone reports from previous years\
+> Duration: 0.5 hr\
+> Type of work: Documentation
+
+> Task: Writing the evaluation of the tools and processes \
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Documenting the work I have done until end of this week \
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) for review of the weekly assignments and future planning \
+> Duration: 1.5 hrs\
+> Type of work: Meeting
+
+> Task: Future planning for backend development\
+> Duration: 1.5 hrs\
+> Type of work: Documentation
+
+> Task: Final review of milestone report\
+> Duration: 1 hr\
+> Type of work: Meeting
+
+> Task: Writing personal wiki page for this week \
+> Duration: 30 min\
+> Type of work: Documentation
+
+##### Issues I Opened
+* [Issue 75](https://github.com/bounswe/2021SpringGroup7/issues/75)
+* [Issue 88](https://github.com/bounswe/2021SpringGroup7/issues/88)
+
 ### Week 4 (20.04.2021 - 30.04.2021)
 ##### Efforts
 > Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021))  \
@@ -38,6 +77,7 @@ Hi, you can find my contribution to our project in this page.
 > Task: Writing personal wiki page for this week \
 > Duration: 30 min\
 > Type of work: Documentation
+
 ##### Issues I Opened
 * [Issue 65](https://github.com/bounswe/2021SpringGroup7/issues/65)
 ##### Research Links
