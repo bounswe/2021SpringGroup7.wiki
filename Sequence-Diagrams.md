@@ -27,7 +27,7 @@ User tries to edit the contents of their on post.
 
 # 8. Follow Other Users
 User tries to another follow users.
-![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%208.png)
+![](https://user-images.githubusercontent.com/34331026/117576161-6a2cf100-b0ed-11eb-974a-84d93e542936.png)
 
 # 9. Search Other Users
 User searches for other users in the application.
