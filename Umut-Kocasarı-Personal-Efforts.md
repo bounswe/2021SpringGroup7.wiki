@@ -4,6 +4,10 @@
 
 ##### Efforts
 
+> Task: Combining all the files, bringing them to an appropriate format and compressing it to an acceptable size for milestone report.\
+> Duration: 3 hours\
+> Type of work: Documentation
+
 > Task: Planning the last part of the milestone report.\
 > Duration: 1 hour 30 minutes\
 > Type of work: Meeting
