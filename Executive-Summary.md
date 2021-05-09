@@ -1,7 +1,7 @@
-# CONTENTS
+# Contents
 We are Bogazici University Computer Engineering students. This report mainly contains our group work in CMPE-352 (Fundamentals of Software Engineering) so far. You can see the evolution of our project in this report. It contains our communication plan, requirements of project, scenarios and mockups for both web and app, software design documents in UML, project plan and a summary of work done by each team member. 
 
-# PROJECT DESCRIPTION
+# Project Description
 
 ## Crowdsourced Location Stories:
 We usually remember locations with the stories we lived there. Every person has stories about locations that they lived in the past and cannot forget. In our daily life, we like to tell our stories to others just as we like to listen to others' stories. In our project, we are trying to create an environment where people can share their stories about locations with each other. We are developing an application for this purpose. 
@@ -10,7 +10,7 @@ Of course the most important elements of a story are time and place. Time and pl
 We have basically three type of users in our application: Admins, guests and registered users. Registered users are principal user in this application. They can post stories, read other’s stories, comment on stories and search locations or users. They also have profiles with personal information and the stories they shared before. Guests are basically nonregistered users with restricted privileges. They can not post stories or comments and see other users’ profiles. They can read popular stories and search for locations to read stories about them. Admins are just managers of system. There is a report mechanism in application and admins are dealing with these reports. They can delete contents and ban users. For further information, you can see the requirements section.
 The name of our application has not been determined yet. You can see some sample names and logos in mockups section.
 
-# PROJECT STATUS
+# Project Status
 ## Communication
 From the first day, we got to know each other and we created an excellent team chemistry in a short time. We planned our weekly meetings and try to hold them as much as we can. Other than that, we connected to some communication platforms. We created a WhatsApp group and a Slack channel where also our assistant is welcomed. Moreover, we prepared our Github repository where our whole project can be tracked and all the steps we taken can be seen.
 
@@ -26,5 +26,5 @@ When we are finished about thinking all the functionalities and their compositio
 ## Project Plan and RAM
 Lastly, we showed our work up to now and our plans about the future in a complex project plan. The key tasks, the time they are to be done are specified clearly in our plan and we will be adapting ourselves to that as much as we can. To be punctual and not missing the deadlines are our important priorities. In addition, we prepared a responsibility assignment matrix where each task listed in project plan is assigned to some members of the team. The contributions of each member and who will be working on which task can be tracked in this matrix and hence every member of the group know what they are supposed to work without a doubt.
 
-# FUTURE PLANS
+# Future Plans
 From now on, we will think on how to actually create our project. We will plan the implementation part of the project. We are going to talk about which parts do we need in Frontend part and Backend part. We will discuss what tools to use and how to share the tasks. To achieve these, we are going to firstly do some research about APIs to be used and write some test cases. Actually, we prepared a project plan including all these future steps and also summarizing the work done up to now. But of course, our plans can change as time progresses. As a team, we meet twice each week and while talking about thee current tasks, we also discuss the what difficulties we can encounter in the future tasks like implementation.
