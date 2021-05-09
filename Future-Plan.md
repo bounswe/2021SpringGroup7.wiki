@@ -60,4 +60,4 @@
 |Add to Spam Folder|29.12.2021|2 days|Reporting tool|29.12.2021|2 days|
 
 
-![Future Plan Image](https://user-images.githubusercontent.com/56506578/117577007-a4e45880-b0f0-11eb-970f-21b4a9138bc9.png))
+![Future Plan Image](https://user-images.githubusercontent.com/56506578/117577007-a4e45880-b0f0-11eb-970f-21b4a9138bc9.png)
