@@ -1,4 +1,4 @@
-![RAM](https://user-images.githubusercontent.com/56506578/117573078-af95f200-b0de-11eb-892e-d68871fbbab4.png)
+![](https://github.com/bounswe/2021SpringGroup7/files/6447639/RAM.-.Sheet2.pdf)![RAM](https://user-images.githubusercontent.com/56506578/117573078-af95f200-b0de-11eb-892e-d68871fbbab4.png)
 | | | | | | | | | | | |
 |-|-|-|-|-|-|-|-|-|-|-|
 |(L)ead (A)pproval (S)econdary (C)ontributor (R)eviewer (N)one|Abdulkadir Elmacı|İsmail Ata İnan|Merve Rabia Barın|Onur Can Avcı|Yağız Efe Şabanoğlu|Umut Kocasarı|Hamza Akyıldız|Erencan Uysal|Ramazan Bulut|Gökhan Çapan|
