@@ -8,6 +8,10 @@
 > Duration : 30 minutes on 07.05.2021\
 > Type : Issuing
 
+> Task : Wrote my personal work done for Milestone report.\
+> Duration : 30 minutes on 07.05.2021\
+> Type : Documentation/Review
+
 > Task : [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) with team to talk about future plans and make ready the Milestone report.\
 > Duration : 1.5 hours on 07.05.2021\
 > Type : Meeting
@@ -15,7 +19,6 @@
 > Task : Documenting and review future plans for frontend.\
 > Duration : 30 minutes on 08.05.2021\
 > Type : Documentation/Review
-
 
 > Task : Last meeting for Milestone report. We completed the deficiencies and corrected the mistakes.\
 > Duration : 1 hour on 09.05.2021\
