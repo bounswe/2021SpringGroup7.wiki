@@ -27,7 +27,7 @@
 - [**Merve Rabia Barın**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barin)
 - [**Onur Can Avcı**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
 - [**Ramazan Bulut**](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
-- [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasari)
+- [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
 
 ## Meeting Notes
 
