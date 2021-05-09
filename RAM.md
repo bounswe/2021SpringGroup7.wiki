@@ -46,3 +46,4 @@
 |Preparing RAM|L|N|N|S|S|N|N|N|L|N|
 |Converting Deliverables to PDF and Uploading|N|N|N|N|N|L|N|N|N|N|
 
+[RAM - Sheet2.pdf](https://github.com/bounswe/2021SpringGroup7/files/6447639/RAM.-.Sheet2.pdf)
