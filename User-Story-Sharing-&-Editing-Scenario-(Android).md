@@ -27,17 +27,17 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 **2.** He is at the main page. \
 **3.** He sees the recent posts about the people and places he followed. 
 
-- ![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)
+- ![post](https://user-images.githubusercontent.com/56518226/115159272-076ea980-a09b-11eb-92c1-a4c9ea61e214.png)\
 **4.** He clicks to share a new post button. \
 **5.** He writes a new story about the Konya Train Station.\
 **6.** He adds a photo, date, location and tags describing the story. \
 **7.** Then he posts the story. 
 
-- ![profil](https://user-images.githubusercontent.com/56518226/115159293-21a88780-a09b-11eb-82c2-0dfd65f15578.png)
+- ![profil](https://user-images.githubusercontent.com/56518226/115159293-21a88780-a09b-11eb-82c2-0dfd65f15578.png)\
 **8.** He remembers an additional info about the story that he posted about Konya Train Station.\
 **9.** He goes to his profile page.\
 **10.** He selects the edit button on the post about Konya Train Station.
 
-- ![edit](https://user-images.githubusercontent.com/56518226/115159311-371db180-a09b-11eb-93bd-26b6c72ba52a.png)
+- ![edit](https://user-images.githubusercontent.com/56518226/115159311-371db180-a09b-11eb-93bd-26b6c72ba52a.png)\
 **11.** He adds additional information that he remembered. \
 **12.** He saves the post. 
