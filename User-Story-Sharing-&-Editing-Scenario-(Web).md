@@ -21,24 +21,25 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 - **1.1.2.4** Users shall be able to edit and delete their own posts.
 
 ## Scenario
+- ![Untitled](https://user-images.githubusercontent.com/55738066/115286159-6b56a800-a157-11eb-809d-d5b12fd4896d.png)\
 **1.** He is already logged in. \
 **2.** He is at the main page. \
 **3.** He sees the recent posts about the people and places he followed. 
 
-- ![Untitled](https://user-images.githubusercontent.com/55738066/115286159-6b56a800-a157-11eb-809d-d5b12fd4896d.png)
 
+- ![post](https://user-images.githubusercontent.com/35612610/115281842-1fedcb00-a152-11eb-8265-63546c04c788.PNG)\
 **4.** He clicks to share a new post button. \
 **5.** He writes a new story about the Konya Train Station.\
 **6.** He adds a photo, date, location and tags describing the story. \
 **7.** Then he posts the story. 
-- ![post](https://user-images.githubusercontent.com/35612610/115281842-1fedcb00-a152-11eb-8265-63546c04c788.PNG)
 
+- ![Untitled 2](https://user-images.githubusercontent.com/55738066/115286416-b670bb00-a157-11eb-9104-42a8d9576df5.png)\
 **8.** He remembers an additional info about the story that he posted about Konya Train Station.\
 **9.** He goes to his profile page.\
 **10.** He selects the edit button on the post about Konya Train Station.
-- ![Untitled 2](https://user-images.githubusercontent.com/55738066/115286416-b670bb00-a157-11eb-9104-42a8d9576df5.png)
 
+- ![edit](https://user-images.githubusercontent.com/35612610/115281960-47449800-a152-11eb-8019-0c5ceaafe739.PNG)\
 **11.** He adds additional information that he remembered. \
 **12.** He saves the post. 
-- ![edit](https://user-images.githubusercontent.com/35612610/115281960-47449800-a152-11eb-8019-0c5ceaafe739.PNG)
+
 
