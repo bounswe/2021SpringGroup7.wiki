@@ -28,19 +28,20 @@
 - **1.2.3** Guests shall be able to search and view locations, shall not be able to search or view users.
 
 ## Scenario
+![1  foto](https://user-images.githubusercontent.com/55616483/115159379-88c63c00-a09b-11eb-9d90-ad9a87518bfd.png)
 1. She enters the application without registering.
 2. She comes to the main page.
 3. She sees a “Sign Up” option at the center and a search bar at the top.
-![1  foto](https://user-images.githubusercontent.com/55616483/115159379-88c63c00-a09b-11eb-9d90-ad9a87518bfd.png)
+![2  foto](https://user-images.githubusercontent.com/55616483/115159451-d6db3f80-a09b-11eb-8927-85fd14525ea6.png)
 4. She clicks to the search bar.
 5. She writes “Boğaziçi Manzara”.
-![2  foto](https://user-images.githubusercontent.com/55616483/115159451-d6db3f80-a09b-11eb-8927-85fd14525ea6.png)
+![3  foto](https://user-images.githubusercontent.com/55616483/115159456-da6ec680-a09b-11eb-82de-652383748bc7.png)
 6. She clicks the search button.
 7. From the search results, she selects the first option which corresponds to “Boğaziçi Manzara” in Boğaziçi University.
-![3  foto](https://user-images.githubusercontent.com/55616483/115159456-da6ec680-a09b-11eb-82de-652383748bc7.png)
+![4  foto](https://user-images.githubusercontent.com/55616483/115159461-dcd12080-a09b-11eb-8e8d-8a24dc302796.png)
 8. She sees posts about “Boğaziçi Manzara” in chronological order.
 9. She chooses a post to see it in more detail.
 10. She scrolls through the photos in the post.
-![4  foto](https://user-images.githubusercontent.com/55616483/115159461-dcd12080-a09b-11eb-8e8d-8a24dc302796.png)
-11. She tries to write a comment to that however a screen appears, which requires her to sign in to application.
 ![5  foto](https://user-images.githubusercontent.com/55616483/115159460-dc388a00-a09b-11eb-8b43-c74a6443a1f6.png)
+11. She tries to write a comment to that however a screen appears, which requires her to sign in to application.
+
