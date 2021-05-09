@@ -18,7 +18,7 @@ On this page, I write about the efforts I have made for our project.
 > Type of work: Meeting
 
 
-> Task: Researching the use case and sequence diagram.\
+> Task: Researching the class and sequence diagram.\
 > Duration: 2 hr\
 > Type of work: Research
 
