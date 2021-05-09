@@ -58,3 +58,6 @@
 |Filter Reported Contents|24.12.2021|3 days|Reported Content Pages (profile, story, comments)|24.12.2021|2 days|
 |Add to/ Remove from Black List|27.12.2021|2 days|MailBox System and Inbox Page |27.12.2021|2 days|
 |Add to Spam Folder|29.12.2021|2 days|Reporting tool|29.12.2021|2 days|
+
+
+![Future Plan Image](https://user-images.githubusercontent.com/56506578/117577007-a4e45880-b0f0-11eb-970f-21b4a9138bc9.png))
