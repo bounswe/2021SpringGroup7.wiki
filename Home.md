@@ -15,15 +15,15 @@ You can get to know our team members, see the details of our meetings, learn our
 
 ## 👋  Team Members 👋 
 
-- [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
-- [**Yağız Efe Şabanoğlu**](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu)
+- [**Abdulkadir Elmaci**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmacı)
+- [**Yagız Efe Sabanoglu**](https://github.com/bounswe/2021SpringGroup7/wiki/Yağız-Efe-Şabanoğlu)
 - [**Erencan Uysal**](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)
-- [**Hamza Akyıldız**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)
+- [**Hamza Akyildiz**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız)
 - [**İsmail Ata İnan(Communicator)**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)
-- [**Merve Rabia Barın**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
-- [**Onur Can Avcı**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
+- [**Merve Rabia Barin**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
+- [**Onur Can Avci**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
 - [**Ramazan Bulut**](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
-- [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
+- [**Umut Kocasari**](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
 
 ## 💯 Personal Efforts 💯 
 
