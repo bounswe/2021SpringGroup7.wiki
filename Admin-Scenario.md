@@ -40,7 +40,7 @@ She wants to help people to have a good experience on learning the places’ his
 - She decides to go over on reported comments.
 - She sees a comment that violates the Terms of Use
 - She deletes the comment and attaches a note about the violation.
-![comments](https://user-images.githubusercontent.com/56563527/115265007-7d2c5100-a13f-11eb-9593-a67dd39ffbf2.jpg)
+![comments](https://user-images.githubusercontent.com/56506578/117576592-2fc45380-b0ef-11eb-87a3-a35410a7b48d.png)
 - She decides to look at users’ messages.
 - She goes to the mailbox.
 - She opens a message.
