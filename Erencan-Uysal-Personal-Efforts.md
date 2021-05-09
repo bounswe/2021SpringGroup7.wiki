@@ -1,8 +1,48 @@
+## Week 6 (04.05.2021 - 11.05.2021)
+
+> Task : Meeting with TA.\
+> Duration : 1.5 hour on 05.05.2021\
+> Type : Meeting
+
+> Task : Bring together executive summary with my teammate [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan).\
+> Duration : 30 minutes on 07.05.2021\
+> Type : Issuing
+
+> Task : [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) with team to talk about future plans and make ready the Milestone report.\
+> Duration : 1.5 hours on 07.05.2021\
+> Type : Meeting
+
+> Task : Documenting and review future plans for frontend.\
+> Duration : 30 minutes on 08.05.2021\
+> Type : Documentation/Review
+
+
+> Task : Last meeting for Milestone report. We completed the deficiencies and corrected the mistakes.\
+> Duration : 1 hour on 09.05.2021\
+> Type : Documentation/Review
+
 ## Week 5 (27.04.2021 - 04.05.2021)
 
 > Task : Meeting with assistant.\
 > Duration : 1.5 hours on 30.04.2021\
 > Type : Meeting/Review
+
+> Task : Examine previous years groups' milestone reports.\
+> Duration : 30 minutes on 01.05.2021\
+> Type : Meeting/Review
+
+> Task : [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) with team. Work sharing for Milestone report.\
+> Duration : 1.5 hours on 01.05.2021\
+> Type : Meeting
+
+> Task : Opened the issues: [Review and update requirements](https://github.com/bounswe/2021SpringGroup7/issues/76), [List and status of deliverables](https://github.com/bounswe/2021SpringGroup7/issues/73), and [Creating RAM chart](https://github.com/bounswe/2021SpringGroup7/issues/82).\
+> Duration : 10 minutes on 01.05.2021\
+> Type : Issuing
+
+> Task : Document Contents and Project description parts of [Executive Summary](https://github.com/bounswe/2021SpringGroup7/wiki/Executive-Summary).\
+> Duration : 1.5 hour on 04.05.2021\
+> Type : Documentation
+
 
 ## Week 4 (20.04.2021 - 27.04.2021)
 
