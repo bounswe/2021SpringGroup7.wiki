@@ -1,6 +1,7 @@
-| | | | | | |
-|-|-|-|-|-|-|
+
+
 |**REST OF 352** |**Start Date**|**Duration**| | | |
+|-|-|-|-|-|-|
 |**API Research**| | | | | |
 |Researching about API|18.05.2021|1 days| | | |
 |Meeting for API Design|19.05.2021|2 days| | | |
