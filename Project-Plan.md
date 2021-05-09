@@ -1,4 +1,4 @@
-## PROJECT LIBRE FILE CAN BE FOUND [*HERE*]()
+## PROJECT LIBRE FILE CAN BE FOUND [*HERE*](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/352ProjectPlan.pod)
 
 Project plan as pdf can be found [**here**](https://github.com/bounswe/2021SpringGroup7/files/6448164/352.Project.Plan.pdf)
 
