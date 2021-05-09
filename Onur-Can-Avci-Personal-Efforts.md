@@ -1,5 +1,3 @@
-# Onur Can Avcı Personal Efforts
-
 Hi, this is my contribution efforts to our project.
 
 ### Weeks
@@ -41,6 +39,21 @@ Hi, this is my contribution efforts to our project.
 > Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
 > Duration: 2 hr\
 > Type of work: Meeting
+
+##### Issues
+
+* [Determining and Drawing Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/65)
+* [Determining Key Use Cases](https://github.com/bounswe/2021SpringGroup7/issues/66)
+* [Determine Use Case Diagram Components](https://github.com/bounswe/2021SpringGroup7/issues/68)
+
+##### Links
+
+* https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams (Sequence Diagrams)
+* https://lucid.app/lucidchart/cdb23bcb-47e9-4fc3-ade7-57794c450ed5/edit?page=0_0# (Sequence Diagrams LucidChart)
+* https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram (Use Case Diagram)
+* https://lucid.app/lucidchart/607938dd-bb01-46c1-953b-a9f2d4fce53a/edit (Use Case Diagram LucidChart)
+* https://docs.google.com/document/d/16oNLsl10ADVqS2ocYAIMyGkx1VCnXUCaRbw0yw0oj1U/edit (Use Case Keys)
+* https://docs.google.com/document/d/11amOAZoflhqqpezUSSjwkNyxHB4DyZst55bPZJNh-Jw/edit (Scenario Template Document)
 
 ### Week 3 (13.04.2021 - 19.04.2021)
 
