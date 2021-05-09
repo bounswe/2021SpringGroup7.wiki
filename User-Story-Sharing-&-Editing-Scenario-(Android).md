@@ -22,8 +22,7 @@ Salih will be retired in a few years. Lately he has become nostalgic by thinking
 
 ## Scenario
 
-
-- ![başlangıç (2)](https://user-images.githubusercontent.com/56518226/115159797-8e248600-a09d-11eb-9e41-03156d5631fb.png)
+- ![başlangıç (2)](https://user-images.githubusercontent.com/56518226/115159797-8e248600-a09d-11eb-9e41-03156d5631fb.png)\
 **1.** He is already logged in. \
 **2.** He is at the main page. \
 **3.** He sees the recent posts about the people and places he followed. 
