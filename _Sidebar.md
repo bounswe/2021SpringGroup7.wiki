@@ -6,6 +6,8 @@
 
 💯 [**Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members)
 
+📋 [**Milestone Report 1**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)
+
 ## About Our Project
 
 - [**Research Similar Projects**](https://github.com/bounswe/2021SpringGroup7/wiki/Research-Similar-Projects)
