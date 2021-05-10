@@ -26,6 +26,10 @@
 > Duration : 30 minutes\
 > Type : Review
 
+> Task : Attended to our [meeting at 7th of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) to present my weekly work to team members and combine our deliverables for the Milestone Report\
+> Duration : 1.5 hours\
+> Type : Meeting
+
 > Task : Reviewed [RAM](https://github.com/bounswe/2021SpringGroup7/wiki/RAM), controlling the works I participated so far\
 > Duration : 10 minutes\
 > Type : Review
