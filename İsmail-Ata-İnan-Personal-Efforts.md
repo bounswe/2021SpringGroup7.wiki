@@ -1,7 +1,45 @@
+- [Week 5](#week-5-31042021---09052021)
 - [Week 4](#week-4-20042021---30042021)
 - [Week 3](#week-3-13042021---20042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---29032021)
+
+## Week 5 (31.04.2021 - 09.05.2021)
+
+> Task : Attended [the weekly group meeting on 1st of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) to discuss and distribute the tasks and planner schedule for the week\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Opened the issues [Document the Executive Summary for Milestone 1](https://github.com/bounswe/2021SpringGroup7/issues/74), [Create Project Plan Chart](https://github.com/bounswe/2021SpringGroup7/issues/83) and [A summary of work done by İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/84)\
+> Duration : 20 minutes\
+> Type : Issuing
+
+> Task : Wrote the Executive Summary for [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf) with [Erencan](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)\
+> Duration : 1.5 hours\
+> Type : Documentation
+
+> Task : Prepared a summary of the works and tasks I did during the semester in [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
+> Duration : 30 minutes\
+> Type : Documentation
+
+> Task : Reviewed the [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) for the last time\
+> Duration : 30 minutes\
+> Type : Review
+
+> Task : Reviewed [RAM](https://github.com/bounswe/2021SpringGroup7/wiki/RAM), controlling the works I participated so far\
+> Duration : 10 minutes\
+> Type : Review
+
+> Task : Prepared the future plans for CMPE 352 course in [Project Plan](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan) with [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barin) and [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yagiz-Efe-Sabanoglu)\
+> Duration : 30 minutes\
+> Type : Planning
+
+### Issues Worked On
+
+- [Document the Executive Summary for Milestone 1](https://github.com/bounswe/2021SpringGroup7/issues/74)
+- [Review and update requirements](https://github.com/bounswe/2021SpringGroup7/issues/76)
+- [A summary of work done by İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/84)
+- [Writing Future Plan for 352](https://github.com/bounswe/2021SpringGroup7/issues/92)
 
 ## Week 4 (20.04.2021 - 30.04.2021)
 
