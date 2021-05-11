@@ -9,6 +9,51 @@ Hi, this is my contribution efforts to our project.
 
 - [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-4-20042021---30042021)
 
+- [5th Week (01.05.2021 - 09.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-5-01052021---09052021)
+
+### Week 5 (01.05.2021 - 09.05.2021)
+
+> Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) where we examine and decide subgroups of milestone assignment in more detail. (1st May)\
+> Duration: 1.5 hours\
+> Type of work: Meeting
+
+> Task: Attending [this week's team meeting at 7th of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021))) where we examine and decide subgroups of milestone assignment in more detail. (1st May)\
+> Duration: 1 hr and 30 min\
+> Type of work: Meeting
+
+> Task : Prepared a summary of the works and tasks I did during the semester in [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
+> Duration : 30 minutes\
+> Type : Documentation
+
+> Task : Reviewed Evaluation of the Status of Deliverables.
+> Duration : 15 minutes\
+> Type : Reviewing
+
+> Task : Reviewed [RAM](https://github.com/bounswe/2021SpringGroup7/wiki/RAM), and control the structure and tasks I'm responsible.
+> Duration : 30 minutes\
+> Type : Reviewing
+
+> Task : Prepared the plans for [Project Plan](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan) with [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yagiz-Efe-Sabanoglu)\
+> Duration : 30 minutes\
+> Type : Planning
+
+> Task : Prepared the future plans for Web and Frontend in [Project Plan](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan) with [Ramazan](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)\ and [Erencan]9:45(https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)\
+> Duration : 30 minutes\
+> Type : Planning
+
+##### Issues
+
+* [Writing future plan for the Mobile/Web (Frontend)](https://github.com/bounswe/2021SpringGroup7/issues/93)
+* [Create Project Plan Chart](https://github.com/bounswe/2021SpringGroup7/issues/83)
+* [Summary of Work Done by Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/issues/89)
+
+##### Links
+
+* https://docs.google.com/spreadsheets/d/12a2yEfgEtWQgUINOZwDpsaZRNqcVJNsTFK0EU3Sto1g/edit#gid=1044589596 (Future Plans)
+* https://docs.google.com/document/d/14TMA4qz-7KPmZczpFj4fmkSHebI-R27gCh44-2tD3AA/edit (Individual Works)
+* https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021) (Meeting Notes #8)
+
+
 ### Week 4 (20.04.2021 - 30.04.2021)
 
 > Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) where we discussed & divided into 3 groups for drawing Diagrams. (22th April)\
