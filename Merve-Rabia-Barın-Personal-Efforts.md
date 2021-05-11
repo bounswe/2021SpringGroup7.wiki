@@ -2,8 +2,11 @@ Hi, you can find my contribution to our project in this page.
 ### Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-30032021---06042021)
-- [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
-- [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-20042021---30042021)
+- [3rd Week (06.04.2021 - 13.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-3-06042021---13042021)
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
+- [5th Week (20.04.2021 - 27.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-20042021---27042021)
+- [6th Week (27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-6-27042021---04052021)
+- [7th Week (04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-7-04052021---11052021)
 
 ### Week 7 (04.05.2021 - 11.05.2021)
 
