@@ -5,7 +5,86 @@ Hi, you can find my contribution to our project in this page.
 - [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-13042021---20042021)
 - [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-20042021---30042021)
 
-### Week 4 (20.04.2021 - 30.04.2021)
+### Week 7 (04.05.2021 - 11.05.2021)
+
+##### Efforts
+
+> Task: Preparing a [deliverables table](https://github.com/bounswe/2021SpringGroup7/wiki/List-and-Status-of-Deliverables) by indicating their current status. (5th May)  
+> Duration: 30 min \
+> Type of work: Documentation
+
+> Task: [Evaluating  & documenting the status of the deliverables]. (https://github.com/bounswe/2021SpringGroup7/wiki/Evaluation-of-the-Status-of-Deliverables) (6th May)\
+> Duration: 1 hr 30 min\
+> Type of work: Documentation
+
+> Task: Sending deliverable table & the evaluations to [Onur Can Avcı](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci) for him to review it. Discussed the column headers of the table and clarified our discussion by asking it to TA. (7th May)\
+> Duration: 20 min\
+> Type of work: Review/Discussion
+
+> Task: Attended to [our weekly meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) to review each other's work, I presented my own part. We discussed what is missing and shared tasks for future plans.  (7th May) \
+> Duration: 1 hr 30 min \
+> Type of work: Meeting/Review/Planning
+
+> Task: Contributed to [prepare a future plan for 352](https://github.com/bounswe/2021SpringGroup7/issues/92), I wrote the API and UI design parts. (8th May)\
+> Duration: 30 min\
+> Type of work: Planning/Documentation
+
+> Task: Prepared a [Summary of Individual Works](https://github.com/bounswe/2021SpringGroup7/wiki/Summary-of-Work-Done-by-Each-Member) table in .md format. (9th May)\
+> Duration: 45 min\
+> Type of work: Documentation
+
+> Task: Gathered with the team last time for the [first Milestone Report](). We combined our works and examined the report as a whole. (9th May) \
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+##### Issues that I Created
+- [Writing Future Plan for 352](https://github.com/bounswe/2021SpringGroup7/issues/92)
+- [Writing future plan for the Mobile/Web (Frontend)](https://github.com/bounswe/2021SpringGroup7/issues/93)
+
+
+### Week 6 (27.04.2021 - 04.05.2021)
+
+##### Efforts
+
+> Task: Did a research about how to show relationships between classes in the Class Diagram. [**Links**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#research-links)  (27th April) \
+> Duration: 45 min\
+> Type of work: Research
+
+> Task: Hold a meeting with Class Diagram group to finalize our [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram). Added arrows to our diagram to show class relationships. (27th April) \
+> Duration: 2 hr\
+> Type of work: Meeting\Discussion
+
+> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+> Task: Edited our Use Case Diagram after assistan's feedback. (30th April) \
+> Duration: 15 min\
+> Type of work: Editing
+
+> Task: Attending [weekly team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) where we planned how to proceed & shared Milestone Report items. (1st May)\
+> Duration: 2 hr\
+> Type of work: Meeting/Planning
+
+> Task: Opening a Google docs file and creating a table for Summary of Individual Works. (1st May)\
+> Duration: 15 min\
+> Type of work: Documentation
+
+> Task: Reviewing requirements & commenting on [the related issue](https://github.com/bounswe/2021SpringGroup7/issues/76). (1st May)\
+> Duration: 15 min\
+> Type of work: Review
+
+##### Issues that I Created
+- [Evaluation of the Status of Deliverables ](https://github.com/bounswe/2021SpringGroup7/issues/77)
+- [Summary of Work Done by Merve Rabia Barın ](https://github.com/bounswe/2021SpringGroup7/issues/87)
+
+##### Research Links
+- Class Diagram
+    - https://www.smartdraw.com/class-diagram/
+    - https://www.tutorialspoint.com/uml/uml_class_diagram.htm
+    - Diagram Slides of the Course
+
+### Week 5 (20.04.2021 - 27.04.2021)
 
 ##### Efforts
 
@@ -33,40 +112,17 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting\Discussion
 
-> Task: Did a research about how to show relationships between classes in the Class Diagram. [**Links**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#research-links)  (27th April) \
-> Duration: 45 min\
-> Type of work: Research
-
-> Task: Hold a meeting with Class Diagram group to finalize our [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram). Added arrows to our diagram to show class relationships. (27th April) \
-> Duration: 2 hr\
-> Type of work: Meeting\Discussion
-
-> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
-> Duration: 2 hr\
-> Type of work: Meeting
-
-> Task: Edited our Use Case Diagram after assistan's feedback. (30th April) \
-> Duration: 15 min\
-> Type of work: Editing
 
 ##### Research Links
 - Use Case Diagram
     - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/
     - https://www.omg.org/spec/UML/2.5.1/PDF
     - Diagram Slides of the Course
-- Class Diagram
-    - https://www.smartdraw.com/class-diagram/
-    - https://www.tutorialspoint.com/uml/uml_class_diagram.htm
-    - Diagram Slides of the Course
 
 
-### Week 3 (13.04.2021 - 20.04.2021)
+### Week 4 (13.04.2021 - 20.04.2021)
 
 ##### Efforts
-
-> Task: Organized a customer meeting with our assistant to ask our requirements related questions. (13th April)\
-> Duration: 1 hr 30 min\
-> Type of work: Meeting
 
 > Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)) where we discussed & shared the assignment items. (15th April)\
 > Duration: 2 hr\
@@ -95,6 +151,23 @@ Hi, you can find my contribution to our project in this page.
 - [Mock up for Editing a Story post (User-Web) (User-Web) ](https://github.com/bounswe/2021SpringGroup7/issues/57)
 - [Mockup for Searching (User-Web) ](https://github.com/bounswe/2021SpringGroup7/issues/61)
 
+### Week 3 (06.04.2021 - 13.04.2021)
+
+##### Efforts
+
+> Task: Organized a customer meeting with our assistant to ask our requirements related questions. (13th April)\
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+> Task: Attending weekly review to inform our progress on tasks and discuss all groups' work item by item. \
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+> Task: Edited [Requirements page](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) to correct my part as we discussed in the meeting and ordered Functional requirement topics based on their importance. \
+> Duration: 45 min\
+> Type of work: Documentation
+
+
 
 ### Week 2 (30.03.2021 - 06.04.2021)
 
@@ -120,13 +193,6 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 1 hr\
 > Type of work: Documentation
 
-> Task: Attending weekly review to inform our progress on tasks and discuss all groups' work item by item. \
-> Duration: 1 hr 30 min\
-> Type of work: Meeting
-
-> Task: Edited [Requirements page](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) to correct my part as we discussed in the meeting and ordered Functional requirement topics based on their importance. \
-> Duration: 45 min\
-> Type of work: Documentation
 
 ##### Issue(s) That I Created
 - [Creating a Slack poll](https://github.com/bounswe/2021SpringGroup7/issues/20)
