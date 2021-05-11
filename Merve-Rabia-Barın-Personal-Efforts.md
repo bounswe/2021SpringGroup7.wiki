@@ -16,7 +16,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 30 min \
 > Type of work: Documentation
 
-> Task: [Evaluating  & documenting the status of the deliverables]. (https://github.com/bounswe/2021SpringGroup7/wiki/Evaluation-of-the-Status-of-Deliverables) (6th May)\
+> Task: [Evaluating  & documenting the status of the deliverables](https://github.com/bounswe/2021SpringGroup7/wiki/Evaluation-of-the-Status-of-Deliverables) (6th May)\
 > Duration: 1 hr 30 min\
 > Type of work: Documentation
 
