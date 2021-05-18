@@ -11,6 +11,18 @@ Hi, this is my contribution efforts to our project.
 
 - [5th Week (01.05.2021 - 09.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-5-01052021---09052021)
 
+- [6th Week (09.05.2021 - 16.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-6-09052021---16052021)
+
+### Week 6 (09.05.2021 - 16.05.2021)
+
+> Task: Reading CI/CD process on GitHub \
+> Duration: 3 hours\
+> Type of work: Research
+
+##### Links
+
+* https://docs.github.com/en/actions/guides/about-continuous-integration
+
 ### Week 5 (01.05.2021 - 09.05.2021)
 
 > Task: Attending [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) where we examine and decide subgroups of milestone assignment in more detail. (1st May)\
