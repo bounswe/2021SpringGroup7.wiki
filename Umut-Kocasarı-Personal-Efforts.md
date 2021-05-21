@@ -1,5 +1,15 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 9 (18.05.2021 - 25.05.2021)
+
+> Task: Talking about the description, examining previous years' repositories, writing all works which should be done and taking decisions about what we will do until next meeting.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+### Week 8 (11.05.2021 - 18.05.2021)
+
+Holiday
+
 ### Week 7 (04.05.2021 - 11.05.2021)
 
 ##### Efforts
