@@ -2,6 +2,8 @@
 
 ### Week 9 (18.05.2021 - 25.05.2021)
 
+##### Efforts
+
 > Task: Talking about the description, examining previous years' repositories, writing all works which should be done and taking decisions about what we will do until next meeting.\
 > Duration: 2 hours\
 > Type of work: Meeting
