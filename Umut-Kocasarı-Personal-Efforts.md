@@ -4,6 +4,10 @@
 
 ##### Efforts
 
+> Task: Making research about how docker and AWS components work. Creating an AWS account and finding for ways to interact with the database easily with Python code.\
+> Duration: 2 hours\
+> Type of work: Research
+
 > Task: Talking about the description, examining previous years' repositories, writing all works which should be done and taking decisions about what we will do until next meeting.\
 > Duration: 2 hours\
 > Type of work: Meeting
