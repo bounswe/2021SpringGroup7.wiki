@@ -94,8 +94,6 @@
 - **1.3.5** Admins shall be able to remove the users from Black List
 - **1.3.6** Admins shall be able to add the content of post, comment, and tags into the spam folder.
 - **1.3.7** Admins shall be able to use any search functions that are used by users.  
-- **1.3.8** Admins shall be able to receive messages from users.
-- **1.3.9** Admins shall be able to reply to messages of users.
   
 
 ### **1.4 System Requirements**
