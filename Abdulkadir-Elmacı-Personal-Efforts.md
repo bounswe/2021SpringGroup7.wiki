@@ -233,13 +233,51 @@ Links to Weeks:
 > Duration: 1.5 hours\
 > Type of work: Meeting
 
+> Task: Had a meeting to determine the tasks\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Created RAM with Ramazan\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+> Task: Wrote the future tasks for backend w/ Umut, Hamza\
+> Duration: 1.5 hours\
+> Type of work: Documentation
 
 ##### Issues
-* https://github.com/bounswe/2021SpringGroup7/issues/79
-* https://github.com/bounswe/2021SpringGroup7/issues/82
+* https://github.com/bounswe/2021SpringGroup7/issues/86
+
+### Week 8 (11.05.2021 - 18.05.2021)
+
+This was mainly a Holiday Week.
+
+### Week 9 (18.05.2021 - 25.05.2021)
+
+> Task: Had a meeting with Onur Can\
+> Duration: 20 mins\
+> Type of work: Meeting
+
+> Task: Researched about automating branches from issues\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: Had a meeting with Gökhan\
+> Duration: 1.5 hours\
+> Type of work: Meeting
+
+> Task: Created the practice-app directory\
+> Duration: 5 mins\
+> Type of work: Enhancement
+
+##### Issues
+* https://github.com/bounswe/2021SpringGroup7/issues/100
 
 ##### Research Links
-
-* https://www.omg.org/spec/UML/2.5.1/PDF
-* https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/#:~:text=A%20sequence%20diagram%20simply%20depicts,objects%20in%20a%20system%20function.
-* https://youtube.com/playlist?list=PLrhzvIcii6GNjpARdnO4ueTUAVR9eMBpc
+* https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/manually-creating-a-single-issue-template-for-your-repository
+* https://flask.palletsprojects.com/en/1.1.x/patterns/sqlalchemy/
+* https://github.com/marketplace/actions/github-project-automation
+* https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+* https://github.com/typicode/husky
+* https://swagger.io
+* https://prettier.io/docs/en/precommit.html
