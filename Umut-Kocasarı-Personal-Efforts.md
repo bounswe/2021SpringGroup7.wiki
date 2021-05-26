@@ -2,6 +2,10 @@
 
 ### Week 10 (25.05.2021 - 01.06.2021)
 
+> Task: Learning the details of docker and mongodb. Cloning our repository and making necessary checks, then updating some files and pushing them to repository.\
+> Duration: 3 hours\
+> Type of work: Coding
+
 > Task: Meeting with the team and talking about how we will proceed. Deciding which person will use which APIs and methods. Also, learning from each other by talking about what had been done.\
 > Duration: 2 hours\
 > Type of work: Meeting
