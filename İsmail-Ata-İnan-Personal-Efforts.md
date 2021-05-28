@@ -10,7 +10,75 @@
 - [Week 1](#week-1-23032021---30032021)
 
 ## Week 10 (25.05.2021 - 01.06.2021)
+
+> Task : Attended the weekly group meeting on 25th of May. Our group was not very familiar with Flask and Docker environments. So I shared my whole backend structure implementation with them and gave a lecture about how to use it for their part of the API.\
+> Duration : 2.5 hours\
+> Type : Meeting/Clarification
+
+> Task : Decided all the details of our API with the group(GET-POST requests to implement and which third party APIs to use)\
+> Duration : 1 hours\
+> Type : Meeting/Planning
+
+> Task : Created the [CB-2 pull request](https://github.com/bounswe/2021SpringGroup7/pull/104) so that every member of the group can pull and use my backend implementation for the application in their local environment. They reviewed and checked my implementation and I merged my branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2) with our common branch [development](https://github.com/bounswe/2021SpringGroup7/tree/development) so that every member of the group can use my code in their implementation.\
+> Duration : 20 minutes\
+> Type : Work Coordination
+
+> Task : Updated the 'View Profile' functionality to handle edge cases\
+> Duration : 15 minutes\
+> Type : Implementation
+
+> Task : Implemented the 'Update Profile Information' functionality using POST request for our API and tested it using Postman\
+> Duration : 45 minutes\
+> Type : Implementation/Testing
+
+### Issues Worked On
+
+- [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
+
 ## Week 9 (18.05.2021 - 25.05.2021)
+
+> Task : Attended the weekly group meeting on 21st of May to discuss and distribute the tasks and plan the schedule for entire application. We decided to use Flask, Docker, MongoDB and React. We also shared our ideas about our API.\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Inspected my previous projects on Flask and MongoDB with Docker to remember how their connection is constructed and gained insight about the structure of the project
+> Duration : 2 hours\
+> Type : Research
+
+> Task : Did some research on the Internet to learn more about Flask and using the dockerized image of Mongo\
+> Duration : 2 hours\
+> Type : Research
+> References :
+> - https://hub.docker.com/_/mongo
+> - https://flask-pymongo.readthedocs.io/en/latest/
+> - https://medium.com/@gokulprakash22/getting-started-with-flask-pymongo-d6326db2a9a7
+> - https://levelup.gitconnected.com/deploy-your-first-flask-mongodb-app-on-kubernetes-8f5a33fa43b4
+
+> Task : Implemented the whole backend structure of the application using Flask and dockerized MongoDB on my personal branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2). Its name come from [the issue for my part of the application](https://github.com/bounswe/2021SpringGroup7/issues/99).
+> Duration : 4 hours\
+> Type : Implementation
+
+> Task : Migrated this backend implementation from DynamoDB to MongoDB. At first, I implemented with DynamoDB since we planned the database part differently.\
+> Duration : 1.5 hours\
+> Type : Enhancement
+
+> Task : Opened the issues [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102) and [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
+> Duration : 10 minutes\
+> Type : Issuing
+
+> Task : Implemented the 'View Profile' functionality using GET request for our API in the application\
+> Duration : 1 hour\
+> Type : Implementation
+
+> Task : Tried out search functionality in our API using POST request. It did not work as intended.\
+> Duration : 45 minutes\
+> Type : Implementation/Testing
+
+### Issues worked on
+
+- [Research about Flask framework](https://github.com/bounswe/2021SpringGroup7/issues/95)
+- [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102)
+- [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
 
 ## Week 8 (11.05.2021 - 18.05.2021)
 
