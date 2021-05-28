@@ -1,18 +1,22 @@
-- [Week 5](#week-5-31042021---09052021)
-- [Week 4](#week-4-20042021---30042021)
-- [Week 3](#week-3-13042021---20042021)
+- [Week 10](#week-10-25052021---01062021)
+- [Week 9](#week-9-18052021---25052021)
+- [Week 8](#week-8-11052021---18052021)
+- [Week 7](#week-7-04052021---11052021)
+- [Week 6](#week-6-27042021---04052021)
+- [Week 5](#week-5-20042021---27042021)
+- [Week 4](#week-4-13042021---20042021)
+- [Week 3](#week-3-06042021---13042021)
 - [Week 2](#week-2-30032021---06042021)
-- [Week 1](#week-1-23032021---29032021)
+- [Week 1](#week-1-23032021---30032021)
 
-## Week 5 (31.04.2021 - 09.05.2021)
+## Week 10 (25.05.2021 - 01.06.2021)
+## Week 9 (18.05.2021 - 25.05.2021)
 
-> Task : Attended [the weekly group meeting on 1st of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) to discuss and distribute the tasks and planner schedule for the week\
-> Duration : 2 hours\
-> Type : Meeting
+## Week 8 (11.05.2021 - 18.05.2021)
 
-> Task : Opened the issues [Document the Executive Summary for Milestone 1](https://github.com/bounswe/2021SpringGroup7/issues/74), [Create Project Plan Chart](https://github.com/bounswe/2021SpringGroup7/issues/83) and [A summary of work done by İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/84)\
-> Duration : 20 minutes\
-> Type : Issuing
+> Spring Break
+
+## Week 7 (04.05.2021 - 11.05.2021)
 
 > Task : Wrote the Executive Summary for [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf) with [Erencan](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)\
 > Duration : 1.5 hours\
@@ -21,10 +25,6 @@
 > Task : Prepared a summary of the works and tasks I did during the semester in [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
 > Duration : 30 minutes\
 > Type : Documentation
-
-> Task : Reviewed the [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) for the last time\
-> Duration : 30 minutes\
-> Type : Review
 
 > Task : Attended to our [meeting at 7th of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) to present my weekly work to team members and combine our deliverables for the Milestone Report\
 > Duration : 1.5 hours\
@@ -35,7 +35,7 @@
 > Type : Review
 
 > Task : Prepared the future plans for CMPE 352 course in [Project Plan](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan) with [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barin) and [Efe](https://github.com/bounswe/2021SpringGroup7/wiki/Yagiz-Efe-Sabanoglu)\
-> Duration : 30 minutes\
+> Duration : 1 hour\
 > Type : Planning
 
 ### Issues Worked On
@@ -45,7 +45,36 @@
 - [A summary of work done by İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/84)
 - [Writing Future Plan for 352](https://github.com/bounswe/2021SpringGroup7/issues/92)
 
-## Week 4 (20.04.2021 - 30.04.2021)
+
+## Week 6 (27.04.2021 - 04.05.2021)
+
+> Task : Met with our assistant Gökhan to talk about our misunderstandings and mistakes in [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram), [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
+> Duration : 2 hours\
+> Type : Meeting/Question
+
+> Task : Prepared the final modified version of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)\
+> Duration : 20 minutes\
+> Type : Review/Modification
+
+> Task : Attended [the weekly group meeting on 1st of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) to discuss and distribute the tasks and planner schedule for the week\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Opened the issues [Document the Executive Summary for Milestone 1](https://github.com/bounswe/2021SpringGroup7/issues/74), [Create Project Plan Chart](https://github.com/bounswe/2021SpringGroup7/issues/83) and [A summary of work done by İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/84)\
+> Duration : 20 minutes\
+> Type : Issuing
+
+> Task : Reviewed the [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) for the last time\
+> Duration : 30 minutes\
+> Type : Review
+
+### Issues Worked On
+
+- [Determine Use Case Diagram Components](https://github.com/bounswe/2021SpringGroup7/issues/68)
+- [Determining Key Use Cases](https://github.com/bounswe/2021SpringGroup7/issues/66)
+- [Review and update requirements](https://github.com/bounswe/2021SpringGroup7/issues/76)
+
+## Week 5 (20.04.2021 - 27.04.2021)
 
 > Task : Attended [the weekly group meeting on 22nd of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) to discuss and distribute the tasks and plan our schedule for the week\
 > Duration : 2 hours\
@@ -99,14 +128,6 @@
 > Duration : 2 hours\
 > Type : UML Diagram Design
 
-> Task : Met with our assistant Gökhan to talk about our misunderstandings and mistakes in [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram), [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram) and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)\
-> Duration : 2 hours\
-> Type : Meeting/Question
-
-> Task : Prepared the final modified version of [Use Case Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram) with [Rabia](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)\
-> Duration : 20 minutes\
-> Type : Review/Modification
-
 ### Issues Worked On
 
 - [Upload Meeting #7 Notes](https://github.com/bounswe/2021SpringGroup7/issues/64)
@@ -115,15 +136,7 @@
 - [Determining and Drawing Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/65)
 
 
-## Week 3 (13.04.2021 - 20.04.2021)
-
-> Task : Communicated with assistant Gökhan to organize a customer meeting\
-> Duration : 10 minutes\
-> Type : Planning
-
-> Task : Had a customer meeting with assistant Gökhan on 13th of April to ask our [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)\
-> Duration : 1.5 hours\
-> Type : Meeting
+## Week 4 (13.04.2021 - 20.04.2021)
 
 > Task : Attended [the weekly group meeting on 15th of April](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%235-(15.04.2021)) to distribute this week's assignment tasks to the people\
 > Duration : 2 hours\
@@ -132,10 +145,6 @@
 > Task : Opened the issues [Create User Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/45), [Update the Glossary in Requirements](https://github.com/bounswe/2021SpringGroup7/issues/50), [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58), [Write the Answers of the Questions Asked in Customer Meetings](https://github.com/bounswe/2021SpringGroup7/issues/49) and [Upload Meeting #6 Notes](https://github.com/bounswe/2021SpringGroup7/issues/59)\
 > Duration : 20 minutes\
 > Type : Issues
-
-> Task : Updated the glossary in [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after getting feedback from the instructor and teaching assistant. For example, now it has a definition for "story".\
-> Duration : 20 minutes\
-> Type : Documentation
 
 > Task : After the assistant asked the instructor the questions in our mind that are not clarified, assistant told us the instructors' answers and I updated the [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) accordingly. Now, the locations do not have their own pages.\
 > Duration : 30 minutes\
@@ -167,6 +176,28 @@
 - [Create Guest Scenarios](https://github.com/bounswe/2021SpringGroup7/issues/46)
 - [Update the Glossary in Requirements](https://github.com/bounswe/2021SpringGroup7/issues/50)
 - [Mockup for Search and Recommendation for Guests](https://github.com/bounswe/2021SpringGroup7/issues/58)
+
+## Week 3 (06.06.2021 - 13.04.2021)
+
+> Task : Proposed 17.00, Tuesday as the time the group to do a meeting with the assistant weekly and informed the assistant we are available at that time\
+> Duration : 30 minutes\
+> Type : Meeting
+
+> Task : Communicated with assistant Gökhan to organize a customer meeting\
+> Duration : 10 minutes\
+> Type : Planning
+
+> Task : Had a customer meeting with assistant Gökhan on 13th of April to ask our [questions](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)\
+> Duration : 1.5 hours\
+> Type : Meeting
+
+> Task : Updated the glossary in [Requirements](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements) page after getting feedback from the instructor and teaching assistant. For example, now it has a definition for "story".\
+> Duration : 20 minutes\
+> Type : Documentation
+
+### Issues Worked On
+
+- [Decide the time for weekly meetings with the assistant Gökhan](https://github.com/bounswe/2021SpringGroup7/issues/33)
 - [Review of the Requirements](https://github.com/bounswe/2021SpringGroup7/issues/43)
 
 ## Week 2 (30.03.2021 - 06.04.2021)
@@ -188,7 +219,6 @@
 > - https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/1427/An-Overview-of-Requirements-Elicitation.aspx
 > - https://www.sciencedirect.com/topics/computer-science/requirement-engineering
 > - https://www.designrush.com/trends/software-requirements-specification 
-
 
 > Task : Communicated with assistant for clarification about project by asking the questions listed in [this issue](https://github.com/bounswe/2021SpringGroup7/issues/28)\
 > Duration : 15 minutes\
@@ -218,10 +248,6 @@
 > Duration : 1 hour\
 > Type : Review/Documentation
 
-> Task : Proposed 17.00, Tuesday as the time the group to do a meeting with the assistant weekly and informed the assistant we are available at that time\
-> Duration : 30 minutes\
-> Type : Meeting
-
 ### Issues Worked On
 
 - [Reading Project Descriptions & Voting for Poll](https://github.com/bounswe/2021SpringGroup7/issues/21)
@@ -229,11 +255,10 @@
 - [Determining the requirements](https://github.com/bounswe/2021SpringGroup7/issues/27)
 - [Mail to teaching assistant for clarification](https://github.com/bounswe/2021SpringGroup7/issues/28)
 - [Creating a slack channel for teaching assistant](https://github.com/bounswe/2021SpringGroup7/issues/30)
-- [Decide the time for weekly meetings with the assistant Gökhan](https://github.com/bounswe/2021SpringGroup7/issues/33)
 - [Prepare Weekly Personal Effort for İsmail Ata İnan](https://github.com/bounswe/2021SpringGroup7/issues/35)
 
 
-## Week 1 (23.03.2021 - 29.03.2021)
+## Week 1 (23.03.2021 - 30.03.2021)
 
 > Task : Attended our first group meeting on 24th of March to get to know each other and sharing this week's assignment tasks\
 > Duration : 2 hours\
