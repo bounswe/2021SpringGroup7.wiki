@@ -2,6 +2,14 @@
 
 ### Week 10 (25.05.2021 - 01.06.2021)
 
+> Task: Writing a search functionality API. (GET method) It also makes recommendations for nearest locations and preprocesses given text and locations in the database to get more accurate results. Additionally, it uses a third-party API, which checks the language of the query and returns an error message if it is not Turkish or English.\
+> Duration: 3 hours\
+> Type of work: Coding
+
+> Task: Writing code for adding user to the reported users list.(POST method)\
+> Duration: 1 hour\
+> Type of work: Coding
+
 > Task: Learning the details of docker and mongodb. Cloning our repository and making necessary checks, then updating some files and pushing them to repository.\
 > Duration: 3 hours\
 > Type of work: Coding
