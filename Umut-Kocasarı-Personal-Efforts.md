@@ -2,6 +2,10 @@
 
 ### Week 10 (25.05.2021 - 01.06.2021)
 
+> Task: Learning the details of unit test and working with the example given in the course. Also, examining many websites to learn more information and writing test cases for my 2 APIs.\
+> Duration: 3 hours\
+> Type of work: Coding
+
 > Task: Writing a search functionality API. (GET method) It also makes recommendations for nearest locations and preprocesses given text and locations in the database to get more accurate results. Additionally, it uses a third-party API, which checks the language of the query and returns an error message if it is not Turkish or English.\
 > Duration: 3 hours\
 > Type of work: Coding
