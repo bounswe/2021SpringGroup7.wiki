@@ -42,7 +42,6 @@
 ##### Issues worked on
 
 - [Research about Flask framework](https://github.com/bounswe/2021SpringGroup7/issues/95)
-- [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102)
 
 
 ## Week 7 (11.05.2021 - 18.05.2021)
