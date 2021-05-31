@@ -11,11 +11,8 @@
 > Task : Started to work on project...\
 > Duration :\
 > Type : Implementation
-g
 
-### Issues Worked On
 
-- [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
 
 ## Week 8 (18.05.2021 - 25.05.2021)
 
