@@ -1,3 +1,55 @@
+## Week 9 (25.05.2021 - 01.06.2021)
+
+> Task : Attended the weekly group meeting. [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/%C4%B0smail-Ata-%C4%B0nan) shared his experiences and his code with us.\
+> Duration : 2.5 hours on 25.05.2021\
+> Type : Meeting/Clarification
+
+> Task : We shared functions such that every member would have a GET and POST method. I take commenting and view comments. \
+> Duration : 1 hour on 25.05.2021\
+> Type : Meeting/Planning
+
+> Task : Started to work on project...\
+> Duration :\
+> Type : Implementation
+g
+
+### Issues Worked On
+
+- [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
+
+## Week 8 (18.05.2021 - 25.05.2021)
+
+> Task : Attended the weekly group meeting to distribute tasks and planning. We decided to use Flask, Docker, MongoDB and React. \
+> Duration : 2 hours on 21.05.2021\
+> Type : Meeting
+
+> Task : Learn  'what is REST api system'. I only know about it from lectures. I used youtube tutorials.\
+> Duration : 2 hours on 22.05.2021\
+> Type : Research
+
+> Task : Learn flask for project. I don't have any experience before. I used youtube tutorials.\
+> Duration : 2 hours on 23.05.2021\
+> Type : Research
+
+> Task : Learn git commands and vcs. PS was realy helpful but I wanted to make some practice on pc.\
+> Duration : 2 hours on  23.05.2021\
+> Type : Research
+
+##### References :
+- https://www.youtube.com/watch?v=GMppyAPbLYk 
+- https://www.youtube.com/watch?v=4r6WdaY3SOA
+- https://www.youtube.com/watch?v=6sUbt-Qp6Pg
+- https://www.youtube.com/watch?v=mqhxxeeTbu0&list=PLzMcBGfZo4-n4vJJybUVV3Un_NFS5EOgX
+- https://flask-pymongo.readthedocs.io/en/latest/
+
+##### Issues worked on
+
+- [Research about Flask framework](https://github.com/bounswe/2021SpringGroup7/issues/95)
+- [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102)
+
+
+## Week 7 (11.05.2021 - 18.05.2021)
+
 ## Week 6 (04.05.2021 - 11.05.2021)
 
 > Task : Meeting with TA.\
