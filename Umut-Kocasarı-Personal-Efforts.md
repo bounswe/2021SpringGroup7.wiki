@@ -2,6 +2,10 @@
 
 ### Week 10 (25.05.2021 - 01.06.2021)
 
+> Task: Talking about our codes and how we will proceed. Also opening pull requests and merging them to development together to learn its details.\
+> Duration: 3 hours\
+> Type of work: Meeting
+
 > Task: Learning the details of unit test and working with the example given in the course. Also, examining many websites to learn more information and writing test cases for my 2 APIs.\
 > Duration: 3 hours\
 > Type of work: Coding
