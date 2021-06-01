@@ -28,12 +28,21 @@
 > Type : Implementation
 
 > Task : Implemented the 'Update Profile Information' functionality using POST request for our API and tested it using Postman\
-> Duration : 45 minutes\
+> Duration : 2 hours\
 > Type : Implementation/Testing
+
+> Task : Implemented many Unit Tests to test my API functionalities 'View Profile' and 'Update Profile'\
+> Duration : 1.5 hours\
+> Type : Implementation/Testing
+
+> Task : Attended a group meeting on 30th of May to review each member's API functionalities and merged all our separate codes into the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development)\
+> Duration : 2.5 hours\
+> Type : Merging/Enhancement
 
 ### Issues Worked On
 
 - [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
+- [Unit Test for CB-2](https://github.com/bounswe/2021SpringGroup7/issues/114)
 
 ## Week 9 (18.05.2021 - 25.05.2021)
 
@@ -47,7 +56,7 @@
 
 > Task : Did some research on the Internet to learn more about Flask and using the dockerized image of Mongo\
 > Duration : 2 hours\
-> Type : Research
+> Type : Research\
 > References :
 > - https://hub.docker.com/_/mongo
 > - https://flask-pymongo.readthedocs.io/en/latest/
