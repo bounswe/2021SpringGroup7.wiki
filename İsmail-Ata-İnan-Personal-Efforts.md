@@ -47,6 +47,15 @@
 
 - [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
 - [Unit Test for CB-2](https://github.com/bounswe/2021SpringGroup7/issues/114)
+- [Add Google Maps API Key to Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/134)
+- [Organize the Response from API in Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/135)
+- [Add more users to the system](https://github.com/bounswe/2021SpringGroup7/issues/136)
+
+### Pull Requests
+
+- https://github.com/bounswe/2021SpringGroup7/pull/104
+- https://github.com/bounswe/2021SpringGroup7/pull/123
+- https://github.com/bounswe/2021SpringGroup7/pull/137
 
 ## Week 9 (18.05.2021 - 25.05.2021)
 
