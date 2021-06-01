@@ -35,7 +35,7 @@
 > Duration : 1.5 hours\
 > Type : Implementation/Testing
 
-> Task : Attended a group meeting on 30th of May to review each member's API functionalities and merged all our separate codes into the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development)\
+> Task : Attended a group meeting on 30th of May to review each member's API functionalities and merged all our separate codes into the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development). My personal branch was [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2).\
 > Duration : 2.5 hours\
 > Type : Merging/Enhancement
 
