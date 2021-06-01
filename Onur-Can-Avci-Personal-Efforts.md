@@ -13,6 +13,74 @@ Hi, this is my contribution efforts to our project.
 
 - [6th Week (09.05.2021 - 16.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-6-09052021---16052021)
 
+- [7th Week (16.05.2021 - 23.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-7-16052021---23052021)
+
+- [8th Week (23.05.2021 - 30.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-8-23052021---30052021)
+
+### Week 8 (23.05.2021 - 30.05.2021)
+
+> Task : Attended the weekly group meeting on 25th of May. Ata is shared backend structure implementation and gave a lecture about how to use it for our part of the API.\
+> Duration : 2.5 hours\
+> Type : Meeting & Learning
+
+> Task : Decided all the details of our API with the group(GET-POST requests to implement and which third party APIs to use)\
+> Duration : 1 hours\
+> Type : Meeting/Planning
+
+> Task : Implemented the 'View who likes post' functionality using GET request for our API.\
+> Duration : 1 hours\
+> Type : Implementation
+
+> Task : Implemented the 'Like post' functionality using POST request for our API.\
+> Duration : 1 hours\
+> Type : Implementation
+
+> Task : Attended a group meeting on 30th of May to review each member's API functionalities and merged all our separate codes into the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development) from [CB-1](https://github.com/bounswe/2021SpringGroup7/tree/cb-1).\
+> Duration : 2.5 hours\
+> Type : Code Review
+
+> Task : After merging to development branch from our feature branch, I create a new branch for refactor our development branch which is [CB-12](https://github.com/bounswe/2021SpringGroup7/tree/cb-12).\
+> Duration : 15 minutes\
+> Type : Implementation
+
+### Issues Worked On
+
+- [CB-1](https://github.com/bounswe/2021SpringGroup7/issues/98)
+- [CB-12](https://github.com/bounswe/2021SpringGroup7/issues/133)
+
+### Pull Requests
+
+- https://github.com/bounswe/2021SpringGroup7/pull/122
+
+##### Links
+
+* https://docs.github.com/en/actions/guides/about-continuous-integration
+* https://flask.palletsprojects.com/en/2.0.x/#user-s-guide
+
+### Week 7 (16.05.2021 - 23.05.2021)
+
+> Task: We had a meeting about GitHub projects and automation pull request and merge process with Abdülkadir.\
+> Duration: 20 mins\
+> Type of work: Meeting & Research
+
+> Task: Making research about docker and AWS usage and Flask Web Applications with React.\
+> Duration: 2 hours\
+> Type of work: Research
+
+> Task: Talking about the description, examining previous years' repositories, writing all works which should be done and taking decisions about what we will do until next meeting.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+##### Issues
+
+* [Researching and Creating GitHub Projects](https://github.com/bounswe/2021SpringGroup7/issues/96)
+
+##### Links
+
+* https://github.com/features/project-management/
+* https://github.com/marketplace/actions/create-issue-branch#:~:text=A%20GitHub%20App%2FAction%20that,-branch%20or%20%2Fcib%20
+* https://developer.okta.com/blog/2018/12/20/crud-app-with-python-flask-react
+
 ### Week 6 (09.05.2021 - 16.05.2021)
 
 > Task: Reading CI/CD process on GitHub \
