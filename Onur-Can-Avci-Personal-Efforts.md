@@ -43,12 +43,12 @@ Hi, this is my contribution efforts to our project.
 > Duration : 15 minutes\
 > Type : Implementation
 
-### Issues Worked On
+##### Issues
 
 - [CB-1](https://github.com/bounswe/2021SpringGroup7/issues/98)
 - [CB-12](https://github.com/bounswe/2021SpringGroup7/issues/133)
 
-### Pull Requests
+##### Pull Requests
 
 - https://github.com/bounswe/2021SpringGroup7/pull/122
 
