@@ -48,7 +48,7 @@ Hi, this is my contribution efforts to our project.
 - [CB-1](https://github.com/bounswe/2021SpringGroup7/issues/98)
 - [CB-12](https://github.com/bounswe/2021SpringGroup7/issues/133)
 
-##### Pull Requests
+##### Pull Request
 
 - https://github.com/bounswe/2021SpringGroup7/pull/122
 
