@@ -63,7 +63,7 @@
 > Duration : 2 hours\
 > Type : Meeting
 
-> Task : Inspected my previous projects on Flask and MongoDB with Docker to remember how their connection is constructed and gained insight about the structure of the project
+> Task : Inspected my previous projects on Flask and MongoDB with Docker to remember how their connection is constructed and gained insight about the structure of the project\
 > Duration : 2 hours\
 > Type : Research
 
@@ -76,7 +76,7 @@
 > - https://medium.com/@gokulprakash22/getting-started-with-flask-pymongo-d6326db2a9a7
 > - https://levelup.gitconnected.com/deploy-your-first-flask-mongodb-app-on-kubernetes-8f5a33fa43b4
 
-> Task : Implemented the whole backend structure of the application using Flask and dockerized MongoDB on my personal branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2). Its name come from [the issue for my part of the application](https://github.com/bounswe/2021SpringGroup7/issues/99).
+> Task : Implemented the whole backend structure of the application using Flask and dockerized MongoDB on my personal branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2). Its name come from [the issue for my part of the application](https://github.com/bounswe/2021SpringGroup7/issues/99).\
 > Duration : 4 hours\
 > Type : Implementation
 
@@ -84,7 +84,7 @@
 > Duration : 1.5 hours\
 > Type : Enhancement
 
-> Task : Opened the issues [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102) and [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
+> Task : Opened the issues [Migrate from DynamoDB to MongoDB](https://github.com/bounswe/2021SpringGroup7/issues/102) and [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)\
 > Duration : 10 minutes\
 > Type : Issuing
 
