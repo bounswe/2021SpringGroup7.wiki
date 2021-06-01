@@ -8,6 +8,7 @@ Links to Weeks:
 * [Week 7](#week-7-04052021---11052021)
 * [Week 8](#week-8-11052021---18052021)
 * [Week 9](#week-9-18052021---25052021)
+* [Week 10](#week-10-25052021---01062021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -283,3 +284,32 @@ This was mainly a Holiday Week.
 * https://github.com/typicode/husky
 * https://swagger.io
 * https://prettier.io/docs/en/precommit.html
+
+### Week 10 (25.05.2021 - 01.05.2021)
+
+> Task: Had a meeting with Group to determine the tasks\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: Researched about Flask\
+> Duration: 1 hour\
+> Type of work: Research
+
+> Task: Created the Follow actions API\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: Created some of the Unit Tests\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+
+##### Issues
+* https://github.com/bounswe/2021SpringGroup7/issues/100
+* https://github.com/bounswe/2021SpringGroup7/issues/107
+* https://github.com/bounswe/2021SpringGroup7/issues/118
+
+##### Research Links
+* https://martinfowler.com/articles/practical-test-pyramid.html
+* https://flask-pymongo.readthedocs.io/en/latest/
+* https://pypi.org/project/flask-swagger/
