@@ -39,6 +39,10 @@
 > Duration : 2.5 hours\
 > Type : Merging/Enhancement
 
+> Task : Added an official API key and organized the Google Maps API response in my part of the project and created [this pull request](https://github.com/bounswe/2021SpringGroup7/pull/137) to merge my work from my personal branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2) to [CB-12 branch](https://github.com/bounswe/2021SpringGroup7/tree/CB-12) after the team's approval\
+> Duration : 1 hour\
+> Type : Enhancement
+
 ### Issues Worked On
 
 - [CB-2](https://github.com/bounswe/2021SpringGroup7/issues/99)
