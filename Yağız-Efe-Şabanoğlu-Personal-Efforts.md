@@ -15,15 +15,15 @@ On this page, I write about the efforts I have made for our project.
 
 ##### Efforts
 
-> Task: Gathering to share our ideas and share tasks about milestone assignment in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021))\
+> Task: Gathering to share our ideas and share tasks about milestone assignment in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021)) \
 > Duration: 1.5 hours\
 > Type of work: Meeting
 
-> Task : Summarized all the works and tasks I did this semester in [Milesone Report 1]\(https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
+> Task : Summarized all the works and tasks I did this semester in [Milesone Report 1]\(https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf) \
 > Duration : 30 minutes\
 > Type : Documentation
 
-> Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).\
+> Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan). \
 > Duration : 1 hr\
 > Type : Planning
 
