@@ -30,7 +30,7 @@ On this page, I write about the efforts I have made for our project.
 > Type : Documentation
 
 > Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan). \
-> Duration : 1 hr\
+> Duration : 3 hrs\
 > Type : Planning
 
 >Task : Group members explained the tasks they did to each other and it was decided how to do the missing tasks. \
@@ -38,8 +38,13 @@ On this page, I write about the efforts I have made for our project.
 >Type : Meeting
 
 > Task : I updated the [Project Plan] with the next part of the project plan that my teammates determined and sent to me (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).\
-> Duration : 3 hrs\
+> Duration : 1 hrs\
 > Type : Planning
+
+### Researches
+
+- [Project Libre Tutorial](https://www.youtube.com/watch?v=BeUaj-5SXd4)
+
 
 
 ### Week 5-6 (20.04.2021 - 04.05.2021)
