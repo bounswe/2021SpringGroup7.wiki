@@ -13,6 +13,32 @@ On this page, I write about the efforts I have made for our project.
 
 - [8th Week (11.05.2021 - 18.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-8-11052021---18052021)
 
+- [5th-6th Week (20.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-9-10-20042021---04052021)
+
+### Week 9-10 (18.05.2021 - 01.06.2021)
+
+##### Efforts
+
+> Task : Determined and shared the work to be done for the application. Decided to use Flask, Docker, MongoDB and React.\
+> Duration : 2.5 hrs\
+> Type : Meeting
+
+> Task : Finished [a tutorial] on the API concept.(https://docs.microsoft.com/tr-tr/aspnet/core/tutorials/web-api-javascript?view=aspnetcore-5.0)\
+> Duration : 3 hrs\
+> Type : Research\
+
+> Task : Implemented the 'Group7 or users add locations' functionality using POST request for our API.
+> Duration : 2.5 hrs\
+> Type : Implementation\
+
+> Task : Implemented Unit Tests for API functions 'Create Location'\
+> Duration : 1.5 hours\
+> Type : Implementation/Testing
+
+> Task : The API'scwritten by each member of the group were reviewed and recommendations were given. Then we merged the codes.\
+> Duration : 2 hours\
+> Type : Meeting
+
 ### Week 8 (11.05.2021 - 18.05.2021)
 
 > Spring Break
