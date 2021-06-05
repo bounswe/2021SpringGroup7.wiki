@@ -19,15 +19,15 @@ On this page, I write about the efforts I have made for our project.
 > Duration: 1.5 hours\
 > Type of work: Meeting
 
-> Task : Summarized all the works and tasks I did this semester in [Milesone Report 1](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
+> Task : Summarized all the works and tasks I did this semester in [Milesone Report 1]\(https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)\
 > Duration : 30 minutes\
 > Type : Documentation
 
-> Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).
+> Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).\
 > Duration : 1 hr\
 > Type : Planning
 
-> Task : I updated the [Project Plan] with the next part of the project plan that my teammates determined and sent to me (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).
+> Task : I updated the [Project Plan] with the next part of the project plan that my teammates determined and sent to me (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).\
 > Duration : 3 hrs\
 > Type : Planning
 
