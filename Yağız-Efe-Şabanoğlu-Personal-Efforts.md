@@ -27,7 +27,7 @@ On this page, I write about the efforts I have made for our project.
 > Duration : 3 hrs\
 > Type : Research
 
-> Task : Implemented the 'Group7 or users add locations' functionality using POST request for our API.
+> Task : Implemented the 'Group7 or users add locations' functionality using POST request for our API.\
 > Duration : 2.5 hrs\
 > Type : Implementation
 
