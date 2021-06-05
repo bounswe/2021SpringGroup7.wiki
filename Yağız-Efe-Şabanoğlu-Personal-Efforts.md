@@ -23,7 +23,7 @@ On this page, I write about the efforts I have made for our project.
 > Duration : 2.5 hrs\
 > Type : Meeting
 
-> Task : Finished [a tutorial] on the API concept.(https://docs.microsoft.com/tr-tr/aspnet/core/tutorials/web-api-javascript?view=aspnetcore-5.0)\
+> Task : Finished [a tutorial](https://docs.microsoft.com/tr-tr/aspnet/core/tutorials/web-api-javascript?view=aspnetcore-5.0) on the API concept.\
 > Duration : 3 hrs\
 > Type : Research\
 
