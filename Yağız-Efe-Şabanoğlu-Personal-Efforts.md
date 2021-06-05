@@ -25,11 +25,11 @@ On this page, I write about the efforts I have made for our project.
 
 > Task : Finished [a tutorial](https://docs.microsoft.com/tr-tr/aspnet/core/tutorials/web-api-javascript?view=aspnetcore-5.0) on the API concept.\
 > Duration : 3 hrs\
-> Type : Research\
+> Type : Research
 
 > Task : Implemented the 'Group7 or users add locations' functionality using POST request for our API.
 > Duration : 2.5 hrs\
-> Type : Implementation\
+> Type : Implementation
 
 > Task : Implemented Unit Tests for API functions 'Create Location'\
 > Duration : 1.5 hours\
