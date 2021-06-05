@@ -9,6 +9,29 @@ On this page, I write about the efforts I have made for our project.
 
 - [5th-6th Week (20.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-5-6-20042021---04052021)
 
+- [7th Week (04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-5-6-20042021---04052021)
+
+### Week 7 (04.05.2021 - 11.05.2021)
+
+##### Efforts
+
+> Task: Gathering to share our ideas and share tasks about milestone assignment in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021))\
+> Duration: 1.5 hours\
+> Type of work: Meeting
+
+> Task: Attending [this week's team meeting at 7th of May](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021))) where we examine and decide subgroups of milestone assignment in more detail. (1st May)\
+> Duration: 1 hr and 30 min\
+> Type of work: Meeting
+
+> Task : I prepared the past part of the [Project Plan], which consists of the tasks we have done so far (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).
+> Duration : 1 hr\
+> Type : Planning
+
+> Task : I updated the [Project Plan] with the next part of the project plan that my teammates determined and sent to me (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).
+> Duration : 3 hrs\
+> Type : Planning
+
+
 ### Week 5-6 (20.04.2021 - 04.05.2021)
 
 ##### Efforts
