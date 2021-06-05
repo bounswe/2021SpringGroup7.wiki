@@ -27,6 +27,10 @@ On this page, I write about the efforts I have made for our project.
 > Duration : 1 hr\
 > Type : Planning
 
+>Task : Group members explained the tasks they did to each other and it was decided how to do the missing tasks. \
+>Duration : 1.5 hours \
+>Type : Meeting
+
 > Task : I updated the [Project Plan] with the next part of the project plan that my teammates determined and sent to me (https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan).\
 > Duration : 3 hrs\
 > Type : Planning
