@@ -2,6 +2,10 @@
 
 ### Week 11 (01.06.2021 - 08.06.2021)
 
+> Task: Learn about CI/CD process and its examples.\
+> Duration: 2 hours\
+> Type of work: Research
+
 > Task: Talking and learning about swagger and applying it to our code to support other team members.\
 > Duration: 2 hours\
 > Type of work: Meeting
