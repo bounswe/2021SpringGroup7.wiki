@@ -35,7 +35,7 @@ On this page, I write about the efforts I have made for our project.
 > Duration : 1.5 hrs\
 > Type : Implementation/Testing
 
-> Task : The API'scwritten by each member of the group were reviewed and recommendations were given. Then we merged the codes.\
+> Task : The API's written by each member of the group were reviewed and recommendations were given. Then we merged the codes.\
 > Duration : 2 hrs\
 > Type : Meeting
 
