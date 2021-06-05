@@ -1,5 +1,11 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 11 (01.06.2021 - 08.06.2021)
+
+> Task: Talking and learning about swagger and applying it to our code to support other team members.\
+> Duration: 2 hours\
+> Type of work: Meeting
+
 ### Week 10 (25.05.2021 - 01.06.2021)
 
 > Task: Talking about our codes and how we will proceed. Also opening pull requests and merging them to development together to learn its details.\
