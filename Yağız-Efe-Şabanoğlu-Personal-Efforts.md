@@ -32,11 +32,11 @@ On this page, I write about the efforts I have made for our project.
 > Type : Implementation
 
 > Task : Implemented Unit Tests for API functions 'Create Location'\
-> Duration : 1.5 hours\
+> Duration : 1.5 hrs\
 > Type : Implementation/Testing
 
 > Task : The API'scwritten by each member of the group were reviewed and recommendations were given. Then we merged the codes.\
-> Duration : 2 hours\
+> Duration : 2 hrs\
 > Type : Meeting
 
 ### Week 8 (11.05.2021 - 18.05.2021)
