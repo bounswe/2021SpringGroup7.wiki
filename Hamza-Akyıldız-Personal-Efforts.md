@@ -2,11 +2,102 @@ Hi, you can find my contribution to our project in this page.
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-2-30032021---06042021)
-- [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-3-13042021---20042021)
-- [4th Week (20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-4-20042021---30042021)
-- [5th Week (30.04.2021 - 09.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-5-30042021---09052021)
+- [3rd Week (06.04.2021 - 13.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-3-13042021---20042021)
+- [4th Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-3-13042021---20042021)
+- [5th Week (20.04.2021 - 27.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-4-20042021---30042021)
+- [6th Week (27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-5-30042021---09052021)
+- [7th Week (04.05.2021 - 11.05.2021)]()
+- [8th Week (11.05.2021 - 18.05.2021)]()
+- [9th Week (18.05.2021 - 25.05.2021)]()
+- [10th Week (25.05.2021 - 01.06.2021)]()
+- [11th Week (01.06.2021 - 08.06.2021)]()
 
-### Week 5 (30.04.2021 - 09.05.2021)
+### Week 11 (01.06.2021 - 08.06.2021)
+##### Efforts
+
+> Task: Refactoring the APIs\
+> Duration: 2 hr\
+> Type of work: Coding
+
+> Task: Refactoring the unit test by converting old ones to proper ones\
+> Duration: 3 hr\
+> Type of work: Coding
+
+> Task: Adding swagger extension and writing yml files\
+> Duration: 2 hr\
+> Type of work: Coding
+
+
+### Week 10 (25.05.2021 - 01.06.2021)
+##### Efforts
+> Task: Weekly meeting for task allocation for implementation part\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+> Task: Research about git \
+> Duration: 1 hr\
+> Type of work: Research
+
+> Task: Research about database connection with flask and how to use a database in local environemnt \
+> Duration: 1 hr\
+> Type of work: Research
+
+> Task: Implementing a GET method for home page.\
+> Duration: 2 hr\
+> Type of work: Coding
+
+> Task: Implementing a POST method for saving post.\
+> Duration: 2 hr\
+> Type of work: Coding
+
+> Task: Research about unit tests\
+> Duration: 1 hr\
+> Type of work: Research
+
+> Task: Implementing unit tests for API that i implemented.\
+> Duration: 2 hr\
+> Type of work: Coding
+
+> Task: Review meeting. Code review and creating pull requests\
+> Duration: 3 hr\
+> Type of work: Meeting
+
+
+### Week 9 (18.05.2021 - 25.05.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+> Task: Research about web development frameworks flask and django\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+
+### Week 8 (11.05.2021 - 18.05.2021)
+##### BREAK
+
+### Week 7 (04.05.2021 - 11.05.2021)
+##### Efforts
+
+> Task: [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) for review of the weekly assignments and future planning \
+> Duration: 1.5 hrs\
+> Type of work: Meeting
+
+> Task: Future planning for backend development\
+> Duration: 1.5 hrs\
+> Type of work: Documentation
+
+> Task: Final review of milestone report\
+> Duration: 1 hr\
+> Type of work: Meeting
+
+> Task: Writing personal wiki page for this week \
+> Duration: 30 min\
+> Type of work: Documentation
+
+### Week 6 (27.04.2021 - 04.05.2021)
 ##### Efforts
 
 > Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%238-(01.05.2021))  \
@@ -25,18 +116,6 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 1 hr\
 > Type of work: Documentation
 
-> Task: [Meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) for review of the weekly assignments and future planning \
-> Duration: 1.5 hrs\
-> Type of work: Meeting
-
-> Task: Future planning for backend development\
-> Duration: 1.5 hrs\
-> Type of work: Documentation
-
-> Task: Final review of milestone report\
-> Duration: 1 hr\
-> Type of work: Meeting
-
 > Task: Writing personal wiki page for this week \
 > Duration: 30 min\
 > Type of work: Documentation
@@ -45,7 +124,7 @@ Hi, you can find my contribution to our project in this page.
 * [Issue 75](https://github.com/bounswe/2021SpringGroup7/issues/75)
 * [Issue 88](https://github.com/bounswe/2021SpringGroup7/issues/88)
 
-### Week 4 (20.04.2021 - 30.04.2021)
+### Week 5 (20.04.2021 - 27.04.2021)
 ##### Efforts
 > Task: [Weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021))  \
 > Duration: 2 hrs\
@@ -86,7 +165,7 @@ Hi, you can find my contribution to our project in this page.
 * [Use Case](https://searchsoftwarequality.techtarget.com/definition/use-case)
 * [Sequence Diagram](https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/)
 
-### Week 3 (13.04.2021 - 20.04.2021)
+### Week 4 (13.04.2021 - 20.04.2021)
 
 ##### Efforts
 
@@ -129,6 +208,14 @@ Hi, you can find my contribution to our project in this page.
 ##### Research Links
 * [Scenario Creating](https://rubygarage.org/blog/clear-acceptance-criteria-and-why-its-important)
 
+### Week 3 (06.04.2021 - 13.04.2021)
+
+##### Efforts
+
+> Task: Reviewing the project and understand the concept \
+> Duration: 1.5 hr\
+> Type of work: Documentation
+
 ### Week 2 (30.03.2021 - 06.04.2021)
 
 ##### Efforts
@@ -164,6 +251,7 @@ Hi, you can find my contribution to our project in this page.
 ##### Research Links
 * [Requirements](https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/)
 * [Twitter](https://www.twitter.com/)
+
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
