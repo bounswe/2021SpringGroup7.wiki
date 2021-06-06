@@ -7,6 +7,39 @@ Hi, you can find my contribution to our project in this page.
 - [5th Week (20.04.2021 - 27.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-20042021---27042021)
 - [6th Week (27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-6-27042021---04052021)
 - [7th Week (04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-7-04052021---11052021)
+- [8th Week (11.05.2021 - 18.05.2021)]()
+- [9th Week (25.05.2021 - 01.06.2021)]()
+
+### Week 10 (25.05.2021 - 01.06.2021)
+
+> Task: Wrote first drafts of 'Edit Post' and 'View Post Details' as API functionalities using POST and GET requests, respectively.
+> Type: Implementation
+> Duration: 1 hr \
+> Type of work: Meeting
+
+### Week 9 (18.05.2021 - 25.05.2021)
+
+> Task:  Attended weekly grou meeting to share tasks and plan how we are going to proceed, which framework or resources we will use. We decided to use Flask as micro framework, MongoDB as database and React as frontend library. Discussed possible API functionalities. (21th May)  
+> Duration: 2 hrs \
+> Type of work: Meeting
+
+> Task: Researching about Flask and its folder structure, how to write GET and POST handlers in Flask. Also installed flask and wrote a simple hello world application. (22th May)  
+> Duration: 2 hrs \
+> Type of work: Research \
+    - https://www.youtube.com/watch?v=9MHYHgh4jYc \
+    - https://pythonbasics.org/flask-http-methods/ \
+    - https://flask.palletsprojects.com/en/2.0.x/installation/ \
+    - https://flask.palletsprojects.com/en/2.0.x/quickstart/ 
+    - https://flask.palletsprojects.com/en/2.0.x/quickstart/#routing
+
+> Task:  Researching about 3rd party API that I can use. (23th May)  
+> Duration: 30 min \
+> Type of work: Research
+   - https://github.com/public-apis/public-apis
+   - https://rapidapi.com/collection/popular-apis
+
+### Week 8 (11.05.2021 - 18.05.2021)
+Break
 
 ### Week 7 (04.05.2021 - 11.05.2021)
 
