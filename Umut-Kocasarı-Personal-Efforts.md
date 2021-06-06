@@ -2,6 +2,10 @@
 
 ### Week 11 (01.06.2021 - 08.06.2021)
 
+> Task: Refactoring and writing documents for apis.\
+> Duration: 1 hour\
+> Type of work: Coding
+
 > Task: Learn about CI/CD process and its examples.\
 > Duration: 2 hours\
 > Type of work: Research
