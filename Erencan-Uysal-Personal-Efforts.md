@@ -8,10 +8,21 @@
 > Duration : 1 hour on 25.05.2021\
 > Type : Meeting/Planning
 
-> Task : Started to work on project...\
-> Duration :\
+> Task : Started to work on project. Analyzed my teammates codes and write comment.py\
+> Duration :3 hours on 28.05.2021\
 > Type : Implementation
 
+> Task : Implement unit tests for comment.py.\
+> Duration :1 hour on 28.05.2021\
+> Type : Implementation
+
+> Task : Revised and upload my work to github [CB-8](https://github.com/bounswe/2021SpringGroup7/issues/109) branch.\
+> Duration :1 hour on 30.05.2021\
+> Type : Implementation
+
+> Task : Attended a group meeting to review each member's API functionalities and merged all our separate codes into the development branch. My personal branch was CB-8.\
+> Duration :2.5 hours on 30.05.2021\
+> Type : Implementation
 
 
 ## Week 8 (18.05.2021 - 25.05.2021)
