@@ -42,7 +42,7 @@
 | 7    |  Umut Kocasarı|  Basic functionality of your project   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 | 8    |  Erencan Uysal |  Challenges you met as a group   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 | 8    |  Hamza Akyıldız |  Evaluation of tools and processes you have used to manage your team project  | <day> 8<month> Tuesday*@23:59<time>* <br />Sunday <day of the week>|
-| 8    |  All member | Brief and clear summary of work done by each team member    | <day> 10<month> June *@23:59<time>* <br />Thursday<day of the week>|
+| 8    |  All members | Brief and clear summary of work done by each team member    | <day> 10<month> June *@23:59<time>* <br />Thursday<day of the week>|
 
 
 
