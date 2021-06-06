@@ -62,6 +62,10 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 3 hr\
 > Type of work: Meeting
 
+> Task: Writing personal wiki page for this week \
+> Duration: 30 min\
+> Type of work: Documentation
+
 
 ### Week 9 (18.05.2021 - 25.05.2021)
 ##### Efforts
