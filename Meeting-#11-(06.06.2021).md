@@ -33,15 +33,15 @@
 ## :pencil: Actions
 |  #   |      Person      |   Action |  Deadline |
 | ---  |       ---        |    ---   |    ---    |
-|  1   |   Yağız Efe Şabanoğlu |  Taking meeting notes and uploading them to Github   | <day> 6<month> June *@23:59<time>* <br />Wednesday <day of the week>|
+|  1   |   Yagiz Efe Sabanoglu |  Taking meeting notes and uploading them to Github   | <day> 6<month> June *@23:59<time>* <br />Wednesday <day of the week>|
 |  2   |   Merve Rabia Barin | List the status of deliverables.   | <day> 8<month> June *@23:59<time>* <br />Tuesday <day of the week>|
 |  3   |   Abdulkadir Elmaci |  URI of your deployed application  | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 |  4   |  Yagiz Efe Sabanoglu| Update Project Plan| <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 |  5   |  Ata Inan - Erencan Uysal | Summary of project and overall status   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 | 6    |  Ata Inan |  Dockerizing Process   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
-| 7    |  Umut Kocasarı|  Basic functionality of your project   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
+| 7    |  Umut Kocasari|  Basic functionality of your project   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
 | 8    |  Erencan Uysal |  Challenges you met as a group   | <day> 8<month> June *@23:59<time>* <br />Tuesday<day of the week>|
-| 8    |  Hamza Akyıldız |  Evaluation of tools and processes you have used to manage your team project  | <day> 8<month> Tuesday*@23:59<time>* <br />Sunday <day of the week>|
+| 8    |  Hamza Akyildiz |  Evaluation of tools and processes you have used to manage your team project  | <day> 8<month> Tuesday*@23:59<time>* <br />Sunday <day of the week>|
 | 8    |  All members | Brief and clear summary of work done by each team member    | <day> 10<month> June *@23:59<time>* <br />Thursday<day of the week>|
 
 
