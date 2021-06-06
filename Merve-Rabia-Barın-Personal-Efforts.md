@@ -8,35 +8,109 @@ Hi, you can find my contribution to our project in this page.
 - [6th Week (27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-6-27042021---04052021)
 - [7th Week (04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-7-04052021---11052021)
 - [8th Week (11.05.2021 - 18.05.2021)]()
-- [9th Week (25.05.2021 - 01.06.2021)]()
+- [9th Week (18.05.2021 - 25.05.2021)]()
+- [10th Week (25.05.2021 - 01.06.2021)]()
+
+### Week 11 (01.06.2021 - 08.06.2021)
+
+> Task: Wrote a blueprint for global Exception Handling and push to CB-13 to merge with [development](https://github.com/bounswe/2021SpringGroup7/tree/development). \
+> Duration: 45 min \
+> Type of work: Implementation\Enhancement
+>  - https://flask.palletsprojects.com/en/1.1.x/patterns/errorpages/
+>  - https://flask.palletsprojects.com/en/2.0.x/errorhandling/
+> 
+>  - Issue related to writing Exception Handler
+>      - [CB-13 (Writing Exception Handlers)](https://github.com/bounswe/2021SpringGroup7/issues/139)
+
+> Task: Communicated with Abdulkadir about exception handling and he reviewed my work. I fixed some parts according to the feedback I receive from him. \
+> Duration: 15 min \
+> Type of work: Review\Fixing
+
+> Task: Wrote 'Edit Post' and 'View Post Details' functionalities in seperate files and gave them different URLs. \
+> Duration: 20 min \
+> Type of work: Implementation\Editing
+
+> Task: Divided 'View Post' and 'Edit Post' handlers into smaller functions to test each unit easily. For instance I wrote different functions for database connections.  \
+> Duration: 1 hr  \
+> Type of work: Implementation\Editing
+
+> Task: Looked at unit test mocking documentation and my teammates' unit tests from our repo to learn how to write tests for View Post and Edit Post. \
+> Duration: 30 min \
+> Type of work: Implementation\Testing
+>   - https://docs.python.org/3/library/unittest.mock.html
+
+> Task: Fixed unit tests for 'View Post' and 'Edit Post'. Removed database connection and prepared mockup data. PusheD my code to [CB-17](https://github.com/bounswe/2021SpringGroup7/tree/CB-17). \
+> Duration: 2 hr 30 min \
+> Type of work: Implementation\Testing
+
+> Task:  Attended weekly group meeting where we gathered to inform each other about our individual works. Also, shared items of Milestone 2 report. (7th June)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting
 
 ### Week 10 (25.05.2021 - 01.06.2021)
 
-> Task: Wrote first drafts of 'Edit Post' and 'View Post Details' as API functionalities using POST and GET requests, respectively.
-> Type: Implementation
-> Duration: 1 hr \
+> Task:  Attended weekly group meeting where we decided who will write which API functionality and work in different branches. Also we explored the project structure that Ata has prepared. He also told us about the details of MongoDB dockerization. (25th May)  
+> Duration: 2 hr 30 min \
 > Type of work: Meeting
+>
+>  - Issue related to my part of API functionalities
+>      - [CB-5 (View & Edit Post Details)](https://github.com/bounswe/2021SpringGroup7/issues/106)
+
+> Task: Wrote first drafts of 'Edit Post' and 'View Post Details' as API functionalities using POST and GET requests, respectively. Pushed my work to [CB-5](https://github.com/bounswe/2021SpringGroup7/tree/CB-5) branch. At first, I made their URL same, this was not a good practice in terms of modularity. I changed it later. \
+> Duration: 2 hr 30 min \
+> Type of work: Implementation
+
+> Task: Decided the 3rd party API that I will use. I have used [Similar Words API](https://rapidapi.com/wordgrabbag/api/similar-words/) to get similar words to a post's tags. I made a successful API call. \
+> Duration: 30 min \
+> Type of work: Implementation
+
+> Task: Changed my API key and hide it by creating a git ignore file that contains my API key. \
+> Duration: 15 min \
+> Type of work: Implementation
+
+> Task: Examined course material about Unit Testing and took a look at its documentation. \
+> Duration: 45 min \
+> Type of work: Research\Testing
+>   - https://docs.python.org/3/library/unittest.html
+
+> Task: Wrote unit tests for 'View Post' and 'Edit Post'. However, I made use of database connection in tests and send request to my API. I have learned that this way of writing unit tests is not a good practice since we are testing unit's functioning and not database connection. Mocking data is a better practice. \
+> Duration: 1 hr 30 min \
+> Type of work: Implementation\Testing
+>   - Issue related to my part of Unit Testing
+>      - [CB-17 (Unit Test for View & Edit Post Details)](https://github.com/bounswe/2021SpringGroup7/issues/115)
+
+> Task: Gathered with my team to review each other's API functionalities. Each member opened a pull request to merge its branch with the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development). We did merging together since this was most of us' first experience. (31th May)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting\Review
+
+> Task: Attending Docker PS to learn how to dockerize our application.
+> Duration: 2 hr \
+> Type of work: Problem Session
+
 
 ### Week 9 (18.05.2021 - 25.05.2021)
 
-> Task:  Attended weekly grou meeting to share tasks and plan how we are going to proceed, which framework or resources we will use. We decided to use Flask as micro framework, MongoDB as database and React as frontend library. Discussed possible API functionalities. (21th May)  
+> Task:  Attended weekly group meeting to share tasks and plan how we are going to proceed, which framework or resources we will use. We decided to use Flask as micro framework, MongoDB as database and React as frontend library. Discussed possible API functionalities. (21th May)  
 > Duration: 2 hrs \
 > Type of work: Meeting
 
 > Task: Researching about Flask and its folder structure, how to write GET and POST handlers in Flask. Also installed flask and wrote a simple hello world application. (22th May)  
 > Duration: 2 hrs \
-> Type of work: Research \
-    - https://www.youtube.com/watch?v=9MHYHgh4jYc \
-    - https://pythonbasics.org/flask-http-methods/ \
-    - https://flask.palletsprojects.com/en/2.0.x/installation/ \
-    - https://flask.palletsprojects.com/en/2.0.x/quickstart/ 
-    - https://flask.palletsprojects.com/en/2.0.x/quickstart/#routing
+> Type of work: Research
+   - https://www.youtube.com/watch?v=9MHYHgh4jYc 
+   - https://pythonbasics.org/flask-http-methods/ 
+   - https://flask.palletsprojects.com/en/2.0.x/installation/ 
+   - https://flask.palletsprojects.com/en/2.0.x/quickstart/ 
 
 > Task:  Researching about 3rd party API that I can use. (23th May)  
 > Duration: 30 min \
 > Type of work: Research
    - https://github.com/public-apis/public-apis
    - https://rapidapi.com/collection/popular-apis
+
+> Task: Attending PS to learn effective use of Git.
+> Duration: 2 hr \
+> Type of work: Problem Session
 
 ### Week 8 (11.05.2021 - 18.05.2021)
 Break
