@@ -2,6 +2,14 @@
 
 ### Week 11 (01.06.2021 - 08.06.2021)
 
+> Task: Writing the basic functionality of the project part.\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Refactoring the test methods and bringing them to appropriate format for dockerization.\
+> Duration: 1 hour\
+> Type of work: Coding
+
 > Task: Reviewing what we have done and making a plan about the milestone report.\
 > Duration: 2 hours\
 > Type of work: Meeting
