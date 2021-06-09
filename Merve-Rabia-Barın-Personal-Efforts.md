@@ -7,9 +7,27 @@ Hi, you can find my contribution to our project in this page.
 - [5th Week (20.04.2021 - 27.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-20042021---27042021)
 - [6th Week (27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-6-27042021---04052021)
 - [7th Week (04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-7-04052021---11052021)
-- [8th Week (11.05.2021 - 18.05.2021)]()
-- [9th Week (18.05.2021 - 25.05.2021)]()
-- [10th Week (25.05.2021 - 01.06.2021)]()
+- [8th Week (11.05.2021 - 18.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-8-11052021---18052021)
+- [9th Week (18.05.2021 - 25.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-9-18052021---25052021)
+- [10th Week (25.05.2021 - 01.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-10-25052021---01062021)
+- [11th Week (01.05.2021 - 08.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-11-01062021---08062021)
+- [12th Week (08.05.2021 - 15.06.2021)]()
+
+### Week 12 (08.06.2021 - 15.06.2021)
+
+> Task: Prepared a template for Milestone 2 Report. \
+> Duration: 15 min \
+> Type of work: Documentation
+
+> Task: Prepared a deliverables table with their status and wrote an evaluation for their status. \
+> Duration: 45 min \
+> Type of work: Documentation
+
+> Task: Tried dockerized version of the backend in my local and fixed a bug in my unit tests. \
+> Duration: 1 hr 30 min\
+> Type of work: Fixing
+
+
 
 ### Week 11 (01.06.2021 - 08.06.2021)
 
@@ -43,7 +61,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr 30 min \
 > Type of work: Implementation\Testing
 
-> Task:  Attended weekly group meeting where we gathered to inform each other about our individual works. Also, shared items of Milestone 2 report. (7th June)  
+> Task:  Attended [weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)) where we gathered to inform each other about our individual works. Also, shared items of Milestone 2 report. (6th June)  
 > Duration: 2 hr 30 min \
 > Type of work: Meeting
 
