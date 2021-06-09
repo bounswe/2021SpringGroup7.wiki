@@ -9,6 +9,7 @@ Links to Weeks:
 * [Week 8](#week-8-11052021---18052021)
 * [Week 9](#week-9-18052021---25052021)
 * [Week 10](#week-10-25052021---01062021)
+* [Week 11](#week-10-01062021---08062021)
 
 ### Week 1 (23.03.2021 - 30.03.2021)
 
@@ -313,3 +314,36 @@ This was mainly a Holiday Week.
 * https://martinfowler.com/articles/practical-test-pyramid.html
 * https://flask-pymongo.readthedocs.io/en/latest/
 * https://pypi.org/project/flask-swagger/
+
+### Week 11 (01.06.2021 - 08.06.2021)
+
+> Task: Had a meeting with Gökhan to revise M1 and questions about implementing API's\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: Wrote exception handlers \w Rabia\
+> Duration: 30 minutes\
+> Type of work: Implementation
+
+> Task: Added Swagger support for application w\ Umut\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Added a 3rd party API to count API hits\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+> Task: Created unit test for the follow actions API endpoint\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+##### Issues
+* https://github.com/bounswe/2021SpringGroup7/issues/143
+* https://github.com/bounswe/2021SpringGroup7/issues/139
+* https://github.com/bounswe/2021SpringGroup7/issues/148
+
+##### Research Links
+* https://github.com/flasgger/flasgger
+* https://countapi.xyz
+* https://medium.com/techfront/step-by-step-visual-guide-on-deploying-a-flask-application-on-aws-ec2-8e3e8b82c4f7
+* https://docs.docker.com/compose/reference/
