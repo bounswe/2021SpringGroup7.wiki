@@ -1,3 +1,4 @@
+- [Week 11](#week-10-01062021---08062021)
 - [Week 10](#week-10-25052021---01062021)
 - [Week 9](#week-9-18052021---25052021)
 - [Week 8](#week-8-11052021---18052021)
@@ -8,6 +9,72 @@
 - [Week 3](#week-3-06042021---13042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---30032021)
+
+## Week 11 (01.06.2021 - 08.06.2021)
+
+> Task : Attended the weekly meeting on 1th of July with our assistant Gokhan to ask our questions about the practice app\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Task : Attended [the weekly group meeting on 1th of June](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) to distribute the future tasks for our project. We also talked about possible improvements in our API functionality and unit test implementations.\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Task : Changed my implementation design for 'View Profile' and 'Update Profile' to be more modular. Now, every function does a specific job and therefore functions are more understandable and less complex.\
+> Duration : 1.5 hours\
+> Type : Enhancement
+
+> Task : Corrected my unit tests for 'View Profile' and 'Update Profile' in branch [cb-2](https://github.com/bounswe/2021SpringGroup7/tree/cb-2) according to the instructions of our assistant Gokhan. After the correction, the tests only check the functions and does nothing to do with the database or server application running on.\
+> Duration : 3 hours\
+> Type : Testing/Enhancement
+
+> Task : Documented my API functionalities using Swagger in branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15)\
+> Duration : 1.5 hours\
+> Type : Documentation
+
+> Task : Dockerized the whole backend of our application in branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15). I implemented the all necessary Dockerfiles and docker compose files and set up he connection with the database with help of [Kadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmaci).\
+> Duration : 6 hours\
+> Type : Dockerization\
+> References:
+> - https://docs.docker.com/language/python/build-images/
+> - https://www.digitalocean.com/community/tutorials/how-to-build-and-deploy-a-flask-application-using-docker-on-ubuntu-18-04
+> - https://runnable.com/docker/python/dockerize-your-flask-application
+> - https://towardsdatascience.com/how-to-dockerize-an-existing-flask-application-115408463e1c
+> - https://code.visualstudio.com/docs/containers/quickstart-python
+
+> Task : Attended [our group meeting on 6th of June](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)). We reviewed our work done up to now and shared the remaining works.\
+> Duration : 1.5 hours\
+> Task : Meeting
+
+> Task : Opened the pull request [Cb 15 Dockerize the Application](https://github.com/bounswe/2021SpringGroup7/pull/159) from branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15) to [development](https://github.com/bounswe/2021SpringGroup7/tree/development)\
+> Duration : 10 minutes\
+> Task : Merge
+
+> Task : Dockerized the whole frontend of our application in branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15). I implemented the all necessary Dockerfiles and docker compose files and set up he connection with the database with help of [Onur](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci).\
+> Duration : 1.5 hours\
+> Type : Dockerization\
+> References:
+> - https://www.freecodecamp.org/news/how-to-deploy-react-apps-to-production/
+> - https://medium.com/swlh/deploy-and-secure-a-react-flask-app-with-docker-and-nginx-768ca582863b
+> - https://medium.com/swlh/how-to-set-up-a-react-app-with-a-flask-and-mongodb-backend-using-docker-19b356180199
+> - https://github.com/shoyo/react-flask-docker-boilerplate
+
+> Task : Opened the pull request [Cb 15 Dockerize the React Application](https://github.com/bounswe/2021SpringGroup7/pull/184) from branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15) to [development](https://github.com/bounswe/2021SpringGroup7/tree/development)\
+> Duration : 10 minutes\
+> Task : Merge
+
+### Issues Worked On
+
+- [Unit Test for CB-2](https://github.com/bounswe/2021SpringGroup7/issues/114)
+- [CB-15 Adding Swagger API Documentation for View Profile and Update Profile](https://github.com/bounswe/2021SpringGroup7/issues/163)
+- [CB-15 Dockerize Flask Application](https://github.com/bounswe/2021SpringGroup7/issues/145)
+- [CB-15 Dockerize React Project and Connect It To Backend](https://github.com/bounswe/2021SpringGroup7/issues/179)
+- [Writing Summary of project and overall status](https://github.com/bounswe/2021SpringGroup7/issues/164)
+
+### Pull Requests
+
+- https://github.com/bounswe/2021SpringGroup7/pull/159
+- https://github.com/bounswe/2021SpringGroup7/pull/184
 
 ## Week 10 (25.05.2021 - 01.06.2021)
 
