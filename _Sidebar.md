@@ -20,6 +20,7 @@
     - [**Sequence Diagrams**](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)
 - [**Project Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan)
 - [**RAM**](https://github.com/bounswe/2021SpringGroup7/wiki/RAM)
+- [**API Documentation**](https://github.com/bounswe/2021SpringGroup7/wiki/API-Documentation)
 
 ## Team Members
 
