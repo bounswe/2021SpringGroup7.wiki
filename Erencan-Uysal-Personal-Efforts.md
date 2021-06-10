@@ -1,5 +1,5 @@
 ## Week 10 (01.06.2021 - 08.06.2021)
-> Task : Attended the [weekly meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) with our group members.\
+> Task : Attended the weekly meeting with our assistant Gökhan.\
 > Duration : 1 hour on 01.06.2021\
 > Type : Meeting
 
