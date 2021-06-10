@@ -1,3 +1,36 @@
+## Week 10 (01.06.2021 - 08.06.2021)
+> Task : Attended the [weekly meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) with our group members.\
+> Duration : 1 hour on 01.06.2021\
+> Type : Meeting
+
+> Task : Attended the [weekly meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) with our group members.\
+> Duration : 1 hour on 01.06.2021\
+> Type : Meeting
+
+> Task : Made great changes on comment.py. My code was not returning any status code. I also add unit tests.\
+> Duration : 4 hours on 04.06.2021\
+> Type : Meeting/Clarification
+
+> Task : Learned mock to use in unit tests. My teammate [Abdulkadir](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmaci) helped me. I
+also used some tutorials and documents.\
+> Duration : 5 hours on 06.06.2021\
+> Type : Research
+
+> Task : Learned swagger to document my code. My teammate [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/%C4%B0smail-Ata-%C4%B0nan) helped me. I was getting errors on yml. It was comming from indentation mistakes.
+also used some tutorials and documents.\
+> Duration : 3 hours on 08.06.2021\
+> Type : Research
+
+> Task : Learned docker for dockerizing React in our project. I can not manage it and my teammate [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/%C4%B0smail-Ata-%C4%B0nan) helped me. \
+> Duration : 4 hours on 08.06.2021\
+> Type : Research
+
+> Task : Made great changes on comment.py. [CB-21](https://github.com/bounswe/2021SpringGroup7/tree/CB-21) Fixed all errors and made it functionable. \
+> Duration : 4 hours on 08.06.2021\
+> Type : Enhancement
+
+
+
 ## Week 9 (25.05.2021 - 01.06.2021)
 
 > Task : Attended the weekly group meeting. [İsmail Ata](https://github.com/bounswe/2021SpringGroup7/wiki/%C4%B0smail-Ata-%C4%B0nan) shared his experiences and his code with us.\
