@@ -16,7 +16,7 @@ Hi, these are my personal efforts week by week
 
 
 > Task: Research on Unit Testing on Python in details \
-> Duration: 30 min \
+> Duration: 1 hr \
 > Type of work: Implementation\Testing
 >   - https://flask.palletsprojects.com/en/2.0.x/testing/
 >   - https://www.patricksoftwareblog.com/unit-testing-a-flask-application/
@@ -28,6 +28,19 @@ Hi, these are my personal efforts week by week
 > Task: Participating [weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)) where fixed some issues on Dockerization. (6th June)  
 > Duration: 2 hr 30 min \
 > Type of work: Meeting
+
+> Task: Meeting with Onur Can Avcı on implementing Front-end of application 
+> Duration: 1 hr 30 min \
+> Type of work: Meeting
+
+> Task: Creating Profile Page and Story Create, Story Components on React \
+> Duration: 5 hr\
+> Type of work: Implementation
+> [Related Issue]()
+
+> Task: Meeting with Onur Can Avcı to make demo and some bugs on Back-end of application \ 
+> Duration: 1 hr 30 min \
+> Type of work: Meeting\ Review
 
 > Task: Documentation of my code by using Swagger  \
 > Duration: 1 hr 30 min \
