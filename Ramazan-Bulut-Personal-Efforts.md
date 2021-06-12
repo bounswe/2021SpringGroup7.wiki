@@ -2,14 +2,158 @@ Hi, these are my personal efforts week by week
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-30032021---06042021)
-- [3nd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021###)
+- [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021###)
 - [4th Week(20.04.2021 - 30.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-20042021---30042021)
+- [6th Week(27.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-6-27042021---04052021)
+- [7th Week(04.05.2021 - 11.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-7-04052021---11052021)
+- [8th Week(11.05.2021 - 18.05.2021 (Spring Break))](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-8-11052021---18052021)
+- [9th Week(18.05.2021 - 25.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-18052021---25052021)
+- [10th Week(25.05.2021 - 01.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-10-25052021---01062021)
+- [11th Week(01.06.2021 - 08.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-11-01062021---08062021)
+
+
+### Week 11 (01.06.2021 - 08.06.2021)
+
+
+> Task: Research on Unit Testing on Python in details \
+> Duration: 30 min \
+> Type of work: Implementation\Testing
+>   - https://flask.palletsprojects.com/en/2.0.x/testing/
+>   - https://www.patricksoftwareblog.com/unit-testing-a-flask-application/
+
+> Task: Reimplement my code (because we use different structures for Post).  \
+> Duration: 1 hr 30 min \
+> Type of work: Implementation\Testing
+
+> Task: Participating [weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)) where fixed some issues on Dockerization. (6th June)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting
+
+> Task: Documentation of my code by using Swagger  \
+> Duration: 1 hr 30 min \
+> Type of work: Implementation\Testing
+> [Related Issue](https://github.com/bounswe/2021SpringGroup7/issues/199)
+
+### Week 10 (25.05.2021 - 01.06.2021)
+
+> Task:  Group Meeting where we decided who creates which endpoint of API, learned how to Dockerize our application . (25th May)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting
+>
+
+> Task: Implementing Create (POST) and get (GET) story functionalities of API   \
+> Duration: 3 hr \
+> Type of work: Implementation
+> [Related Issue](https://github.com/bounswe/2021SpringGroup7/issues/111)
+
+> Task: I created an endpoint that use 3 party API, takes id of post and returns temperature and SVG of weather condition (this makes implementation of front-end of app easy) of post's location  \
+> Duration: 30 min \
+> Type of work: Implementation
+> - [3 party API](https://www.metaweather.com/api/)
+
+
+
+> Task: Research on Unit Testing, how file structure should be. \
+> Duration: 1 hour \
+> Type of work: Research\Testing
+>   - https://docs.python.org/3/library/unittest.html
+
+> Task: Implementing unit Test for Get and Create Story function  (I needed to apart database connection from function for healthy unit testing \
+> Duration: 1 hr 30 min \
+> Type of work: Implementation\Testing
+> [Related Issue](https://github.com/bounswe/2021SpringGroup7/issues/150)
+
+> Task: Meeting as a group to merge our enhancements to [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development).  (31th May)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting\Review
+
+> Task: Attending Docker PS. \
+> Duration: 2 hr \
+> Type of work: Problem Session
+
+### Week 9 (18.05.2021 - 25.05.2021)
+
+> Task:  Attending Group Meeting to determine implementing details such as which platform we use, which DB structure is more suitable for our project so on   (21st May)  
+> Duration: 2 hrs \
+> Type of work: Meeting
+
+> Task: Researching on Flask, How to create endpoint for GET and POST, How to take arguments as JSON, how to use MongoDB on Flask, some integration issues with front-end of project  (22nd May)  
+> Duration: 2 hrs \
+> Type of work: Research
+   
+
+> Task:  Choosing an 3 party API which is suitable with our project and Learning how to request from Flask (23th May)  
+> Duration: 30 min \
+> Type of work: Research
+   - https://github.com/public-apis/public-apis
+   - https://www.metaweather.com/api/
+   
+
+> Task: Attending Git PS
+> Duration: 2 hr \
+> Type of work: Problem Session
+
+### Week 8 (11.05.2021 - 18.05.2021)
+SPRING BREAK
+
+### Week 7 (04.05.2021 - 11.05.2021)
+
+##### Efforts
+
+
+
+> Task: Participating [our weekly meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) Where we assign jobs to each members (I got future plan preparing job for front-end part)   (7th May) \
+> Duration: 1 hr 30 min \
+> Type of work: Meeting/Review/Planning
+
+> Task: Preparing Future Plan for Front End Part of the project (8th May)\
+> Duration: 1 hr\
+> Type of work: Planning/Documentation
+
+> Task: Meeting with Future Plan Group to complete and rearrange it for implementation details issues \
+> Duration: 1 hr\
+> Type of work: Planning/Documentation/Meeting
+
+> Task: Meeting to register our documentation to  Project Libre Gannt Chart Project \
+> Duration: 1 hr\
+> Type of work: Planning/Documentation/Meeting
+
+
+
+
+> Task: Meeting for completing and merging our jobs for [first Milestone Report](). (9th May) \
+> Duration: 1 hr 30 min\
+> Type of work: Meeting
+
+
+### Week 6 (27.04.2021 - 04.05.2021)
+
+##### Efforts
+
+> Task: Researching on Class Diagram (How to provide connection between Classes)  (27th April) \
+> Duration: 30 min\
+> Type of work: Research
+
+> Task: Meeting for connecting classes created by group members [Class Diagram](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram). Added arrows to our diagram to show class relationships. (27th April) \
+> Duration: 2 hr\
+> Type of work: Meeting\Discussion
+
+> Task: Organized a meeting with our assistant to review our Use, Class, Sequence Diagrams. (30th April) \
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+
+##### Research Links
+- Class Diagram
+    - https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/
+    - Diagram Slides of the Course
 
 ### Week 4 (20.04.2021 - 30.04.2021)
 
 ##### Efforts
 
-> Task: Attending [team meating](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) that we assigned jobs to 3 separate group (each of us assigned to two group for communication issues)  (22th April)\
+> Task: Attending [team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%237-(22.04.2021)) that we assigned jobs to 3 separate group (each of us assigned to two group for communication issues)  (22th April)\
 > Duration: 2 hr\
 > Type of work: Meeting
 
