@@ -1,5 +1,11 @@
 # Umut Kocasarı Personal Efforts
 
+### Week 12 (08.06.2021 - 15.06.2021)
+
+> Task: Trying to setup the docker of the application and combining all of the components successfully.\
+> Duration: 8 hours\
+> Type of work: Code
+
 ### Week 11 (01.06.2021 - 08.06.2021)
 
 > Task: Writing the basic functionality of the project part.\
