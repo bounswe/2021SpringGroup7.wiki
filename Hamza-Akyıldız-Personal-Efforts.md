@@ -11,6 +11,23 @@ Hi, you can find my contribution to our project in this page.
 - [9th Week (18.05.2021 - 25.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-9-18052021---25052021)
 - [10th Week (25.05.2021 - 01.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-10-25052021---01062021)
 - [11th Week (01.06.2021 - 08.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-11-01062021---08062021)
+- [12th Week (08.06.2021 - 15.06.2021)]()
+
+### Week 12 (08.06.2021 - 15.06.2021)
+##### Efforts
+
+> Task: Documenting individual report\
+> Duration: 5 hr\
+> Type of work: Documenting
+
+> Task: Testing dockerized app\
+> Duration: 2 hr\
+> Type of work: Testing
+
+> Task: Finding the bug in the deployment\
+> Duration: 3 hr\
+> Type of work: Meeting
+
 
 ### Week 11 (01.06.2021 - 08.06.2021)
 ##### Efforts
@@ -18,6 +35,10 @@ Hi, you can find my contribution to our project in this page.
 > Task: Refactoring the APIs\
 > Duration: 2 hr\
 > Type of work: Coding
+
+> Task: Task distribution for the milestone report.
+> Duration: 2 hours
+> Type of work: Meeting
 
 > Task: Refactoring the unit test by converting old ones to proper ones\
 > Duration: 3 hr\
