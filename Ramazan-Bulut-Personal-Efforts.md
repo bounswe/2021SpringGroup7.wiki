@@ -63,13 +63,13 @@ Hi, these are my personal efforts week by week
 > Type of work: Implementation\Testing
 > [Related Issue](https://github.com/bounswe/2021SpringGroup7/issues/150)
 
-> Task: Meeting as a group to merge our enhancements to [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development).  (31th May)  
+> Task: Meeting as a group to merge our enhancements to [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development).  (31st May)  
 > Duration: 2 hr 30 min \
 > Type of work: Meeting\Review
 
 > Task: Attending Docker PS. \
 > Duration: 2 hr \
-> Type of work: Problem Session
+> Type of work: Research
 
 ### Week 9 (18.05.2021 - 25.05.2021)
 
