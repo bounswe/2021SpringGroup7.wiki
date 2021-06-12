@@ -16,6 +16,7 @@
 - [x] [Merve Rabia Barın](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barın)
 - [x] [Onur Can Avcı](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avcı)
 - [x] [Umut Kocasarı](https://github.com/bounswe/2021SpringGroup7/wiki/Umut-Kocasarı)
+- [x] [Ramazan Bulut](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
 
 
 ## :clipboard: Agenda <what are we going to talk about in the meeting>
