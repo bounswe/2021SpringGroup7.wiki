@@ -36,24 +36,24 @@ This parameter is specified in the URI route.
 
 ### Successful Response Body
 
-    username : Username of the user -> type: string
-    first_name : First name of the user -> type: string
-    last_name : Last name of the user -> type: string
-    email : Email of the user -> type: string
-    location : Location of the user as any string -> type: string
-    birthday : Birthday of the user as DD.MM.YYYY -> type: string
-    isVisible : Visibility of the profile by other users -> type: string
-    postIds : Ids of the posts belonging to the user -> type: integer array
-    followRequests : Usernames of the users requesting to follow this user -> type: string array
-    followers : Usernames of the users following this user -> type: string array
-    followings : Usernames of the users followed by this user -> type: string array
-    savedPosts : Ids of the posts saved by this user -> type: integer array
-    nofRequests : Number of follow requests made to the user -> type: integer
-    nofFollowers : Number of followers of the user -> type: integer
-    nofFollowings : Number of followings of the user -> type: integer
-    posts : Posts of the user as a list, where each entry is a json object containing all the information
+    username -> Username of the user -> type: string
+    first_name -> First name of the user -> type: string
+    last_name -> Last name of the user -> type: string
+    email -> Email of the user -> type: string
+    location -> Location of the user as any string -> type: string
+    birthday -> Birthday of the user as DD.MM.YYYY -> type: string
+    isVisible -> Visibility of the profile by other users -> type: string
+    postIds -> Ids of the posts belonging to the user -> type: integer array
+    followRequests -> Usernames of the users requesting to follow this user -> type: string array
+    followers -> Usernames of the users following this user -> type: string array
+    followings -> Usernames of the users followed by this user -> type: string array
+    savedPosts -> Ids of the posts saved by this user -> type: integer array
+    nofRequests -> Number of follow requests made to the user -> type: integer
+    nofFollowers -> Number of followers of the user -> type: integer
+    nofFollowings -> Number of followings of the user -> type: integer
+    posts -> Posts of the user as a list, where each entry is a json object containing all the information
     about the post -> type: json object array
-    coordinates : Coordinates of the location of the user in the world -> type: json object
-    locationName : Formal name of the town where the location of the user exists -> type: string
-    fullAddress : Full address of the location of the user -> type: string
-    formatAddress : Formatted and shorter version of the address of the location of the user -> type: string
+    coordinates -> Coordinates of the location of the user in the world -> type: json object
+    locationName -> Formal name of the town where the location of the user exists -> type: string
+    fullAddress -> Full address of the location of the user -> type: string
+    formatAddress -> Formatted and shorter version of the address of the location of the user -> type: string
