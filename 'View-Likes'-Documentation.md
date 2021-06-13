@@ -58,6 +58,7 @@ This parameter is specified in the URI route.
 }
 </code></pre>
 
+##
     HTTP_404_NOT_FOUND -> Post with given post id does not found in the database.
 - Example Response
 <pre><code>
@@ -69,7 +70,8 @@ This parameter is specified in the URI route.
 {"error":"Post is not found"}
 </code></pre>
 
-HTTP_404_NOT_FOUND -> Post with given post id does not not liked before.
+## 
+    HTTP_404_NOT_FOUND -> Post with given post id does not not liked before.
 - Example Response
 <pre><code>
 {
