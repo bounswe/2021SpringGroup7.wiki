@@ -1,1 +1,1 @@
-## - [Individual Report for Ismail Ata Inan]
+## [Individual Report for Ismail Ata Inan]
