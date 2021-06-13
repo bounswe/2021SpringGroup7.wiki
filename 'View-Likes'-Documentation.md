@@ -7,8 +7,12 @@ This API functionality views all the post likes of a given post id. The function
 If you try this API in our AWS EC2 instance,use\
 http://ec2-35-158-103-6.eu-central-1.compute.amazonaws.com:5000/api/post/{postId}/likes
 
+example: http://ec2-35-158-103-6.eu-central-1.compute.amazonaws.com:5000/api/post/2/likes
+
 If you try this API on our local machine, use\
 http://localhost:5000/api/post/{postId}/likes
+
+example: http://localhost:5000/api/post/2/likes
 
 Note that this functionality works only with GET requests.
 To test this API, you can use the following valid post ids:
