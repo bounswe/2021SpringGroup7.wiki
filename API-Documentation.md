@@ -1,5 +1,8 @@
 Here is the API documentation of Practice-App.
 
+- ### [**View Profile Endpoint(Ismail Ata Inan)**](https://github.com/bounswe/2021SpringGroup7/wiki/'View-Profile'-Documentation)
+- ### [**Update Profile Endpoint(Ismail Ata Inan)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Update-Profile'-Documentation)
+
 [Flasgger.pdf](https://github.com/bounswe/2021SpringGroup7/files/6634171/Flasgger.pdf)
 
 ![Flasgger-01](https://user-images.githubusercontent.com/55616483/121592080-ec893780-ca42-11eb-89f3-de50d15afe2d.png)
