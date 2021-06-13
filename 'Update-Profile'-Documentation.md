@@ -18,7 +18,7 @@ Note that this functionality works only with POST requests.
 
 This parameter is specified in the URI route.
 
-    username -> username of the user whose information is to be updated -> type: **string**
+    username -> username of the user whose information is to be updated -> type: string
 
 ### Body Parameters
 
