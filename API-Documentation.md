@@ -6,6 +6,8 @@ Here is the API documentation of Practice-App.
 - ### [**Edit Post Endpoint(Merve Rabia Barın)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Edit-Post'-Documentation)
 - ### [**View Home Endpoint(Hamza Akyıldız)**](https://github.com/bounswe/2021SpringGroup7/wiki/'View-Home'-Documentation)
 - ### [**Save Post Endpoint(Hamza Akyıldız)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Save-Post'-Documentation)
+- ### [**View Post Likes Endpoint(Onur Can Avci)**](https://github.com/bounswe/2021SpringGroup7/wiki/'View-Likes'-Documentation)
+- ### [**Like Post Endpoint(Onur Can Avci)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Like-Post'-Documentation)
 
 
 
