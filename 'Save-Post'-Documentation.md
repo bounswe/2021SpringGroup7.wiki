@@ -1,8 +1,16 @@
 ## Description
-It performs saving the post action for the user. It takes username as a path parameter and a json object containing post id. It updates the given user's saved posts list in the database. 
+It . It takes username as a path parameter and a json object containing post id. It updates the given user's saved posts list in the database. 
 
-## URI
+This API functionality performs the saving operation of the user with given post id. The function for this endpoint is savePost(username), existing in the file savePost.py. This functionality utilizes POST request in our API.
+
+## **The URI of the API**
+If you try this API in our AWS EC2 instance,use\
 http://ec2-35-158-103-6.eu-central-1.compute.amazonaws.com:5000/api/{username}/savings
+
+If you try this API on our local machine, use\
+http://localhost:5000/api/{username}/savings
+
+Note that this functionality works only with POST requests.
 
 ## Parameters
 ### Path Parameters
