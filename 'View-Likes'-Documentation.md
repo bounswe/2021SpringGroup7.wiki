@@ -75,7 +75,7 @@ This parameter is specified in the URI route.
 - Example Response
 <pre><code>
 {
-  "error": "Post is not found"
+  "error": "Post is not liked"
 }
 </code></pre>
 <pre><code>
