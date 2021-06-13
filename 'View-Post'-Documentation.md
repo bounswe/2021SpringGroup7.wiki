@@ -1,8 +1,9 @@
 ## Description
 This endpoint returns all the details of the post with the given id. It shows the post's page. It handles GET requests. Additionally, it uses 'Similar Words API' to get similar words to the given post's tags. It returns these similar words with other post attributes.
+
 ## URI
 http://ec2-35-158-103-6.eu-central-1.compute.amazonaws.com:5000/api/viewPost/{postId}
-Post ids that exist on database : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 
+
 ## Parameters
 ### Path Parameters
 These parameters are taken in the URL.
