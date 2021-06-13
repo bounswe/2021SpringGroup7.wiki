@@ -2,6 +2,8 @@ Here is the API documentation of Practice-App.
 
 - ### [**View Profile Endpoint(Ismail Ata Inan)**](https://github.com/bounswe/2021SpringGroup7/wiki/'View-Profile'-Documentation)
 - ### [**Update Profile Endpoint(Ismail Ata Inan)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Update-Profile'-Documentation)
+- ### [**View Post Endpoint(Merve Rabia Barın)**](https://github.com/bounswe/2021SpringGroup7/wiki/'View-Post'-Documentation)
+- ### [**Edit Post Endpoint(Merve Rabia Barın)**](https://github.com/bounswe/2021SpringGroup7/wiki/'Edit-Post'-Documentation)
 
 Also below, the full page of our Swagger API documentation can be found. All endpoints of our API are present there.
 [Flasgger.pdf](https://github.com/bounswe/2021SpringGroup7/files/6634171/Flasgger.pdf)
