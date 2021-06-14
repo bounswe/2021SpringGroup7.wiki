@@ -17,6 +17,54 @@ Hi, this is my contribution efforts to our project.
 
 - [8th Week (23.05.2021 - 30.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-8-23052021---30052021)
 
+- [9th Week (30.05.2021 - 06.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-9-30052021---06062021)
+
+### Week 9 (30.05.2021 - 06.06.2021)
+
+> Task: Examined course material about Unit Testing and took a look at its documentation. \
+> Duration: 45 min \
+> Type of work: Research\Testing
+
+> Task: Gathered with my team to review each other's API functionalities. Each member opened a pull request to merge its branch with the [development branch](https://github.com/bounswe/2021SpringGroup7/tree/development). We did merging together since this was most of us' first experience. (31th May)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting\Review
+
+> Task : Attended the weekly meeting on 1th of July with our assistant Gokhan to ask our questions about the practice app\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Task : Attended [the weekly group meeting on 1th of June](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) to distribute the future tasks for our project. We also talked about possible improvements in our API functionality and unit test implementations.\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Task : Writing meeting notes and uploading notes to [wiki](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)).\
+> Duration : 20 minutes\
+> Type : Documentation
+
+> Task:  Attended [weekly group meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)) where we gathered to inform each other about our individual works. Also, shared items of Milestone 2 report. (6th June)  
+> Duration: 2 hr 30 min \
+> Type of work: Meeting
+
+> Task : Created React Project with create-react-app and add Axios.\
+> Duration : 3 hours\
+> Type : Development
+
+
+##### Issues
+
+- [Upload meeting #10 notes](https://github.com/bounswe/2021SpringGroup7/issues/138)
+- [CF-1 Creating React App](https://github.com/bounswe/2021SpringGroup7/issues/151)
+
+##### Pull Request
+
+- https://github.com/bounswe/2021SpringGroup7/pull/155
+
+##### Links
+
+* unit-test-python: https://docs.python.org/3/library/unittest.html
+* creaete-react-app: https://create-react-app.dev/
+* axios: https://github.com/axios/axios
+
 ### Week 8 (23.05.2021 - 30.05.2021)
 
 > Task : Attended the weekly group meeting on 25th of May. Ata is shared backend structure implementation and gave a lecture about how to use it for our part of the API.\
