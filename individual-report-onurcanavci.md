@@ -1,8 +1,8 @@
 #  Milestone 2 - Individual Deliverable
 
 * Group No: 7
-* Project Name: Columbus Practice App
-* Name: Onur Can Avci
+* Project Name: [Columbus Practice App](http://ec2-3-68-91-222.eu-central-1.compute.amazonaws.com)
+* Name: [Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
 
 ## Executive Summary
 
