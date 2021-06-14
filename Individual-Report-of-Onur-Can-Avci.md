@@ -1,8 +1,10 @@
 #  Milestone 2 - Individual Deliverable
 
 * Group No: 7
-* Project Name: Columbus Practice App
-* Name: Onur Can Avci
+* Project Name: [Columbus Practice App](http://ec2-3-68-91-222.eu-central-1.compute.amazonaws.com)
+* Name: [Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
+
+***
 
 ## Executive Summary
 
@@ -118,39 +120,56 @@ def likePost(postId,username):
 ```
 ## CODE REVIEWS
 
-1. ttps://github.com/bounswe/2021SpringGroup7/pull/103:  Ata added author informations to s top of the page and I said it is redundant because GitHub keeps this informations. (I reviewed Ata’s code)
+1. https://github.com/bounswe/2021SpringGroup7/pull/103: 
+* Ata added author informations to s top of the page and I said it is redundant because GitHub keeps this informations. (I reviewed Ata’s code)
 
-2. https://github.com/bounswe/2021SpringGroup7/pull/104: It works fine so I approved this pull request directly after reviewed. (I reviewed Ata’s code)
+2. https://github.com/bounswe/2021SpringGroup7/pull/104: 
+* It works fine so I approved this pull request directly after reviewed. (I reviewed Ata’s code)
 
-3. https://github.com/bounswe/2021SpringGroup7/pull/123: It has no typo and some error in these codes, so I approved directly again after reviewed. (I reviewed Ata’s code)
+3. https://github.com/bounswe/2021SpringGroup7/pull/123: 
+* It has no typo and some error in these codes, so I approved directly again after reviewed. (I reviewed Ata’s code)
 
-4. https://github.com/bounswe/2021SpringGroup7/pull/125: Abdulkadir wants to some changes for this pull requests and after that I approved this pull requests. (I reviewed Rabia’s code)
+4. https://github.com/bounswe/2021SpringGroup7/pull/125: 
+* Abdulkadir wants to some changes for this pull requests and after that I approved this pull requests. (I reviewed Rabia’s code)
 
-5. https://github.com/bounswe/2021SpringGroup7/pull/127: It looked fine and I didn’t have any addition or changes to this pull request. So, I approved. (I reviewed Umut’s code)
+5. https://github.com/bounswe/2021SpringGroup7/pull/127: 
+* It looked fine and I didn’t have any addition or changes to this pull request. So, I approved. (I reviewed Umut’s code)
 
-6. https://github.com/bounswe/2021SpringGroup7/pull/129: We reviewed in zoom and I said to Ramazan if you don’t use commented codes, you should removed the commented lines. However, he said fixed later and he used these commented lines, so I approved. (I reviewed Ramazan’s code)
+6. https://github.com/bounswe/2021SpringGroup7/pull/129: 
+* We reviewed in zoom and I said to Ramazan if you don’t use commented codes, you should removed the commented lines. However, he said fixed later and he used these commented lines, so I approved. (I reviewed Ramazan’s code)
 
-7. https://github.com/bounswe/2021SpringGroup7/pull/130: Codes are fine but he missing added to milestone to his pull request. I said him in zoom and I added to milestone and Abdulkadir wants to some changes from Efe. After he fixed changes, I approved. (I reviewed Efe’s code)
+7. https://github.com/bounswe/2021SpringGroup7/pull/130: 
+* Codes are fine but he missing added to milestone to his pull request. I said him in zoom and I added to milestone and Abdulkadir wants to some changes from Efe. After he fixed changes, I approved. (I reviewed Efe’s code)
 
-8. https://github.com/bounswe/2021SpringGroup7/pull/131: It has no problem and I approved directly after reviewed. (I reviewed Umut’s code)
+8. https://github.com/bounswe/2021SpringGroup7/pull/131: 
+* It has no problem and I approved directly after reviewed. (I reviewed Umut’s code)
 
-9. https://github.com/bounswe/2021SpringGroup7/pull/132: He writes very clearly, so I approved. (I reviewed Hamza’s code)
+9. https://github.com/bounswe/2021SpringGroup7/pull/132: 
+* He writes very clearly, so I approved. (I reviewed Hamza’s code)
 
-10. https://github.com/bounswe/2021SpringGroup7/pull/137: He writes incorrect my birthday information. I said him to its not a problem but this is not my birthday. Its not a problem so I approved. (I reviewed Ata’s code)
+10. https://github.com/bounswe/2021SpringGroup7/pull/137: 
+* He writes incorrect my birthday information. I said him to its not a problem but this is not my birthday. Its not a problem so I approved. (I reviewed Ata’s code)
 
-11. https://github.com/bounswe/2021SpringGroup7/pull/140: It looked great, so I approved. After merge I deleted branch. (I reviewed Rabia’s code)
+11. https://github.com/bounswe/2021SpringGroup7/pull/140: 
+* It looked great, so I approved. After merge I deleted branch. (I reviewed Rabia’s code)
 
-12. https://github.com/bounswe/2021SpringGroup7/pull/144: Everything is fine and it was a good example for us. So, I approved. (I reviewed Abdulkadir's and Umut’s code)
+12. https://github.com/bounswe/2021SpringGroup7/pull/144: 
+* Everything is fine and it was a good example for us. So, I approved. (I reviewed Abdulkadir's and Umut’s code)
 
-13. https://github.com/bounswe/2021SpringGroup7/pull/147: There is no problem in this pull request and I approved directly after reviewed. (I reviewed Abdulkadir’s code)
+13. https://github.com/bounswe/2021SpringGroup7/pull/147: 
+* There is no problem in this pull request and I approved directly after reviewed. (I reviewed Abdulkadir’s code)
 
-14. https://github.com/bounswe/2021SpringGroup7/pull/149: I approved but I add a small comment for this pull request which is you can delete redundant empty lines. (I reviewed Ramazan code)
+14. https://github.com/bounswe/2021SpringGroup7/pull/149: 
+* I approved but I add a small comment for this pull request which is you can delete redundant empty lines. (I reviewed Ramazan code)
 
-15. https://github.com/bounswe/2021SpringGroup7/pull/172: Ata is commented this pull request but I didn’t see any problem Rabia’s code.So I approved but after I implemented my swagger page I noticed that Ata’s review and there is a problem Rabia’s code which is type error in her .yml file and I said to groups you should check your types in swagger files. (I reviewed Rabia's code)
+15. https://github.com/bounswe/2021SpringGroup7/pull/172: 
+* Ata is commented this pull request but I didn’t see any problem Rabia’s code.So I approved but after I implemented my swagger page I noticed that Ata’s review and there is a problem Rabia’s code which is type error in her .yml file and I said to groups you should check your types in swagger files. (I reviewed Rabia's code)
 
-16. https://github.com/bounswe/2021SpringGroup7/pull/209: It was a very small fix pull request and it was no error and I approved. (I reviewed Ata’s code)
+16. https://github.com/bounswe/2021SpringGroup7/pull/209: 
+* It was a very small fix pull request and it was no error and I approved. (I reviewed Ata’s code)
 
-17. https://github.com/bounswe/2021SpringGroup7/pull/225: He fixed swagger pages and it was a small changes. I approved. (I reviewed Hamza’s code)
+17. https://github.com/bounswe/2021SpringGroup7/pull/225: 
+* He fixed swagger pages and it was a small changes. I approved. (I reviewed Hamza’s code)
 
 ## PULL REQUESTS
 
@@ -224,5 +243,4 @@ def likePost(postId,username):
 |   https://github.com/bounswe/2021SpringGroup7/issues/98.   |   CB-1 Likes API                                       |
 |   https://github.com/bounswe/2021SpringGroup7/issues/96.   |   Researching and Creating GitHub Projects             |
 
-
-
+## OTHER
