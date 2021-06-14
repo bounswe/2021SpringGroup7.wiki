@@ -19,6 +19,83 @@ Hi, this is my contribution efforts to our project.
 
 - [9th Week (30.05.2021 - 06.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-9-30052021---06062021)
 
+- [10th Week (06.06.2021 - 13.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-10-06062021---13062021)
+
+### Week 10 06.06.2021 - 13.06.2021)
+
+> Task: Refactor Likes api (CB-1).\
+> Duration: 2 hour \
+> Type of work: Development\Refactor
+
+> Task: Adding API Documentation for likes api (CB-30).\
+> Duration: 1 hour \
+> Type of work: Development\Documentation
+
+> Task: Adding Routing structure and material ui for helping prepare components (CF-2).\
+> Duration: 1 hour \
+> Type of work: Development
+
+> Task: Unit tests for story likes api and using 3rd Party Api (CB-31).\
+> Duration: 4 hours \
+> Type of work: Development
+
+> Task: Research and Added CORS config to home api (CB-37).\
+> Duration: 3 hours \
+> Type of work: Development\Research
+
+> Task: Adding missing fronted pages (CF-3).\
+> Duration: 6 hours \
+> Type of work: Development
+
+> Task: Pair worked with Abdulkadir about fixing some problems and missing features in project (CB-38). \
+> Duration: 6 hours \
+> Type of work: Development\Bug-Fix\Meeting
+
+> Task: I wrote my summary of works into the our group report. \
+> Duration: 45 minutes \
+> Type of work: Documentation
+
+> Task: We merged development to master together. \
+> Duration: 10 minutes \
+> Type of work: Development\Merge
+
+> Task: We worked pair all team for fixing problems in production deployment process. \
+> Duration: 6 hours \
+> Type of work: Research\Bug-Fix\Meeting
+
+##### Issues
+- [CB-1 Refactor Likes Api](https://github.com/bounswe/2021SpringGroup7/issues/98)
+- [CB-31 Unit Test for Likes Api and 3rd Party Api](https://github.com/bounswe/2021SpringGroup7/issues/121)
+- [CF-2 Routing and Material UI](https://github.com/bounswe/2021SpringGroup7/issues/156)
+- [CB-30 Add Swagger Documentation for Likes Api](https://github.com/bounswe/2021SpringGroup7/issues/190)
+- [CB-37 Fix Cors Error](https://github.com/bounswe/2021SpringGroup7/issues/206)
+- [CF-3 Frontend Pages](https://github.com/bounswe/2021SpringGroup7/issues/208)
+- [CB-38 Bugfix/Fixing The Docker Configs For Frontend, CORS Error For Backend and Follow Action Bug](https://github.com/bounswe/2021SpringGroup7/issues/215)
+- [Write Summary of Individual Work for Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/issues/220)
+
+##### Pull Request
+
+- CF-2: https://github.com/bounswe/2021SpringGroup7/pull/160
+- CB-1: https://github.com/bounswe/2021SpringGroup7/pull/180
+- CB-30: https://github.com/bounswe/2021SpringGroup7/pull/193
+- CF-3: https://github.com/bounswe/2021SpringGroup7/pull/205 - https://github.com/bounswe/2021SpringGroup7/pull/211
+- CB-37: https://github.com/bounswe/2021SpringGroup7/pull/207
+- Merge Development to Master: https://github.com/bounswe/2021SpringGroup7/pull/212
+- CB-31: https://github.com/bounswe/2021SpringGroup7/pull/216
+- CB-38: https://github.com/bounswe/2021SpringGroup7/pull/219
+
+##### Links
+
+* Production Environment Application Url: http://ec2-35-158-103-6.eu-central-1.compute.amazonaws.com
+* Stage Environment Application Url: http://ec2-3-68-91-222.eu-central-1.compute.amazonaws.com
+* Group Report: https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M2_Report_Group7.pdf
+* CORS Error Research: https://stackoverflow.com/questions/28461001/python-flask-cors-issue
+* React-Router-Dom: https://reactrouter.com/web/guides/quick-start
+* Material-UI: https://material-ui.com/
+* Swagger Documentation: https://flask-restplus.readthedocs.io/en/stable/swagger.html
+* Unsplash 3rd Party API: https://unsplash.com/documentation
+
+
 ### Week 9 (30.05.2021 - 06.06.2021)
 
 > Task: Examined course material about Unit Testing and took a look at its documentation. \
