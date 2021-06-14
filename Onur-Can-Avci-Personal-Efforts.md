@@ -63,6 +63,10 @@ Hi, this is my contribution efforts to our project.
 > Duration: 6 hours \
 > Type of work: Research\Bug-Fix\Meeting
 
+> Task: Write Individual Report for Onur Can Avci \
+> Duration: 4 hours \
+> Type of work: Documentation
+
 ##### Issues
 - [CB-1 Refactor Likes Api](https://github.com/bounswe/2021SpringGroup7/issues/98)
 - [CB-31 Unit Test for Likes Api and 3rd Party Api](https://github.com/bounswe/2021SpringGroup7/issues/121)
@@ -72,6 +76,7 @@ Hi, this is my contribution efforts to our project.
 - [CF-3 Frontend Pages](https://github.com/bounswe/2021SpringGroup7/issues/208)
 - [CB-38 Bugfix/Fixing The Docker Configs For Frontend, CORS Error For Backend and Follow Action Bug](https://github.com/bounswe/2021SpringGroup7/issues/215)
 - [Write Summary of Individual Work for Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/issues/220)
+- [Write Individual Report for Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/issues/221)
 
 ##### Pull Request
 
@@ -94,7 +99,7 @@ Hi, this is my contribution efforts to our project.
 * Material-UI: https://material-ui.com/
 * Swagger Documentation: https://flask-restplus.readthedocs.io/en/stable/swagger.html
 * Unsplash 3rd Party API: https://unsplash.com/documentation
-
+* Individiual Report: https://github.com/bounswe/2021SpringGroup7/wiki/individual-report-onurcanavci
 
 ### Week 9 (30.05.2021 - 06.06.2021)
 
