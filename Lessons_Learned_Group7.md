@@ -24,4 +24,6 @@
 - [**Onur Can Avci Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Onur_Can_Avci)
 - [**Erencan Uysal Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_ErencanUysal)
 - [**Abdulkadir Elmaci Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Abdulkadir_Elmaci)
+- [**Hamza Akyildiz Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Hamza_Akyildiz)
+
 
