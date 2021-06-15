@@ -2,6 +2,7 @@
 
 - Team communication was really good and I learned a lot from others.
 - Everybody was friendly and did their tasks as good as they can.
+- We managed our tasks with controllable and easy followable.
 
 ## What Went Wrong
 
