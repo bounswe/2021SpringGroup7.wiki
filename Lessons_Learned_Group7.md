@@ -9,6 +9,7 @@
 
 - We experienced serious time issues because of deadlines.
 - The assignments big percentage of our weekly time.
+- We could not control the duration of our meetings and had unnecessarily long meetings.
 
 ## How to Improve Our Process
 - More meetings could be done to improve our progress however there was no enough time.
