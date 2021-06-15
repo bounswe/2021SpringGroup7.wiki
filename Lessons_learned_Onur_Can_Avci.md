@@ -1,17 +1,20 @@
 ## What Went Well
 
 * I think we will manage development process very well. 
-* We are working pair clearly.
+* I worked pair with my teammates clearly.
 * When there is a problem, we fixed as fast as.
 
 ## What Went Wrong
 
-* We could not control the duration of our meetings and had unnecessarily long meetings.
+* I did not foresee that the mistakes we did not plan could occur.
+* I did not add buffers to my work. So, I had a hard time delivering jobs on time.
 
 ## How to Improve Our Process
 
-* We can automate our deployment process.
-* We can automate our testing process before deployment.
+* I can plan time management better.
+* I can pair more with my teammates.
+* I can write documentation after development not later. 
+
 
 ## What I Learned In Class
 
