@@ -28,6 +28,7 @@
 
 ## Lessons Learned
 
+- [**Group**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Group7)
 - [**Ismail Ata Inan**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Ismail_Ata_Inan)
 - [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Umut_Kocasar%C4%B1)
 - [**Onur Can Avci**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Onur_Can_Avci)
