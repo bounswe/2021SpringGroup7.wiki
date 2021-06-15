@@ -1,5 +1,7 @@
 2.1.
 
+- Team communication was really good and I learned a lot from others.
+
 2.2.
 
 2.3.
