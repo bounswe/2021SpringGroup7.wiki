@@ -32,6 +32,7 @@
 - [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Umut_Kocasar%C4%B1)
 - [**Onur Can Avci**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Onur_Can_Avci)
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Abdulkadir_Elmaci)
+- [**Erencan Uysal**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_ErencanUysal)
 
 ## Team Members
 
