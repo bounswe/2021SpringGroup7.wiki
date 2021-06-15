@@ -26,6 +26,10 @@
 - [**RAM**](https://github.com/bounswe/2021SpringGroup7/wiki/RAM)
 - [**API Documentation**](https://github.com/bounswe/2021SpringGroup7/wiki/API-Documentation)
 
+## Lessons Learned
+
+- [**Ismail Ata Inan**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Ismail_Ata_Inan)
+
 ## Team Members
 
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmaci)
