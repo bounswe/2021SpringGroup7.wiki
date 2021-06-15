@@ -1,5 +1,5 @@
 ## What went well
-- Our group was balanced. 
+- Our group was balanced. Our team communication was great.
 - We had experienced team members on flask, docker and react. So They were really helpful.
 ## What went wrong
 - In the practice-app assignment, we could not properly finish all our jobs on deadline. 
