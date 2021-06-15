@@ -5,6 +5,9 @@
 
 2.2.
 
+- We experienced serious time issues because of deadlines.
+- The assignments big percentage of our weekly time.
+
 2.3.
 
 2.4.
