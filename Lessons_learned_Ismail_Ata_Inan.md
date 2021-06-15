@@ -12,4 +12,4 @@ I will create a better weekly work plan and schedule in the future to be more or
 
 ## What I Learned In Class
 
-I did not participate in any software experience as a group. Therefore, I saw how to communicate, how to share tasks, how to get feedback from people. I also did not know that software engineering had some theoretical background. I learned valuable software issues, design methods, work environments in the lectures.
+I have not participated in any software experience as a group before. Therefore, I saw how to communicate, how to share tasks, how to get feedback from people. I also did not know that software engineering had some theoretical background. I learned valuable software issues, design methods, work environments in the lectures.
