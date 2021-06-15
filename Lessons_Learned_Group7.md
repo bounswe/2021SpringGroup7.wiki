@@ -13,6 +13,8 @@
 ## How to Improve Our Process
 - More meetings could be done to improve our progress however there was no enough time.
 - We can control our meeting times.
+- We can automate our deployment process.
+- We can automate our testing process before deployment.
 
 ## Individual Pages for Lessons Learned
 
