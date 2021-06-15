@@ -1,16 +1,14 @@
-2.1.
+## What Went Well
 
 - Team communication was really good and I learned a lot from others.
 - Everybody was friendly and did their tasks as good as they can.
 
-2.2.
+## What Went Wrong
 
 - We experienced serious time issues because of deadlines.
 - The assignments big percentage of our weekly time.
 
-2.3.
-
-2.4.
+## How to Improve Our Process
 
 ## Individual Pages for Lessons Learned
 
