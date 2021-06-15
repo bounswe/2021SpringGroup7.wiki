@@ -15,6 +15,8 @@
 ## Individual Pages for Lessons Learned
 
 - [**Ismail Ata Inan Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Ismail_Ata_Inan)
-- [**Umut Kocasarı**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Umut_Kocasar%C4%B1)
+- [**Umut Kocasarı Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Umut_Kocasar%C4%B1)
 - [**Onur Can Avci Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Onur_Can_Avci)
 - [**Erencan Uysal Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_ErencanUysal)
+- [**Abdulkadir Elmaci Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Abdulkadir_Elmaci)
+
