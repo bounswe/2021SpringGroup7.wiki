@@ -9,6 +9,7 @@
 - The assignments big percentage of our weekly time.
 
 ## How to Improve Our Process
+- More meetings could be done to improve our progress however there was no enough time.
 
 ## Individual Pages for Lessons Learned
 
