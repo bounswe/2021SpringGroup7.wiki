@@ -11,6 +11,8 @@
 ## How to Improve Our Process
 - More meetings could be done to improve our progress however there was no enough time.
 
+## Top 3 Issues
+
 ## Individual Pages for Lessons Learned
 
 - [**Ismail Ata Inan Lessons Learned**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_learned_Ismail_Ata_Inan)
