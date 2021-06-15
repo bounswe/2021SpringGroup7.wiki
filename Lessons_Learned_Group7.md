@@ -3,6 +3,7 @@
 - Team communication was really good and I learned a lot from others.
 - Everybody was friendly and did their tasks as good as they can.
 - We managed our tasks with controllable and easy followable.
+- We seperated our environment as a production and stage. Thanks to this, we tested our live application before deploy to production.
 
 ## What Went Wrong
 
