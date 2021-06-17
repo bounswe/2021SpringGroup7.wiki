@@ -21,6 +21,22 @@
 > Duration : 8 hours\
 > Type : Bug and Error Solving
 
+> Task : Organized the overall format of our Practice-App Deliverables Report and added my work and contribution on our API there\
+> Duration : 1 hour\
+> Type : Documentation
+
+> Task : Wrote Executive Summary in [Milestone Report 2](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M2_Report_Group7.pdf) with [Eren](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)\
+> Duration : 1 hour\
+> Type : Documentation
+
+> Task : Summarized my work in whole practice app development process in [Milestone Report 2](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M2_Report_Group7.pdf)\
+> Duration : 1 hour\
+> Type : Documentation
+
+> Task : Prepared my Individual Report for Milestone 2 in a very detailed way and explained all my contributions for the whole development process\
+> Duration : 8 hours\
+> Type : Report
+
 ### Issues Worked On
 
 - [CB-15 Dockerize React Project and Connect It To Backend](https://github.com/bounswe/2021SpringGroup7/issues/179)
