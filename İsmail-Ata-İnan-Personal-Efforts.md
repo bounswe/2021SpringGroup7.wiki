@@ -1,4 +1,5 @@
-- [Week 11](#week-10-01062021---08062021)
+- [Week 12](#week-12-08062021---15062021)
+- [Week 11](#week-11-01062021---08062021)
 - [Week 10](#week-10-25052021---01062021)
 - [Week 9](#week-9-18052021---25052021)
 - [Week 8](#week-8-11052021---18052021)
@@ -9,6 +10,29 @@
 - [Week 3](#week-3-06042021---13042021)
 - [Week 2](#week-2-30032021---06042021)
 - [Week 1](#week-1-23032021---30032021)
+
+## Week 12 (08.06.2021 - 15.06.2021)
+
+> Task : Attended a group meeting on 8th of June to discuss where we are in our practice app with the team members. I showed them my work on dockerizing frontend React application and its connections to backend Flask application on my branch [CB-15](https://github.com/bounswe/2021SpringGroup7/tree/CB-15).\
+> Duration : 2 hours\
+> Type : Meeting
+
+> Task : Worked on overcoming the problems and errors encountered in the pull request [CF-5 Home-Profile-Other Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/211). The updated frontend was wanted to be merged in this pull request but it was prepared for the non-dockerized version of our practice app.\
+> Duration : 8 hours\
+> Type : Bug and Error Solving
+
+### Issues Worked On
+
+- [CB-15 Dockerize React Project and Connect It To Backend](https://github.com/bounswe/2021SpringGroup7/issues/179)
+- [Writing Executive Summary of project and overall status](https://github.com/bounswe/2021SpringGroup7/issues/164)
+- [Prepare Practice-App Deliverables For Submission](https://github.com/bounswe/2021SpringGroup7/issues/192)
+- [Create Release Tag of Practice-App](https://github.com/bounswe/2021SpringGroup7/issues/213)
+- [Write Summary of Individual Work for Ismail Ata Inan](https://github.com/bounswe/2021SpringGroup7/issues/217)
+- [Write Individual Report for Ismail Ata Inan](https://github.com/bounswe/2021SpringGroup7/issues/218)
+
+### Pull Requests
+
+- https://github.com/bounswe/2021SpringGroup7/pull/184
 
 ## Week 11 (01.06.2021 - 08.06.2021)
 
