@@ -17,7 +17,7 @@ On this page, I write about the efforts I have made for our project.
 
 - [11th Week (01.06.2021 - 06.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-11-01062021---06062021)
 
-- [12th Week (06.06.2021 - 13.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-9-10-18052021---01062021)
+- [12th Week (06.06.2021 - 13.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-12-06062021---13062021)
 
 ## Week 12 (06.06.2021 - 13.06.2021)
 
