@@ -15,6 +15,70 @@ On this page, I write about the efforts I have made for our project.
 
 - [9th-10th Week (20.04.2021 - 04.05.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-9-10-18052021---01062021)
 
+- [11th Week (01.06.2021 - 06.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-9-10-18052021---01062021)
+
+- [12th Week (06.06.2021 - 13.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-9-10-18052021---01062021)
+
+## Week 12 (06.06.2021 - 13.06.2021)
+
+##### Efforts
+
+> Task : Documented location API using Swagger in branch [CB-23](https://github.com/bounswe/2021SpringGroup7/blob/CB-24/practice-app/apiDocs/location/location.yml)\
+> Duration : 1.5 hours\
+> Type : Documentation
+
+> Task : Writing meeting notes and uploading notes to [wiki](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021)).\
+> Duration : 20 minutes\
+> Type : Documentation
+
+> Task: Writing my summary of works into Milestone Report 2. \
+> Duration: 1 hr \
+> Type of work: Documentation
+
+> Task : Adding my work and contribution on our API to Practice-App Deliverables Report\
+> Duration : 1 hour\
+> Type : Documentation
+
+> Task: Updating project plan in time between Milestone 1 and 2. \
+> Duration: 1.5 hr \
+> Type of work: Documentation
+
+### Issues Worked On
+
+- [CB-23 Adding Swagger API for Location and Update Location.py](https://github.com/bounswe/2021SpringGroup7/issues/171)
+- [Writing Summary of Individual Work for Yağız Efe Şabanoğlu](https://github.com/bounswe/2021SpringGroup7/issues/201)
+- [Updating Project Plan](https://github.com/bounswe/2021SpringGroup7/issues/170)
+
+## Week 11 (01.06.2021 - 06.06.2021)
+
+##### Efforts
+
+> Task : For asking our questions about project, participating  the weekly meeting with assistant.\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Gathering to share our ideas and share tasks about project in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021))\
+> Duration : 1 hour\
+> Type : Meeting
+
+> Reseraching the concept of unit testing\
+> Duration : 1.5 hour\
+> Type : Researching
+
+> Making updates to my unit test code in the light of my research\
+> Duration : 1 hour\
+> Type : Updating Implementation
+
+> Making updates to my location API because of errors in unit test\
+> Duration : 1 hour\
+> Type : Updating Implementation
+
+##### Research Links
+
+>[Unit Test 1](https://flask.palletsprojects.com/en/2.0.x/testing/)\
+>[Unit Test2](https://mydeveloperplanet.com/2020/03/11/how-to-mock-a-rest-api-in-python/)\
+
+
 ### Week 9-10 (18.05.2021 - 01.06.2021)
 
 ##### Efforts
