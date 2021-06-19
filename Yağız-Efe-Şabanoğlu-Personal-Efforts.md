@@ -57,26 +57,26 @@ On this page, I write about the efforts I have made for our project.
 > Duration : 1 hour\
 > Type : Meeting
 
-> Gathering to share our ideas and share tasks about project in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021))\
+> Task : Gathering to share our ideas and share tasks about project in [this week's team meeting](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021))\
 > Duration : 1 hour\
 > Type : Meeting
 
-> Reseraching the concept of unit testing\
+> Task : Reseraching the concept of unit testing\
 > Duration : 1.5 hour\
 > Type : Researching
 
-> Making updates to my unit test code in the light of my research\
+> Task : Making updates to my unit test code in the light of my research\
 > Duration : 1 hour\
 > Type : Updating Implementation
 
-> Making updates to my location API because of errors in unit test\
+> Task : Making updates to my location API because of errors in unit test\
 > Duration : 1 hour\
 > Type : Updating Implementation
 
 ##### Research Links
 
 >[Unit Test 1](https://flask.palletsprojects.com/en/2.0.x/testing/)\
->[Unit Test2](https://mydeveloperplanet.com/2020/03/11/how-to-mock-a-rest-api-in-python/)
+>[Unit Test 2](https://mydeveloperplanet.com/2020/03/11/how-to-mock-a-rest-api-in-python/)
 
 
 ### Week 9-10 (18.05.2021 - 01.06.2021)
