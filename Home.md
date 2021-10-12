@@ -2,11 +2,11 @@
 
 ## Who We Are
 
-We are junior/senior Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester.
+We are junior/senior Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester and its follow-up course CMPE 451 in Fall 2022.
 
 ## What We Do
 
-We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of next Fall semester. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
+We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of 2022 Fall semester. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
 
 ## What to Find Here
 
