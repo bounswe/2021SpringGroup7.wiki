@@ -24,10 +24,6 @@
 - [**RAM**](https://github.com/bounswe/2021SpringGroup7/wiki/RAM)
 - [**API Documentation**](https://github.com/bounswe/2021SpringGroup7/wiki/API-Documentation)
 
-## Lessons Learned
-
-- [**In Cmpe 352**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Group7)
-
 ## Team Members
 
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmaci)
@@ -58,3 +54,7 @@
 
 - [**Favorite Github Repositories**](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories)
 - [**Research about Git as a Version Management System**](https://github.com/bounswe/2021SpringGroup7/wiki/Research-About-Git-as-a-Version-Management-System)
+
+## Lessons Learned
+
+- [**In Cmpe 352**](https://github.com/bounswe/2021SpringGroup7/wiki/Lessons_Learned_Group7)
