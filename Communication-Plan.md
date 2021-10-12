@@ -1,8 +1,19 @@
-#  ☎️ Communication Plan ☎️
+#  ☎️ Communication Plan for Cmpe 352 ☎️
 
 | WHO? | WHAT? | HOW? | WHEN? | WHERE? |
 |---|---|---|---|---|
 | All Team Members | <ul><li>Reporting weekly progress of individual tasks</li><li>Determining and distributing tasks </li></ul> | Online | Wednesday Evenings | <ul><li>Google Meets</li></ul>  |
+| Available team members | <ul><li>Urgent problems</li><ul> | Online |Whenever necessary| <ul><li>Google Meets</li><li>Zoom </li></ul> |
+| All team members | <ul><li>Task progress</li><li>Issue handling updates  </li></ul> | Online| Daily| <ul><li>Slack</li><li>GitHub</li></ul> |
+| All team members | <ul><li>Short Discussions</li><li>Updates on Communication Plan   </li></ul> |Online| Any time| <ul><li>Slack</li><li>WhatsApp</li><li>E-mail</li></ul> |
+| All team members | <ul><li>File Sharing</li></ul> |Online| Any time| <ul><li>Google Drive</li></ul> |
+| All team members | <ul><li>Final review of weekly assignments </li></ul> |Online|Sundays| <ul><li>Google Meets</li><li>Slack</li></ul> |
+
+#  ☎️ Communication Plan for Cmpe 451 ☎️
+
+| WHO? | WHAT? | HOW? | WHEN? | WHERE? |
+|---|---|---|---|---|
+| All Team Members | <ul><li>Reporting weekly progress of individual tasks</li><li>Determining and distributing tasks </li></ul> | Online | Every Tuesday 21.30 | <ul><li>Google Meets</li></ul>  |
 | Available team members | <ul><li>Urgent problems</li><ul> | Online |Whenever necessary| <ul><li>Google Meets</li><li>Zoom </li></ul> |
 | All team members | <ul><li>Task progress</li><li>Issue handling updates  </li></ul> | Online| Daily| <ul><li>Slack</li><li>GitHub</li></ul> |
 | All team members | <ul><li>Short Discussions</li><li>Updates on Communication Plan   </li></ul> |Online| Any time| <ul><li>Slack</li><li>WhatsApp</li><li>E-mail</li></ul> |
