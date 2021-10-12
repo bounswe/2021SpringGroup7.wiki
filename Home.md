@@ -6,7 +6,7 @@ We are junior/senior Computer Engineering Students in Boğaziçi University who 
 
 ## What We Do
 
-We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of 2022 Fall semester. Our project, *COLUMBUS*, is a location stories platform where users can share stories about locations and interact with each other on these stories. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
+We participate in the Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of 2022 Fall semester. Our project, *COLUMBUS*, is a location stories platform where users can share stories about locations and interact with each other on these stories. To achieve this, we organize periodic meetings to assign weekly tasks to team members and finish them as a group.
 
 ## What to Find Here
 
@@ -18,8 +18,8 @@ You can get to know our team members, see the details of our meetings, learn our
 - [**Abdulkadir Elmacı**](https://github.com/bounswe/2021SpringGroup7/wiki/Abdulkadir-Elmaci)
 - [**Yağız Efe Şabanoğlu**](https://github.com/bounswe/2021SpringGroup7/wiki/Yagiz-Efe-Sabanoglu)
 - [**Erencan Uysal**](https://github.com/bounswe/2021SpringGroup7/wiki/Erencan-Uysal)
-- [**Hamza Akyıldız**](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyildiz)
-- [**İsmail Ata İnan(Communicator)**](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)
+- [**Hamza Akyıldız** (*451 Communicator*)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyildiz)
+- [~**İsmail Ata İnan** (*352 Communicator*)~](https://github.com/bounswe/2021SpringGroup7/wiki/İsmail-Ata-İnan)
 - [**Merve Rabia Barin**](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Barin)
 - [**Onur Can Avcı**](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci)
 - [**Ramazan Bulut**](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut)
@@ -31,7 +31,7 @@ The work done by each team member for each week can be accessed from this page :
 
 ## ☎️ Communication Plan ☎️ 
 
-Our plan and methods to communicate with each other can be accessed from this page : [**Our communication plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
+Our plan and methods to communicate with each other can be accessed from this page : [**Our Communication Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
 
 ## 🗒️ Meeting Notes 🗒️ 
 
@@ -50,7 +50,7 @@ You can access any of our meeting notes from the below links. All meeting notes 
 - [**Meeting Notes #11 (06.06.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021))
 ## 💻 Favorite Github Repositories 💻 
 
-We did some surfing on public Github repositories and gathered some quality repositories in this page : [**Our favorite GitHub repositories**](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories)
+We did some surfing on public Github repositories and gathered some quality repositories in this page : [**Our Favorite GitHub Repositories**](https://github.com/bounswe/2021SpringGroup7/wiki/Favorite-Github-Repositories)
 
 ## 👨‍🔬 Research about Git as a Version Management System 👩‍🔬 
 
