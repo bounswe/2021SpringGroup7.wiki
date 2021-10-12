@@ -10,8 +10,6 @@
 
 📋 [**Milestone Report 2**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M2_Report_Group7.pdf)
 
-📋 [**Individual Reports for Milestone 2**](https://github.com/bounswe/2021SpringGroup7/wiki/Individual-Reports-for-Milestone-2)
-
 ## About Our Project
 
 - [**Research Similar Projects**](https://github.com/bounswe/2021SpringGroup7/wiki/Research-Similar-Projects)
