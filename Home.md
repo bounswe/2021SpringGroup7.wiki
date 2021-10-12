@@ -6,7 +6,7 @@ We are junior/senior Computer Engineering Students in Boğaziçi University who 
 
 ## What We Do
 
-We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of 2022 Fall semester. Our project, COLUMBUS, is a location stories platform where users can share stories about locations and interact with each other on these stories. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
+We participate in Fundamentals of Software Engineering course as a group and we plan to deploy a complete project by the end of 2022 Fall semester. Our project, *COLUMBUS*, is a location stories platform where users can share stories about locations and interact with each other on these stories. To achieve this, we organize periodic meetings to assign weekly task to team members and finish them as a group.
 
 ## What to Find Here
 
