@@ -10,7 +10,7 @@ We participate in the Fundamentals of Software Engineering course as a group and
 
 ## What to Find Here
 
-You can get to know our team members, see the details of our meetings, learn our communication methods and read our important reports in these Wiki pages.
+You can get to know our team members, see the details of our meetings, learn our communication methods and read our reports on AGILE development process of Columbus in these Wiki pages. 
 
 
 ## 👋  Team Members 👋 
