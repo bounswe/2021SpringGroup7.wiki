@@ -1,12 +1,12 @@
 ![](https://images.squarespace-cdn.com/content/v1/5a6fc8452278e782e8ee0133/1543791656154-YTIXFN962W7YW24LWZJJ/ke17ZwdGBToddI8pDm48kDOmZ1hGCsYXOKRiwiNZrHBZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZUJFbgE-7XRK3dMEBRBhUpx7x0F-HGMG2ehFdujU4kSlcWNcvzP6dT7KqGL-xnGQbVLHHhBb1-uDr2GdNN3-sj0/Phoebe+Buffay.jpg?format=500w)
 ## Persona
-- Regina Phalange was born in the USA. She is 22 years old. She moved to Turkey after her mom killed herself. She is a senior Computer Engineering Student at Bogazici University.
+- Regina Phalange was born in the USA. She is 22 years old. She moved to Turkey after her mom's suicide. She is a senior Computer Engineering Student at Bogazici University.
 - She writes a blog about his adventures about the time she was living in the streets . She loves to travel and goes on adventures.
 - She is an admin user on the platform. She works in 5-hour periods on working days. She is free to choose her working time. She works four days in a week.
 ## Story
 She wants to help people to have a good experience on learning the places’ history while she can make some pocket money. She decided to join the “platform” team as an admin user. She is responsible for keeping the platform safe according to Terms of Use agreement. And she needs to check the admin mailbox to see if any user has a problem with the platform.
 ## Precondition
-- She is already logged into the system with the account that is authorized as an admin.
+- She is already logged into the system with the account's credentials that is authorized as an admin.
 - She has been an admin user quite a while.
 ## Goals
 - She wants to delete unwelcome contents as described in Terms of Use.
