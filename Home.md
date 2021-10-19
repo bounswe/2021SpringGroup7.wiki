@@ -2,7 +2,7 @@
 
 ## Who We Are
 
-We are junior/senior Computer Engineering Students in Boğaziçi University who took CMPE 352 course in Spring 2021 semester and are taking its follow-up course CMPE 451 in Fall 2022.
+We are junior/senior Computer Engineering Students in Boğaziçi University who took CMPE 352 course in Spring 2021 semester and are taking its follow-up course CMPE 451 in Fall 2021.
 
 ## What We Do
 
