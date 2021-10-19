@@ -5,7 +5,7 @@
 | All Team Members | <ul><li>Reporting weekly progress of individual tasks</li></ul> | Online | Every Tuesday 15.00 (in lab hour) | <ul><li>Google Meets</li></ul>  |
 | All Team Members | <ul><li>Determining and distributing tasks </li></ul> | Online | Every Tuesday or Wednesday 21.30 | <ul><li>Google Meets</li></ul>  |
 | Available team members | <ul><li>Urgent problems</li><ul> | Online |Monday| <ul><li>Google Meets</li><li>Zoom </li></ul> |
-| Available team members | <ul><li>Tea & Talk</li><ul> | Face to face |Whenever we want| <ul><li>In Campus</li></ul> |
+| Available team members | <ul><li>Tea & Talk</li><ul> | Face to face |Optional| <ul><li>In Campus</li></ul> |
 | All team members | <ul><li>Task progress</li><li>Issue handling updates  </li></ul> | Online| Daily| <ul><li>Slack</li><li>GitHub</li></ul> |
 | All team members | <ul><li>Short Discussions</li><li>Updates on Communication Plan   </li></ul> |Online| Any time| <ul><li>Slack</li><li>WhatsApp</li><li>E-mail</li></ul> |
 | Available members for task groups | <ul><li>Urgent problems in tasks</li><ul> | Online |Whenever necessary| <ul><li>Google Meets</li><li>Zoom </li></ul> |
