@@ -1,3 +1,4 @@
+
 ## Glossary
 **1. Account Information :** A user’s personal data such as name, email, username, location, birthday etc.  
 **2. Admin :** A user of the system that organizes and manages other users’ activities.  
@@ -5,7 +6,7 @@
 **4. Black List :**  The list of users who are not allowed the login the system.  
 **5. Blocking :** Event that represents a user(blocker) prohibiting another user’s(blocked) interaction to herself.  
 **6. Caption :** A title or a brief explanatory text.  
-**7. Comment :** Messages that users leave to a post.  
+**7. Comment :** Text messages that users leave to a post.  
 **8. Downtime :** Time during when the system is unavailable for use.  
 **9. Email :** A Message that is sent from a computer user to other user or users via a network electronically.  
 **10. Failure :** An unsuccessful event in the system.  
@@ -42,33 +43,34 @@
 
 ### **1.1 User Requirements**
 - #### **1.1.1 Profile**
-    - **1.1.1.1** Users shall be able to hide their profile from other users. 
+    - **1.1.1.1** Users shall be able to block other users. 
     - **1.1.1.2** The profile visibility of users shall be public in default.
     - **1.1.1.3** Users shall be able to view, edit any of their personal information (email, username and name, location, birthday if provided). 
     - **1.1.1.4** Users shall be able to see users that they follow and are followed by.
     - **1.1.1.5** Users shall be able to delete their accounts.
 
 - #### **1.1.2 Posting**
-    - **1.1.2.1** Users shall be able to create posts with a photo or video.
-    - **1.1.2.2** Users shall be able to add tags and stories to their posts.
-    - **1.1.2.3** Users shall be able to add multiple locations related to their story.
-    - **1.1.2.4** Users shall be able to specify time in their posts to declare when the photo or video in the post is filmed.
-    - **1.1.2.5** Users shall be able to edit and delete their own posts.
-    - **1.1.2.6** Users shall be able to like the post of their followings.
-    - **1.1.2.7** Users shall be able to comment on the post of their followings.
-    - **1.1.2.8** Users should be able to save the posts of their followings.
-    - **1.1.2.9** Users shall be able to review likes and comments of their own posts.
-    - **1.1.2.10** Users should be able pin comments made to their own posts to the top.
-    - **1.1.2.11** Users shall be able to delete comments made to their own posts.
-    - **1.1.2.12** Users shall be able to reply comments made by other users.
+    - **1.1.2.1** Users shall be able to create posts with a story.
+    - **1.1.2.2** Users shall be able to add tags, photo, video and voice to their posts.
+    - **1.1.2.3** Users shall be able to add a location with its name or by specifying the location on the map interface.
+    - **1.1.2.4** Users shall be able to add multiple locations related to their story.
+    - **1.1.2.5** Users shall be able to specify time in their posts to declare exact time or time interval with a maximum of 10 years.
+    - **1.1.2.6** Users shall be able to edit and delete their own posts.
+    - **1.1.2.7** Users shall be able to like the post of their followings.
+    - **1.1.2.8** Users shall be able to comment on the post of their followings.
+    - **1.1.2.9** Users shall be able to view users who liked or commented to their posts.
+    - **1.1.2.10** Users shall be able to delete comments made to their own posts.
+    - **1.1.2.11** Users shall be able to reply to comments made by other users with comments.
+    - **1.1.2.12** Users should be able to save the posts of their followings.
+    - **1.1.2.13** Users should be able to pin comments made to their own posts to the top.
 
 - #### **1.1.3  User to User Interaction**
-    - **1.1.3.1** Users shall be able to review the posts of their following accounts.
-    - **1.1.3.2** Users shall be able to report other users for inappropriate posts, comments or profile.
+    - **1.1.3.1** Users shall be able to view the posts of their following accounts.
+    - **1.1.3.2** Users shall be able to report other users posts, if the user has suspicion about its accuracy.
     - **1.1.3.3** Users shall be able to follow other users.
     - **1.1.3.4** Users shall be able to unfollow other users.
-    - **1.1.3.5** Users shall be able to see, like and comment on the posts that other users that they follow or users that have public profile have created.
-    - **1.1.3.6** Users shall be able to see the followers and followings of other users that they follow or users that have public profile.
+    - **1.1.3.5** Users shall be able to view posts of other users that they follow or have public profile.
+    - **1.1.3.6** Users shall be able to view the followers and followings of other users that they follow or have public profile.
 
 
 - #### **1.1.4 Searching**
@@ -84,14 +86,14 @@
 ### **1.2 Guest Requirements**
 - **1.2.1** Guests shall be able to create a new account by choosing a password (email confirmation) and providing email, username (_name_, _location_, _birthday_ optionally).
 - **1.2.2** Guests shall be able to login to the system by entering username and password if they already have an account.
-- **1.2.3** Guests shall be able to search and view locations, shall not be able to search or view users.
+- **1.2.3** Guests shall be able to only search and view locations.
 
 ### **1.3 Admin Requirements**
 - **1.3.1** Admins shall be able to login to the system by entering username and password.
 - **1.3.2** Admins shall be able to review any content that is reported by users.
 - **1.3.3** Admins shall be able to filter reported contents for the types of posts, comments,tags and accounts.  
-- **1.3.4** Admins shall be able to add users to Black List
-- **1.3.5** Admins shall be able to remove the users from Black List
+- **1.3.4** Admins shall be able to add users to Black List.
+- **1.3.5** Admins shall be able to remove the users from Black List.
 - **1.3.6** Admins shall be able to add the content of post, comment, and tags into the spam folder.
 - **1.3.7** Admins shall be able to use any search functions that are used by users.  
   
@@ -113,17 +115,14 @@
 - **1.4.4 Notifications**
     - **1.4.4.1** The system shall support a notification mechanism.
     - **1.4.4.2** The system shall notify the user if the following events occur via notification box.
-        - **1.4.4.2.1** Any activity that happened on the user’s post
+        - **1.4.4.2.1** Any activity that happened on a user’s post
             - **1.4.4.2.1.1** Post is liked
             - **1.4.4.2.1.2** Post is commented
             - **1.4.4.2.1.2** A comment on the post is replied
-        - **1.4.4.2.2** Any activity that happened on the user profile
-            - **1.4.4.2.2.1** The user is followed
+        - **1.4.4.2.2** Any activity that happened on a user profile
+            - **1.4.4.2.2.1** The user has a new follower
             - **1.4.4.2.2.2** The private user gets following request
             - **1.4.4.2.2.3** The user following request gets accepted
-
-- **1.4.5 Locations**
-    - **1.4.5.1** The system shall provide filtering location posts based on their time information to users.
 
 ## 2. Nonfunctional Requirements
 
