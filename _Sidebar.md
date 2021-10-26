@@ -4,6 +4,8 @@
 
 ☎️ [**Communication Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan)
 
+🤜 [**Subgroups & Tools**](https://github.com/bounswe/2021SpringGroup7/wiki/Sub---Groups-&-Tools)
+
 💯 [**Personal Efforts**](https://github.com/bounswe/2021SpringGroup7/wiki/Weekly-Personal-Efforts-of-Team-Members)
 
 📋 [**Cmpe 352 Milestone Report 1**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/M1-Group7.pdf)
