@@ -1,6 +1,6 @@
 Hi, this is my contribution efforts to our project.
 
-### Weeks (Cmpe451)
+## Weeks (Cmpe451)
 - [1st Week (19.10.2021 - 16.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
 
 ### Week 1 (19.10.2021 - 26.10.2021)
@@ -21,7 +21,7 @@ Hi, this is my contribution efforts to our project.
 * [Upload Meeting Notes](https://github.com/bounswe/2021SpringGroup7/issues/232)
 
 
-### Weeks (Cmpe 352)
+## Weeks (Cmpe 352)
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-23032021---30032021)
 
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-2-30032021---06042021)
