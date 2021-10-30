@@ -1,6 +1,27 @@
 Hi, this is my contribution efforts to our project.
 
-### Weeks
+### Weeks (Cmpe451)
+- [1st Week (19.10.2021 - 16.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
+
+### Week 1 (19.10.2021 - 26.10.2021)
+
+##### Efforts
+
+> Task: Take meeting notes and Upload notes to wiki page\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+> Task: Refactor personal effort page and write new efforts\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [Upload Meeting Notes](https://github.com/bounswe/2021SpringGroup7/issues/232)
+
+
+### Weeks (Cmpe 352)
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-23032021---30032021)
 
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-2-30032021---06042021)
@@ -21,7 +42,7 @@ Hi, this is my contribution efforts to our project.
 
 - [10th Week (06.06.2021 - 13.06.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts/#week-10-06062021---13062021)
 
-### Week 10 06.06.2021 - 13.06.2021)
+### Week 10 (06.06.2021 - 13.06.2021)
 
 > Task: Refactor Likes api (CB-1).\
 > Duration: 2 hour \
