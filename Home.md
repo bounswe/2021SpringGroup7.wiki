@@ -38,6 +38,8 @@ Our plan and methods to communicate with each other can be accessed from this pa
 You can access any of our meeting notes from the below links. All meeting notes are written according to the same template and it can be accessed from here : [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-Notes-%23Template)
 
 ### Cmpe 451
+- [**Meeting Notes #12 (12.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021)) 
+- [**Meeting Notes #13 (19.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021))
 
 ### Cmpe 352
 - [**Meeting Notes #1 (24.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%231-(24.03.2021))
