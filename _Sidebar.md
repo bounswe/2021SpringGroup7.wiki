@@ -53,6 +53,7 @@
    - [**Meeting #9 (07.05.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%239-(07.05.2021)) 
    - [**Meeting #10 (01.06.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2310-(01.06.2021)) 
    - [**Meeting #11 (06.06.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2311-(06.06.2021))
+- ### CMPE451
    - [**Meeting #12 (12.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021))
    - [**Meeting #13 (19.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021))
 ## Research on Git and Github
