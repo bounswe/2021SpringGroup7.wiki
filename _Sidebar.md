@@ -18,10 +18,7 @@
 - [**Requirements**](https://github.com/bounswe/2021SpringGroup7/wiki/Requirements)
 - [**Questions**](https://github.com/bounswe/2021SpringGroup7/wiki/Questions)
 - [**Scenarios and Mockups**](https://github.com/bounswe/2021SpringGroup7/wiki/Scenarios-and-Mockups)
-- **Diagrams**
-    - [**Use Case Diagram**](https://github.com/bounswe/2021SpringGroup7/wiki/Use-Case-Diagram)
-    - [**Class Diagram**](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram)
-    - [**Sequence Diagrams**](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)
+- [**Design**](https://github.com/bounswe/2021SpringGroup7/wiki/Design)
 - [**Project Plan**](https://github.com/bounswe/2021SpringGroup7/wiki/Project-Plan)
 - [**RAM**](https://github.com/bounswe/2021SpringGroup7/wiki/RAM)
 - [**API Documentation**](https://github.com/bounswe/2021SpringGroup7/wiki/API-Documentation)
