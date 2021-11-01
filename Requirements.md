@@ -44,8 +44,8 @@
 ### **1.1 User Requirements**
 - #### **1.1.1 Profile**
     - **1.1.1.1** Users shall be able to block other users. 
-    - **1.1.1.2** The profile visibility of users shall be public in default.
-    - **1.1.1.3** Users shall be able to view, edit any of their personal information (email, username and name, location, birthday if provided). 
+    - **1.1.1.2** Users shall be able to view any of their personal information (email, username and name, location, birthday if provided). 
+    - **1.1.1.3** Users shall be able to edit any of their personal information (email, username and name, location, birthday if provided). 
     - **1.1.1.4** Users shall be able to see users that they follow and are followed by.
     - **1.1.1.5** Users shall be able to delete their accounts.
 
@@ -55,14 +55,15 @@
     - **1.1.2.3** Users shall be able to add a location with its name or by specifying the location on the map interface.
     - **1.1.2.4** Users shall be able to add multiple locations related to their story.
     - **1.1.2.5** Users shall be able to specify time in their posts to declare exact time or time interval with a maximum of 10 years.
-    - **1.1.2.6** Users shall be able to edit and delete their own posts.
-    - **1.1.2.7** Users shall be able to like the post of their followings.
-    - **1.1.2.8** Users shall be able to comment on the post of their followings.
-    - **1.1.2.9** Users shall be able to view users who liked or commented to their posts.
-    - **1.1.2.10** Users shall be able to delete comments made to their own posts.
-    - **1.1.2.11** Users shall be able to reply to comments made by other users with comments.
-    - **1.1.2.12** Users should be able to save the posts of their followings.
-    - **1.1.2.13** Users should be able to pin comments made to their own posts to the top.
+    - **1.1.2.6** Users shall be able to edit their own posts.
+    - **1.1.2.7** Users shall be able to delete their own posts.
+    - **1.1.2.8** Users shall be able to like the post of their followings.
+    - **1.1.2.9** Users shall be able to comment on the post of their followings.
+    - **1.1.2.10** Users shall be able to view users who liked or commented to their posts.
+    - **1.1.2.11** Users shall be able to delete comments made to their own posts.
+    - **1.1.2.12** Users shall be able to reply to comments made by other users with comments.
+    - **1.1.2.13** Users should be able to save the posts of their followings.
+    - **1.1.2.14** Users should be able to pin comments made to their own posts to the top.
 
 - #### **1.1.3  User to User Interaction**
     - **1.1.3.1** Users shall be able to view the posts of their following accounts.
