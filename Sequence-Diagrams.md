@@ -6,7 +6,7 @@ User clicks "Create Post" button and uploads the contents he/she wants. Then sen
 ![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%202.png)
 # 3. Edit Profile Information
 User changes the personal information in their profile.
-![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%203.png)
+![](https://user-images.githubusercontent.com/55738066/139703947-77d33d00-186f-4ca1-aac3-16548e4d9b6c.png)
 # 4. Delete Own Profile
 User deletes their own profile from the application and then becomes a guest.
 ![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%204.png)
