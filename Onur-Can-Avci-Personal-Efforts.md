@@ -1,7 +1,30 @@
 Hi, this is my contribution efforts to our project.
 
 ## Weeks (Cmpe451)
-- [1st Week (19.10.2021 - 16.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
+- [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
+- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-26102021---02112021)
+
+### Week 2 (26.10.2021 - 02.11.2021)
+
+##### Efforts
+
+> Task: Add Error Handling to DB (Sequence Diagrams) with Merve Rabia\
+> Duration: 45 minutes\
+> Type of work: Documentation/Refactor
+
+> Task: Review issue templates\
+> Duration: 30 minutes\
+> Type of work: Review
+
+> Task: Add new personal effort\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [Add Error Handling Cases to DB (Sequence Diagrams)](https://github.com/bounswe/2021SpringGroup7/issues/244)
+
 
 ### Week 1 (19.10.2021 - 26.10.2021)
 
