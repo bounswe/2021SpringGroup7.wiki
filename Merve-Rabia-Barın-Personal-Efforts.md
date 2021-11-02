@@ -1,5 +1,23 @@
 Hi, you can find my contribution to our project in this page.
-### Weeks
+### CMPE 451
+- [1st Week (12.10.21 - 19.10.21)]()
+- [2nd Week (19.10.21 - 26.10.21)]()
+- [3rd Week (26.10.21 - 02.11.21)]()
+
+> Task:   /
+> Duration:       / 
+> Type of work:    /
+>  
+>  
+> 
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------
+### CMPE 352
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-30032021---06042021)
 - [3rd Week (06.04.2021 - 13.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-3-06042021---13042021)
