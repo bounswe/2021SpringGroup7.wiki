@@ -1,20 +1,77 @@
 Hi, you can find my contribution to our project in this page.
 ### CMPE 451
-- [1st Week (12.10.21 - 19.10.21)]()
-- [2nd Week (19.10.21 - 26.10.21)]()
-- [3rd Week (26.10.21 - 02.11.21)]()
+- [Week 1 (12.10.21 - 19.10.21)]()
+- [Week 2 (19.10.21 - 26.10.21)]()
+- [Week 3 (26.10.21 - 02.11.21)]()
 
-> Task:   /
-> Duration:       / 
-> Type of work:    /
->  
->  
-> 
+----
+#### Week 1 (12.10.21 - 19.10.21)
+##### **1.**
+ > **Issue:**  No issue  
+ > **Task:**  
+   - I have attended weekly catch-up and planning meeting of our group.
+ > **Duration:**  2 hours  
+ > **Type of Work:**  Meeting   
+
+##### **2.**
+ > **Issue:** [Wiki Page Rearrangement](https://github.com/bounswe/2021SpringGroup7/issues/227)  
+ > **Task:**  
+   - I have updated the Welcome page text for CMPE451. I added more info about our project, Columbus. 
+   - I added [Sub-Groups & Tools](https://github.com/bounswe/2021SpringGroup7/wiki/Sub---Groups-&-Tools) info to Wiki sidebar for backend, frontend, and mobile groups and their tool preferences for developing Columbus.
+ > **Duration:**  30 min  
+ > **Type of Work:**  Documentation / Revision   
+
+##### **3.**
+ > **Issue:** [Requirements Revision](https://github.com/bounswe/2021SpringGroup7/issues/228)  
+ > **Task:**  
+   - I have [reviewed](https://github.com/bounswe/2021SpringGroup7/issues/228#issuecomment-951640858) the changes made on Requirements. 1.1.2.3 & 1.1.2.5 inputs had to be more specific. I had evaluated according to this.
+ > **Duration:**  10 min  
+ > **Type of Work:**  Review
+
+----
+#### Week 2 (19.10.21 - 26.10.21)
+
+##### **1.**
+ > **Issue:**  No issue  
+ > **Task:**  
+   - I have attended weekly catch-up and planning meeting of our group.
+ > **Duration:**  2 hours  
+ > **Type of Work:**  Meeting   
 
 
+----
+#### Week 3 (26.10.21 - 02.11.21)
+ ##### **1.**
+ > **Issue:** [Add Error Handling Cases to DB (Sequence Diagrams)](https://github.com/bounswe/2021SpringGroup7/issues/244)  
+ > **Task:**  
+   - I have updated the DB shape in Sequence Diagrams. More detailed updates can be found in [here](https://github.com/bounswe/2021SpringGroup7/issues/244#issuecomment-955792011)
+ > **Duration:**  30 min  
+ > **Type of Work:** Design / Revision 
 
+ ##### **2.**
+ > **Issue:** [Upload Updated Sequence Diagrams to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/250)  
+ > **Task:**  
+   - I have uploaded updated version of the [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)  
+ > **Duration:**  30 min  
+ > **Type of Work:** Design / Documentation
 
+ ##### **Issues That I Created**
+  - [Preparing Issue Template for Wiki Related Issues #237](https://github.com/bounswe/2021SpringGroup7/issues/237)
+  - [Adding Error Handling Cases to Sequence Diagrams #240](https://github.com/bounswe/2021SpringGroup7/issues/240)
+  - [Upload Updated Sequence Diagrams to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/250)
 
+-----
+
+#### Week 4 (02.11.21 - 09.11.21)
+ ##### **1.**
+ > **Issue:** 
+ > **Task:**  
+   - (https://github.com/bounswe/2021SpringGroup7/issues/244#issuecomment-955792011)
+ > **Duration:** 
+ > **Type of Work:** 
+
+ ##### **Issues That I Created**
+  - [Create Directory for Columbus Project #252](https://github.com/bounswe/2021SpringGroup7/issues/252)
 
 -------------------------------------------------------------------------------------------------------------
 ### CMPE 352
