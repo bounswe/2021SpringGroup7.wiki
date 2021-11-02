@@ -1,6 +1,6 @@
 # 1. Sign In
 User signs in to the application.
-![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%201.png)
+![sequence-1](https://user-images.githubusercontent.com/35612610/139804801-7701a080-00f9-4549-8e03-ed07bff9135d.png)
 # 2. Post Creation
 User clicks "Create Post" button and uploads the contents he/she wants. Then sends it to the system.
 ![](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/Sequence%20Diagram%202.png)
