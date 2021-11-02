@@ -53,7 +53,7 @@
 - ### CMPE451
    - [**Meeting #12 (12.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021))
    - [**Meeting #13 (19.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021))
-   - [**Meeting #14 (26.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(26.10.2021))
+   - [**Meeting #14 (26.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2314-(26.10.2021))
 
 ## Research on Git and Github
 
