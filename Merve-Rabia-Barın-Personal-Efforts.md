@@ -1,15 +1,16 @@
 Hi, you can find my contribution to our project in this page.
 ### CMPE 451
-- [Week 1 (12.10.21 - 19.10.21)]()
-- [Week 2 (19.10.21 - 26.10.21)]()
-- [Week 3 (26.10.21 - 02.11.21)]()
+- [Week 1 (12.10.21 - 19.10.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-121021---191021)
+- [Week 2 (19.10.21 - 26.10.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-191021---261021)
+- [Week 3 (26.10.21 - 02.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-3-261021---021121)
+- [Week 4 (02.11.21 - 09.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-021121---091121)
 
 ----
 #### Week 1 (12.10.21 - 19.10.21)
 ##### **1.**
  > **Issue:**  No issue  
  > **Task:**  
-   - I have attended weekly catch-up and planning meeting of our group.
+   - I have attended weekly catch-up and planning [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021)).
  > **Duration:**  2 hours  
  > **Type of Work:**  Meeting   
 
@@ -34,21 +35,29 @@ Hi, you can find my contribution to our project in this page.
 ##### **1.**
  > **Issue:**  No issue  
  > **Task:**  
-   - I have attended weekly catch-up and planning meeting of our group.
+   - I have attended weekly catch-up and planning [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021)).
  > **Duration:**  2 hours  
  > **Type of Work:**  Meeting   
 
 
 ----
 #### Week 3 (26.10.21 - 02.11.21)
- ##### **1.**
+
+##### **1.**
+ > **Issue:**  No issue  
+ > **Task:**  
+   - I have attended weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2314-(26.10.2021)) to finalize our sub-group assignments for backend, frontend & mobile.
+ > **Duration:**  2 hours  
+ > **Type of Work:**  Meeting   
+
+ ##### **2.**
  > **Issue:** [Add Error Handling Cases to DB (Sequence Diagrams)](https://github.com/bounswe/2021SpringGroup7/issues/244)  
  > **Task:**  
    - I have updated the DB shape in Sequence Diagrams. More detailed updates can be found in [here](https://github.com/bounswe/2021SpringGroup7/issues/244#issuecomment-955792011)
  > **Duration:**  30 min  
  > **Type of Work:** Design / Revision 
 
- ##### **2.**
+ ##### **3.**
  > **Issue:** [Upload Updated Sequence Diagrams to Wiki](https://github.com/bounswe/2021SpringGroup7/issues/250)  
  > **Task:**  
    - I have uploaded updated version of the [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/wiki/Sequence-Diagrams)  
