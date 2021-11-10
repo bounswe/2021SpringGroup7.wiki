@@ -41,7 +41,7 @@ You can access any of our meeting notes from the below links. All meeting notes 
 - [**Meeting Notes #12 (12.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021)) 
 - [**Meeting Notes #13 (19.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021))
 - [**Meeting Notes #14 (26.10.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2314-(26.10.2021))
-- [**Meeting #15 (02.11.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2315-(02.11.2021))
+- [**Meeting Notes #15 (02.11.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2315-(02.11.2021))
 
 ### Cmpe 352
 - [**Meeting Notes #1 (24.03.2021)**](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%231-(24.03.2021))
