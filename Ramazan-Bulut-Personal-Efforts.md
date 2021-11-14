@@ -1,5 +1,70 @@
 Hi, these are my personal efforts week by week
-## Weeks
+
+## Weeks (Cmpe451)
+- [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-1-19102021---26102021)
+- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-26102021---02112021)
+- [2nd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-3-021121---091121)
+
+### Week 3 (02.11.21 - 09.11.21)
+
+##### Efforts
+
+> Task: Project Kickoff for Mobile \
+> Duration: 2 hours\
+> Type of work: Coding/ Meeting
+
+> Task:  Creating coding environment (trouble shouting )\
+> Duration: 3 hours\
+> Type of work: Coding/Infrastructure
+
+##### Issues
+
+* [CM-1 Project Kickoff for Mobile](https://github.com/bounswe/2021SpringGroup7/issues/255)
+
+
+
+### Week 2 (26.10.2021 - 02.11.2021)
+
+##### Efforts
+
+> Task: Revising some cases on Sequence Diagrams with Erencan\
+> Duration: 45 minutes\
+> Type of work: Documentation/Refactor
+
+> Task:  Revising Class Diagrams in general with Erencan\
+> Duration: 45 minutes\
+> Type of work: Documentation/Refactor
+
+> Task:  Uploading Class Diagrams \
+> Duration: 15 minutes\
+> Type of work: Documentation/Wiki
+
+> Task: Add new personal effort\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [Preparing Issue Template for Feature](https://github.com/bounswe/2021SpringGroup7/issues/239)
+
+
+### Week 1 (19.10.2021 - 26.10.2021)
+
+##### Efforts
+
+> Task: Refactoring personal effort page and write new efforts\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [Project Plan Revision](https://github.com/bounswe/2021SpringGroup7/issues/229)
+
+
+
+## Weeks (352)
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/_new#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-30032021---06042021)
 - [3rd Week (13.04.2021 - 20.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-4-13042021---20042021###)
