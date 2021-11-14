@@ -1,3 +1,109 @@
+## CMPE 451
+Links to Weeks:
+* [Week 1](#week-1-26102021---02112021)
+* [Week 2](#week-2-02112021---09112021)
+* [Week 3](#week-3-09112021---16112021)
+
+### Week 1 (26.10.2021 - 02.11.2021)
+
+##### Efforts
+
+> Task: Added error handling cases to sequence diagram #3\
+> Duration: 1 hour\
+> Type of work: Wiki
+
+> Task: Attended the meeting of 26.10.2021 meeting in class \
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Took the meeting notes of 26.10.2021 meeting in class \
+> Duration: -\
+> Type of work: Meeting
+
+> Task: Researched about React \
+> Duration: 1 hour\
+> Type of work: Research
+
+
+##### Issues
+
+* [Adding Error Handling Cases to Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/240)
+
+##### Research Links
+
+* https://reactjs.org/docs/hooks-reference.html
+
+### Week 2 (02.11.2021 - 09.11.2021)
+
+##### Efforts
+
+> Task: Project Kickoff for Frontend\
+> Duration: 3 hours\
+> Type of work: Coding
+
+> Task: Research about how to do CI/CD pipeline\
+> Duration: 2 hours\
+> Type of work: Research
+
+> Task: Meeting with frontend team for kickoff\
+> Duration: Around 2 hours\
+> Type of work: Meeting
+
+> Task: Adding CI/CD pipeline w/Umut \
+> Duration: Around 1.5 hours\
+> Type of work: Devops
+
+
+##### Issues
+
+* [CI/CD Pipeline](https://github.com/bounswe/2021SpringGroup7/issues/257)
+* [Project Kickoff for Frontend](https://github.com/bounswe/2021SpringGroup7/issues/253)
+
+##### Research Links
+
+* https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions
+* https://github.com/appleboy/ssh-action
+* https://github.com/marketplace/actions/build-and-push-docker-images
+
+### Week 3 (09.11.2021 - 16.11.2021)
+
+##### Efforts
+
+> Task: Implemented Log in page\
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Meeting with frontend team for dividing tasks\
+> Duration: Around 2 hours\
+> Type of work: Meeting
+
+> Task: Meeting with frontend team for task revisions\
+> Duration: Around 2 hours\
+> Type of work: Meeting
+
+> Task: Adding CI/CD pipeline for test environment w/Umut \
+> Duration: Around 0.5 hours\
+> Type of work: Devops
+
+> Task: Uploaded meeting notes for 02.11.2021 \
+> Duration: Around 10 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [CF-1 Create Login Page](https://github.com/bounswe/2021SpringGroup7/issues/272)
+* [CI/CD Pipeline Test](https://github.com/bounswe/2021SpringGroup7/issues/274)
+* [[WIKI UPDATE] Upload Meeting Notes 02.11.2021](https://github.com/bounswe/2021SpringGroup7/issues/262)
+
+##### Research Links
+
+* https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions
+* https://github.com/appleboy/ssh-action
+* https://github.com/marketplace/actions/build-and-push-docker-images
+
+
+## CMPE 352
 Links to Weeks:
 * [Week 1](#week-1-23032021---30032021)
 * [Week 2](#week-2-30042021---06042021)
