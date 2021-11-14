@@ -1,9 +1,9 @@
 Hi, these are my personal efforts week by week
 
 ## Weeks (Cmpe451)
-- [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-1-19102021---26102021)
-- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-2-26102021---02112021)
-- [3nd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/#week-3-021121---091121)
+- [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/#week-1-19102021---26102021)
+- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-2-26102021---02112021)
+- [3nd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-3-021121---091121)
 
 ### Week 3 (02.11.21 - 09.11.21)
 
