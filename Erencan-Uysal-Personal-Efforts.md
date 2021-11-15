@@ -6,24 +6,24 @@
 
 > Task: Opened issue and poll for distribution of tasks. \
 > Duration: 10 minutes\
-> Type of work: Planning
+> Type of work: Planning\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/231)
 
 > Task: Rearrange readme page with the changes on our project. I added a little description of Columbus. \
 > Duration: 15 minutes\
-> Type of work: Documentation
+> Type of work: Documentation\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/233)
 
 > Task: Change communication plan for Cmpe-451. You can see our communication plan [here](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan) \
 > Duration: 20 minutes\
-> Type of work: Documentation
+> Type of work: Documentation\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/230)
 
 ### Week 2 (26.10.2021 - 02.11.2021)
 
 > Task: Reviewed and make some necessary adjusments on sequance diagram #4 and class diagram. Some functions did not have parameters, we add them. You can see class diagram [here](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram)\
 > Duration: 1 hour\
-> Type of work: Documentation
+> Type of work: Documentation\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/241)
 
 > Task: Attended group meeting on 26.10.2021 \
@@ -42,7 +42,7 @@
 
 > Task: Project Kickoff for Frontend. We initialized virtual environments in order to be in same versions.\
 > Duration: 3 hours\
-> Type of work: Coding
+> Type of work: Coding\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/241)
 
 
@@ -52,12 +52,12 @@
 
 > Task: Determine logo of columbus. I created some logo templates. Some of our grop members have logo suggestions too. Then I made a poll and we choose best one. You can see logos in issue.\
 > Duration: 4 hours\
-> Type of work: Design
+> Type of work: Design\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/256)
 
 > Task: Coppied structure from practice app. \
 > Duration: 0.5 hour\
-> Type of work: Coding
+> Type of work: Coding\
 > [Commit link](https://github.com/bounswe/2021SpringGroup7/commit/240de4c516721f76ad406df17a5543cedd0154bc)
 
 
@@ -69,7 +69,7 @@
 
 > Task: Implemented register dialog screen for frontend. \
 > Duration: 2 hours\
-> Type of work: Coding
+> Type of work: Coding\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/271)
 
 > Task: Meeting with frontend team for task revisions\
@@ -78,7 +78,7 @@
 
 > Task: Implemented backend connection for register page. \
 > Duration: 2 hours\
-> Type of work: Coding
+> Type of work: Coding\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/293)
 
 
