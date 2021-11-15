@@ -34,10 +34,6 @@
 > Duration: 2 hours\
 > Type of work: Research
 
-##### Research Links
-
-* https://reactjs.org/docs/hooks-reference.html
-
 ### Week 3 (02.11.2021 - 09.11.2021)
 
 > Task: Project Kickoff for Frontend. We initialized virtual environments in order to be in same versions.\
