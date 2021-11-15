@@ -1,26 +1,38 @@
 ## CMPE 451
+### Week 1 (12.10.21 - 19.10.21)
+> Task: Weekly meeting with our group\
+> Duration: 2 hour\
+> Type : Meeting
+
+> Task: Opened issue and poll for distribution of tasks. \
+> Duration: 10 minutes\
+> Type of work: Planning
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/231)
+
+> Task: Rearrange readme page with the changes on our project. I added a little description of Columbus. \
+> Duration: 15 minutes\
+> Type of work: Documentation
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/233)
+
+> Task: Change communication plan for Cmpe-451. You can see our communication plan [here](https://github.com/bounswe/2021SpringGroup7/wiki/Communication-Plan) \
+> Duration: 20 minutes\
+> Type of work: Documentation
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/230)
+
 ### Week 2 (26.10.2021 - 02.11.2021)
 
-> Task: Added error handling cases to sequence diagram #3\
+> Task: Reviewed and make some necessary adjusments on sequance diagram #4 and class diagram. Some functions did not have parameters, we add them. You can see class diagram [here](https://github.com/bounswe/2021SpringGroup7/wiki/Class-Diagram)\
 > Duration: 1 hour\
-> Type of work: Wiki
+> Type of work: Documentation
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/241)
 
-> Task: Attended the meeting of 26.10.2021 meeting in class \
+> Task: Attended group meeting on 26.10.2021 \
 > Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: Took the meeting notes of 26.10.2021 meeting in class \
-> Duration: -\
-> Type of work: Meeting
-
-> Task: Researched about React \
-> Duration: 1 hour\
+> Task: Started to learn frontend programming. \
+> Duration: 2 hours\
 > Type of work: Research
-
-
-##### Issues
-
-* [Adding Error Handling Cases to Sequence Diagrams](https://github.com/bounswe/2021SpringGroup7/issues/240)
 
 ##### Research Links
 
@@ -28,11 +40,10 @@
 
 ### Week 3 (02.11.2021 - 09.11.2021)
 
-##### Efforts
-
 > Task: Project Kickoff for Frontend\
 > Duration: 3 hours\
 > Type of work: Coding
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/241)
 
 > Task: Research about how to do CI/CD pipeline\
 > Duration: 2 hours\
