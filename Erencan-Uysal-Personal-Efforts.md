@@ -1,4 +1,4 @@
-## CMPE 451
+# CMPE 451
 ### Week 1 (12.10.21 - 19.10.21)
 > Task: Weekly meeting with our group\
 > Duration: 2 hour\
@@ -81,6 +81,13 @@
 > Type of work: Coding\
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/293)
 
+##### Pull Requests:
+- [Kickoff 2](https://github.com/bounswe/2021SpringGroup7/pull/270)
+- [CF-2 register and logo](https://github.com/bounswe/2021SpringGroup7/pull/279)
+- [CF-5 Registration page ](https://github.com/bounswe/2021SpringGroup7/pull/294)
+- [CF-5 Fixing Error Handling](https://github.com/bounswe/2021SpringGroup7/pull/298)
+
+# CMPE 352
 
 ## Week 10 (01.06.2021 - 08.06.2021)
 > Task : Attended the weekly meeting with our assistant Gökhan.\
