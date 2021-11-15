@@ -40,71 +40,46 @@
 
 ### Week 3 (02.11.2021 - 09.11.2021)
 
-> Task: Project Kickoff for Frontend\
+> Task: Project Kickoff for Frontend. We initialized virtual environments in order to be in same versions.\
 > Duration: 3 hours\
 > Type of work: Coding
 > [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/241)
 
-> Task: Research about how to do CI/CD pipeline\
-> Duration: 2 hours\
-> Type of work: Research
 
 > Task: Meeting with frontend team for kickoff\
-> Duration: Around 2 hours\
+> Duration: 2 hours\
 > Type of work: Meeting
 
-> Task: Adding CI/CD pipeline w/Umut \
-> Duration: Around 1.5 hours\
-> Type of work: Devops
+> Task: Determine logo of columbus. I created some logo templates. Some of our grop members have logo suggestions too. Then I made a poll and we choose best one. You can see logos in issue.\
+> Duration: 4 hours\
+> Type of work: Design
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/256)
 
+> Task: Coppied structure from practice app. \
+> Duration: 0.5 hour\
+> Type of work: Coding
+> [Commit link](https://github.com/bounswe/2021SpringGroup7/commit/240de4c516721f76ad406df17a5543cedd0154bc)
 
-##### Issues
-
-* [CI/CD Pipeline](https://github.com/bounswe/2021SpringGroup7/issues/257)
-* [Project Kickoff for Frontend](https://github.com/bounswe/2021SpringGroup7/issues/253)
-
-##### Research Links
-
-* https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions
-* https://github.com/appleboy/ssh-action
-* https://github.com/marketplace/actions/build-and-push-docker-images
 
 ### Week 4 (09.11.2021 - 16.11.2021)
-
-##### Efforts
-
-> Task: Implemented Log in page\
-> Duration: 4 hours\
-> Type of work: Coding
 
 > Task: Meeting with frontend team for dividing tasks\
 > Duration: Around 2 hours\
 > Type of work: Meeting
 
+> Task: Implemented register dialog screen for frontend. \
+> Duration: 2 hours\
+> Type of work: Coding
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/271)
+
 > Task: Meeting with frontend team for task revisions\
 > Duration: Around 2 hours\
 > Type of work: Meeting
 
-> Task: Adding CI/CD pipeline for test environment w/Umut \
-> Duration: Around 0.5 hours\
-> Type of work: Devops
-
-> Task: Uploaded meeting notes for 02.11.2021 \
-> Duration: Around 10 minutes\
-> Type of work: Documentation
-
-
-##### Issues
-
-* [CF-1 Create Login Page](https://github.com/bounswe/2021SpringGroup7/issues/272)
-* [CI/CD Pipeline Test](https://github.com/bounswe/2021SpringGroup7/issues/274)
-* [[WIKI UPDATE] Upload Meeting Notes 02.11.2021](https://github.com/bounswe/2021SpringGroup7/issues/262)
-
-##### Research Links
-
-* https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions
-* https://github.com/appleboy/ssh-action
-* https://github.com/marketplace/actions/build-and-push-docker-images
+> Task: Implemented backend connection for register page. \
+> Duration: 2 hours\
+> Type of work: Coding
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/293)
 
 
 ## Week 10 (01.06.2021 - 08.06.2021)
