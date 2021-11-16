@@ -4,6 +4,7 @@ On this page, I write about the efforts I have made for our project.
 - [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-26102021---02112021)
 - [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-26102021---02112021)
 
+### Week 2 (26.10.2021 - 02.11.2021)
 ##### Efforts
 
 > Task: I took the meeting notes and uploaded them to the wiki and attending meeting.
