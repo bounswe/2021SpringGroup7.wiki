@@ -1,5 +1,45 @@
 On this page, I write about the efforts I have made for our project.
 
+## Weeks (Cmpe451)
+- [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
+
+- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-26102021---02112021)
+
+
+### Week 2 (26.10.2021 - 02.11.2021)
+
+##### Efforts
+
+> Task: I took the meeting notes and uploaded them to the wiki and attending meeting.
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+> Task: Attending weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2313-(19.10.2021))\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+> Task: Investigate Project Plan according to new semester plan such as Milestones and weekly assignments
+> Duration: 30 minutes\
+> Type of work: Review
+
+
+##### Issues
+
+* [Project Plan Revision]https://github.com/bounswe/2021SpringGroup7/issues/229)
+
+
+### Week 1 (19.10.2021 - 26.10.2021)
+##### Efforts
+
+> Task: Attending weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2312-(12.10.2021))\
+> Duration: 2 hrs\
+> Type of work: Documentation
+
+> Task: Update template of personal effort page.
+> Duration: 20 minutes\
+> Type of work: Documentation
+
+## Weeks (Cmpe451)
 # Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-1-23032021---30032021)
 
