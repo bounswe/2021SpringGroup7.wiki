@@ -1,6 +1,4 @@
-PROJECT LIBRE FILE CAN BE FOUND [*HERE*](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/352ProjectPlan.pod)
 
-Project plan as pdf can be found [**here**](https://github.com/bounswe/2021SpringGroup7/blob/master/Sequence%20Diagrams/352.Project.Plan.pdf)
 
 
 ![](https://user-images.githubusercontent.com/34331026/117582887-e551cf80-b10c-11eb-9b0f-33c768df7b36.png)
