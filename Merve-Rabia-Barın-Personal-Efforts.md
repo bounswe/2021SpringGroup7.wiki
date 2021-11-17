@@ -73,11 +73,17 @@ Hi, you can find my contribution to our project in this page.
 
 #### Week 4 (02.11.21 - 09.11.21)
  ##### **1.**
- > **Issue:** 
- > **Task:**  
-   - (https://github.com/bounswe/2021SpringGroup7/issues/244#issuecomment-955792011)
- > **Duration:** 
- > **Type of Work:** 
+ > **Issue:** [Project Kickoff for Frontend](https://github.com/bounswe/2021SpringGroup7/issues/253) \
+ > **Task:**  We needed to initialize a React project for the frontend part of Columbus project. We held a meeting  w\ other members of front team, **Kadir** & **Erencan**.   
+   - I set up a virtual environment, then a node environment in my local. I installed npm in the node environment. We decided to use a node environment so that we could be able to work with the same version of npm. 
+   - I initialized a React project in my local. 
+   - I installed Docker. 
+   - I pulled the kick-off project in my local from [related PR](https://github.com/bounswe/2021SpringGroup7/pull/259). 
+   - I tested the docker build and run commands and made sure that it is working. 
+   - I commented on an improvement that can be made in Dockerfile in [here](https://github.com/bounswe/2021SpringGroup7/pull/259#issuecomment-961370151), under frontend kickoff pr. 
+   - I documented what we had done in the meeting. ([See](https://github.com/bounswe/2021SpringGroup7/issues/253#issuecomment-961379081)) 
+ > **Duration:** 3 hr 30 min
+ > **Type of Work:** Implementation / Testing
 
  ##### **Issues That I Created**
   - [Create Directory for Columbus Project #252](https://github.com/bounswe/2021SpringGroup7/issues/252)
