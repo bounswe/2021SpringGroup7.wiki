@@ -2,6 +2,100 @@
 
 ## Cmpe 451
 
+### Week 5 (09.11.2021 - 16.11.2021)
+
+> Task: Meeting to combine all different parts of our application and talking about future plans.\
+> Duration: 4 hours\
+> Type of work: Meeting
+
+> Task: Preparing the presentation.\
+> Duration: 2 hours\
+> Type of work: Presentation
+
+> Task: Coding the necessary components for password change feature.\
+> Duration: 2 hours\
+> Type of work: Repository
+
+> Task: Reviewing code of other team members and research about the best practices of Django.\
+> Duration: 2 hours\
+> Type of work: Review
+
+> Task: Making research about Django to learn more detailed information.\
+> Duration: 2 hours\
+> Type of work: Research
+
+### Week 4 (02.11.2021 - 09.11.2021)
+
+> Task: Making research about Django framework and how it works.\
+> Duration: 5 hours\
+> Type of work: Research
+
+> Task: Learning details of CI/CD pipeline and how we could apply that to our project.\
+> Duration: 3 hours\
+> Type of work: Research
+
+> Task: Helping for the kickoff of the backend part.\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Building the CI/CD pipeline and testing it.\
+> Duration: 3 hours\
+> Type of work: Repository
+
+> Task: Adding CORS functionality to establish communication between frontend and backend.\
+> Duration: 30 minutes\
+> Type of work: Repository
+
+### Week 3 (26.10.2021 - 02.11.2021)
+
+> Task: Weekly meeting to talk about the progress\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Making research about why templates are needed for issue and pull requests and how I could adapt them to our project\
+> Duration: 3 hours\
+> Type of work: Repository
+
+> Task: Research about pull request template and creating it for our repository\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Research about bug issue template and creating it for our repository\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Research about wiki issue template and creating it for our repository\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: Research about feature issue template and creating it for our repository\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: I revised the requirements and made necessary changes\
+> Duration: 1 hour\
+> Type of work: Wiki
+
+### Week 2 (19.10.2021 - 26.10.2021)
+
+> Task: Weekly meeting to talk about the progress\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+### Week 1 (12.10.2021 - 19.10.2021)
+
+> Task: I have corrected some text written on wiki and arranged sidebar\
+> Duration: 1 hour\
+> Type of work: Wiki
+
+> Task: I examined the repository and tried to find what could be done better\
+> Duration: 1 hour\
+> Type of work: Repository
+
+> Task: General meeting and talking about what should be done\
+> Duration: 1 hour\
+> Type of work: Meeting
+
 ## Cmpe 352
 
 ### Week 12 (08.06.2021 - 15.06.2021)
