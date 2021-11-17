@@ -4,6 +4,7 @@ Hi, you can find my contribution to our project in this page.
 - [Week 2 (19.10.21 - 26.10.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-191021---261021)
 - [Week 3 (26.10.21 - 02.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-3-261021---021121)
 - [Week 4 (02.11.21 - 09.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-021121---091121)
+- [Week 5 (10.11.21 - 17.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-101121---171121)
 
 ----
 #### Week 1 (12.10.21 - 19.10.21)
@@ -82,11 +83,33 @@ Hi, you can find my contribution to our project in this page.
    - I tested the docker build and run commands and made sure that it is working. 
    - I commented on an improvement that can be made in Dockerfile in [here](https://github.com/bounswe/2021SpringGroup7/pull/259#issuecomment-961370151), under frontend kickoff pr. 
    - I documented what we had done in the meeting. ([See](https://github.com/bounswe/2021SpringGroup7/issues/253#issuecomment-961379081)) 
- > **Duration:** 3 hr 30 min
+ > **Duration:** 3 hr 30 min  
  > **Type of Work:** Implementation / Testing
 
  ##### **Issues That I Created**
   - [Create Directory for Columbus Project #252](https://github.com/bounswe/2021SpringGroup7/issues/252)
+
+-----
+
+#### Week 5 (10.11.21 - 17.11.21)
+ ##### **1.**
+ > **Issue:** [Call API Written by Backend to Frontend #264](https://github.com/bounswe/2021SpringGroup7/issues/264) \
+ > **Task:**  We needed to initialize a React project for the frontend part of Columbus project. We held a meeting  w\ other members of front team, **Kadir** & **Erencan**.   
+   - 
+ > **Duration:** 3 hr 30 min  
+ > **Type of Work:** Implementation / Testing
+
+ ##### **2.**
+ > **Issue:** [CF-3 Footer Header and Navigation Bar #273](https://github.com/bounswe/2021SpringGroup7/issues/273) \
+ > **Task:**     
+   - 
+ > **Duration:** 3 hr 30 min  
+ > **Type of Work:** Implementation / Testing
+
+ ##### **Issues That I Created**
+  - [Call API Written by Backend to Frontend #264](https://github.com/bounswe/2021SpringGroup7/issues/264)
+  - [CF-1 Create Login Page #272](https://github.com/bounswe/2021SpringGroup7/issues/272)
+
 
 -------------------------------------------------------------------------------------------------------------
 ### CMPE 352
