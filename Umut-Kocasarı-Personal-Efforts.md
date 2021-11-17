@@ -1,5 +1,9 @@
 # Umut Kocasarı Personal Efforts
 
+## Cmpe 451
+
+## Cmpe 352
+
 ### Week 12 (08.06.2021 - 15.06.2021)
 
 > Task: I have written my individual report in a very detailed way. I talked about all the details told in the description and tried to express all the details of the jobs I did. I put figures and tables to enrich it and brought all the document into the appropriate structure.\
