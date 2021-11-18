@@ -22,6 +22,14 @@ Hi, this is my contribution efforts to our project.
 > Duration: 4 hours\
 > Type of work: Coding/BugFix
 
+> Task: Preparation of demo\
+> Duration: 3 hours\
+> Type of work: Team Meeting
+
+> Task: First Mobile App Demo\
+> Duration: 5 minutes\
+> Type of work: Presentation
+
 > Task: Add new personal effort\
 > Duration: 20 minutes\
 > Type of work: Documentation
