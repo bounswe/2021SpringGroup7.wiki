@@ -2,7 +2,65 @@ Hi, this is my contribution efforts to our project.
 
 ## Weeks (Cmpe451)
 - [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-19102021---26102021)
-- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-1-26102021---02112021)
+- [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-2-26102021---02112021)
+- [3rd Week (02.11.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-3-02112021---09112021)
+- [4th Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-09112021---16112021)
+
+### Week 4 (09.11.2021 - 16.11.2021)
+
+##### Efforts
+
+> Task: Add Login Page for Columbus Mobile App \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task:  Add Custom Modal Component\
+> Duration: 30 minutes\
+> Type of work: Coding
+
+> Task:  Fix Http Request Problem\
+> Duration: 4 hours\
+> Type of work: Coding/BugFix
+
+> Task: Add new personal effort\
+> Duration: 20 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [CM-3 Add Login Page ](https://github.com/bounswe/2021SpringGroup7/issues/290)
+
+
+##### Pull Request
+
+* [CM-3 Add Login Page and Http request enabled](https://github.com/bounswe/2021SpringGroup7/pull/314)
+
+
+### Week 3 (02.11.2021 - 09.11.2021)
+
+##### Efforts
+
+> Task: Project Kickoff for Mobile \
+> Duration: 3 hours\
+> Type of work: Pair Coding/ Meeting
+
+> Task:  Creating coding environment (trouble shouting )\
+> Duration: 4 hours\
+> Type of work: Pair Coding/Infrastructure
+
+
+##### Issues
+
+* [CM-1 Project Kickoff for Mobile](https://github.com/bounswe/2021SpringGroup7/issues/255)
+* [CM-2 Add Navigation and UI Library to Columbus Mobile Application](https://github.com/bounswe/2021SpringGroup7/issues/285)
+
+
+##### Pull Request
+
+* [CM-1 Initialize Amazing Columbus App with RN](https://github.com/bounswe/2021SpringGroup7/pull/284)
+* [CM-2 Add Navigation and UI Kit](https://github.com/bounswe/2021SpringGroup7/pull/291)
+
 
 ### Week 2 (26.10.2021 - 02.11.2021)
 
