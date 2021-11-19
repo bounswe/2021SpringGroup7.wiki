@@ -1,3 +1,10 @@
+<div>
+<img src="https://user-images.githubusercontent.com/56518226/142663555-59574bb0-9e83-4706-b62f-5d3e80819dd5.png" alt="logoc" height="200"/>
+<img src="https://user-images.githubusercontent.com/56518226/142629702-a122f4db-1ef3-4324-9b07-366b8517a2b5.png" alt="logo" height="200"/>
+<img src="https://user-images.githubusercontent.com/56518226/142664496-6a3c8549-3a49-4292-aa7a-3a071f95d47f.png" alt="logo" height="200"/>
+
+</div>
+
 # 🔥 Welcome to the 2021 Spring Group 7 wiki! 🔥 
 
 ## Who We Are
