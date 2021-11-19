@@ -1,4 +1,100 @@
 Hi, you can find my contribution to our project in this page.
+# CMPE451
+## Weeks
+- [1st Week (12.10.2021 - 19.10.2021)]()
+- [2nd Week (19.10.2021 - 26.10.2021)]()
+- [3rd Week (26.10.2021 - 02.11.2021)]()
+- [4th Week (02.11.2021 - 09.11.2021)]()
+- [5th Week (09.11.2021 - 16.11.2021)]()
+
+### Week 5 (09.11.2021 - 16.11.2021)
+##### Efforts
+
+> Task: Meetings before first customer presentation and synchronization with other sub-teams \
+> Duration: 4 hours\
+> Type of work: Meeting\
+
+> Task: Implementing the e-mail confirmation for sign-up \
+> Duration: 3 hours\
+> Type of work: Implementation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/281)
+
+> Task: Implementing the sign up API\
+> Duration: 1 hours\
+> Type of work: Implementation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/281)
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 4 (02.11.2021 - 09.11.2021)
+##### Efforts
+
+> Task: Building the database container and the connection\
+> Duration: 3 hours\
+> Type of work: Implementation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/254)
+
+> Task: Building the backend infrastructure in the docker container\
+> Duration: 3 hours\
+> Type of work: Implementation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/254)
+
+> Task: Learning about Django framework\
+> Duration: 3 hours\
+> Type of work: Research\
+
+> Task: Creating file structure for repository\
+> Duration: 30 mins\
+> Type of work: Documentation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/252)
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 3 (26.10.2021 - 02.11.2021)
+##### Efforts
+
+> Task: Requirements review for final version\
+> Duration: 2 hours\
+> Type of work: Documentation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/249)
+
+> Task: Upload weekly meeting notes\
+> Duration: 30 min\
+> Type of work: Documentation\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/243)
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 2 (19.10.2021 - 26.10.2021)
+##### Efforts
+
+> Task: Requirements revision\
+> Duration: 2 hours\
+> Type of work: Documentation
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/228)
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 1 (12.10.2021 - 19.10.2021)
+##### Efforts
+
+> Task: Repository review\
+> Duration: 30 min\
+> Type of work: Documentation
+
+> Task: Weekly Meeting\
+> Duration: 1 hr\
+> Type of work: Meeting
+
+# CMPE352
 ## Weeks
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-1-23032021---30032021)
 - [2nd Week (30.03.2021 - 06.04.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-2-30032021---06042021)
