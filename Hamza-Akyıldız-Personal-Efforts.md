@@ -10,6 +10,11 @@ Hi, you can find my contribution to our project in this page.
 ### Week 5 (09.11.2021 - 16.11.2021)
 ##### Efforts
 
+> Task: Summarizing the list of variables and their evaluations \
+> Duration: 1 hour\
+> Type of work: Meeting\
+> [ISSUE](https://github.com/bounswe/2021SpringGroup7/issues/319)
+
 > Task: Meetings before first customer presentation and synchronization with other sub-teams \
 > Duration: 4 hours\
 > Type of work: Meeting\
