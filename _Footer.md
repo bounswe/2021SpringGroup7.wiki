@@ -1,4 +1,4 @@
-![Columbus](https://user-images.githubusercontent.com/56518226/140939512-b9423fb3-6902-47e6-ab40-e54da9e9dbc5.jpg)
+![](https://user-images.githubusercontent.com/56506578/137804179-2241cd62-11a5-44f7-bbdd-90c01065f7c6.jpeg) 
 
 
 
