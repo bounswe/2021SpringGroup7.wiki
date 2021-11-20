@@ -3,7 +3,68 @@ Hi, these are my personal efforts week by week
 ## Weeks (Cmpe451)
 - [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/#week-1-19102021---26102021)
 - [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-2-26102021---02112021)
-- [3nd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-3-021121---091121)
+- [3rd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-3-021121---091121)
+- [4th Week (09.10.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-5-16112021---23112021)
+- [5th Week (16.10.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-5-16112021---23112021)
+
+
+
+### Week 5 (16.11.2021 - 23.11.2021)
+
+##### Efforts
+
+> Task: Preparing UML Designs part for  Milestone Report \
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Writing Requirements for  Milestone Report \
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Write Individual Deliverable Report For The First Customer Presentation\
+> Duration: 3 hours\
+> Type of work: Documentation
+
+> Task: Adding new personal effort for 4th and 5th week\
+> Duration: 30 minutes\
+> Type of work: Documentation, Wiki
+
+
+##### Issues
+
+* [Preparing Requirements and UML Designs Part for the First Milestone Report](https://github.com/bounswe/2021SpringGroup7/issues/325)
+
+
+### Week 4 (09.11.2021 - 16.11.2021)
+
+##### Efforts
+
+> Task: Add Register Page for Columbus Mobile App \
+> Duration: 3 hours\
+> Type of work: Coding
+
+> Task:  Adding Logo to Columbus Mobile App \
+> Duration: 10 minutes\
+> Type of work: Coding
+
+> Task:  Troubleshooting Http Request Problem\
+> Duration: 2 hours\
+> Type of work: Coding/BugFix
+
+> Task: Preparation of demo\
+> Duration: 3 hours\
+> Type of work: Team Meeting
+
+
+> Task: Taking meeting notes and uploading them\
+> Duration: 30 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [[WIKI UPDATE] Upload Meeting Notes 09.11.2021](https://github.com/bounswe/2021SpringGroup7/issues/263)
+* [CM-4 Add Register Page](https://github.com/bounswe/2021SpringGroup7/issues/292)
+
 
 ### Week 3 (02.11.21 - 09.11.21)
 
@@ -14,7 +75,7 @@ Hi, these are my personal efforts week by week
 > Type of work: Coding/ Meeting
 
 > Task:  Creating coding environment (trouble shouting )\
-> Duration: 3 hours\
+> Duration: 6 hours\
 > Type of work: Coding/Infrastructure
 
 ##### Issues
