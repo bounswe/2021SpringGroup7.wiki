@@ -2,6 +2,16 @@
 
 ## Cmpe 451
 
+### Week 6 (16.11.2021 - 23.11.2021)
+
+> Task: Writing about summary of work.\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Writing about the requirements addressed for milestone report 1.\
+> Duration: 1 hour\
+> Type of work: Documentation
+
 ### Week 5 (09.11.2021 - 16.11.2021)
 
 > Task: Meeting to combine all different parts of our application and talking about future plans.\
