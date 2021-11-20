@@ -20,6 +20,7 @@ Hi, you can find my contribution to our project in this page.
  > **Task:**  
    - I have updated the Welcome page text for CMPE451. I added more info about our project, Columbus. 
    - I added [Sub-Groups & Tools](https://github.com/bounswe/2021SpringGroup7/wiki/Sub---Groups-&-Tools) info to Wiki sidebar for backend, frontend, and mobile groups and their tool preferences for developing Columbus.
+   - I have divided Meeting Notes section into two in Wiki Sidebar (for CMPE352 & CMPE 451)
  > **Duration:**  30 min  
  > **Type of Work:**  Documentation / Revision   
 
