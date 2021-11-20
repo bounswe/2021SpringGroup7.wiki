@@ -7,12 +7,16 @@ Hi, this is my contribution efforts to our project.
 - [4th Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-09112021---16112021)
 - [5th Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-16112021---23112021)
 
-### Week 4 (09.11.2021 - 16.11.2021)
+### Week 5 (16.11.2021 - 23.11.2021)
 
 ##### Efforts
 
 > Task: Write Evaluation of Tools & Processes for Milestone Report \
 > Duration: 2 hours\
+> Type of work: Documentation
+
+> Task: Write Individual Deliverable Report for first milestone\
+> Duration: 3 hours\
 > Type of work: Documentation
 
 > Task: Add new personal effort\
