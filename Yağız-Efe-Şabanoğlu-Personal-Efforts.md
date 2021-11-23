@@ -3,6 +3,90 @@ On this page, I write about the efforts I have made for our project.
 ## Weeks (Cmpe451)
 - [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-1-19102021---26102021)
 - [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-26102021---02112021)
+- [3st Week 02.10.2021 - 09.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-1-19102021---26102021)
+- [4nd Week (09.10.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-26102021---02112021)
+- [5st Week (16.10.2021 - 23.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-1-19102021---26102021)
+
+### Week 5 (02.10.2021 - 09.11.2021)
+##### Efforts
+
+> Task: Creating login API function for backend\
+> Duration: 2 hrs\
+> Type of work: Implementation
+
+> Task: Updating RAM in wiki\
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+> Task: Reviewing Pull requests in backend\
+> Duration: 1 hrs\
+> Type of work: Review
+
+> Task: Adding Project Plan, Scenarios and Mockups, Communication Plan and RAM to the milestone report 1\
+> Duration: 2 hrs\
+> Type of work: Documentation
+
+> Task: Controlling of other 2 API’s and linking with frontend\
+> Duration: 1 hrs\
+> Type of work: Review
+
+> Task: Attending weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2316-(09.11.2021))\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+##### Issues
+
+* [[WIKI UPDATE] Updating RAM #324](https://github.com/bounswe/2021SpringGroup7/issues/254)
+* [Create login API for backend #322](https://github.com/bounswe/2021SpringGroup7/issues/322)
+
+
+### Week 4 (02.10.2021 - 09.11.2021)
+##### Efforts
+
+> Task: Helping Hamza and Umut for kickoff backend\
+> Duration: 1 hrs\
+> Type of work: Implementation
+
+> Task: Reviewing backend infrastructure on local\
+> Duration: 30 mins\
+> Type of work: Review
+
+> Task: Learning docker and reviewing docker files in backend\
+> Duration: 1 hrs\
+> Type of work: Researching
+
+> Task: Attending meetings of backend team\
+> Duration: 1 hrs\
+> Type of work: Meeting
+
+> Task: Attending weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2315-(02.11.2021))\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+##### Issues
+
+* [Kickoff Backend](https://github.com/bounswe/2021SpringGroup7/issues/254)
+
+### Week 3 (02.10.2021 - 09.11.2021)
+##### Efforts
+
+> Task: Reading Django documents\
+> Duration: 1 hrs\
+> Type of work: Documentation
+
+> Task: Attending meetings of backend team\
+> Duration: 1 hrs\
+> Type of work: Meeting
+
+> Task: Attending weekly [meeting of our group](https://github.com/bounswe/2021SpringGroup7/wiki/Meeting-%2314-(26.10.2021))\
+> Duration: 2 hrs\
+> Type of work: Meeting
+
+
+##### Issues
+
+* [Project Plan Revision](https://github.com/bounswe/2021SpringGroup7/issues/229)
+
 
 ### Week 2 (26.10.2021 - 02.11.2021)
 ##### Efforts
@@ -22,7 +106,7 @@ On this page, I write about the efforts I have made for our project.
 
 ##### Issues
 
-* [Project Plan Revision]https://github.com/bounswe/2021SpringGroup7/issues/229)
+* [Project Plan Revision](https://github.com/bounswe/2021SpringGroup7/issues/229)
 
 
 ### Week 1 (19.10.2021 - 26.10.2021)
