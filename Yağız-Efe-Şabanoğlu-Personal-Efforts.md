@@ -83,11 +83,6 @@ On this page, I write about the efforts I have made for our project.
 > Type of work: Meeting
 
 
-##### Issues
-
-* [Project Plan Revision](https://github.com/bounswe/2021SpringGroup7/issues/229)
-
-
 ### Week 2 (26.10.2021 - 02.11.2021)
 ##### Efforts
 
