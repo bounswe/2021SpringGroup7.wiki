@@ -48,9 +48,9 @@
 |  4   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Home Page for Web | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
 |  5   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Profile Page for Web  | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
 |  6   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Story Sharing Page  for Web | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
-|  7   |  Onur Can Avcı  <br /> Ramazan Bulut |  Creating & Designing Home Page for Web | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
-|  8   |   Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Profile Page for Web  | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
-|  9   |  Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Story Sharing Page  for Web | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  7   |  Onur Can Avcı  <br /> Ramazan Bulut |  Creating & Designing Home Page for Mobile | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
+|  8   |   Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Profile Page for Mobile | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
+|  9   |  Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Story Sharing Page  for Mobile | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
 
 
 
