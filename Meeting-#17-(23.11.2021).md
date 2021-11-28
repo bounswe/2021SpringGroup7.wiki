@@ -42,7 +42,7 @@
 ## :pencil: Actions
 |  #  | Person | Action | Deadline |
 | --- | --- | --- | --- |
-|  1   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Add user info to login() API   | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
+|  1   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Adding user info to login() API   | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
 |  2   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Profile Page APIs : <br /> *getUserProfile()* <br /> *getProfileInfo()* <br /> *editProfileInfo()*   | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
 |  3   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Post Creation APIs : <br /> *getPost()* <br /> *createPost()*  | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
 |  4   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Home Page for Web | <day> 30 <month> Nov *@<time>15.00* <br /> Tuesday <day of the week>|
