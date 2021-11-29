@@ -3,6 +3,8 @@ Links to Weeks:
 * [Week 1](#week-1-26102021---02112021)
 * [Week 2](#week-2-02112021---09112021)
 * [Week 3](#week-3-09112021---16112021)
+* [Week 4](#week-4-16112021---23112021)
+* [Week 5](#week-5-23112021---30112021)
 
 ### Week 1 (26.10.2021 - 02.11.2021)
 
@@ -89,10 +91,14 @@ Links to Weeks:
 > Duration: Around 10 minutes\
 > Type of work: Documentation
 
+> Task: Created email confirmation page \
+> Duration: 1 hour\
+> Type of work: Coding
 
 ##### Issues
 
 * [CF-1 Create Login Page](https://github.com/bounswe/2021SpringGroup7/issues/272)
+* [CF-7 Email Confirmation Page](https://github.com/bounswe/2021SpringGroup7/issues/306)
 * [CI/CD Pipeline Test](https://github.com/bounswe/2021SpringGroup7/issues/274)
 * [[WIKI UPDATE] Upload Meeting Notes 02.11.2021](https://github.com/bounswe/2021SpringGroup7/issues/262)
 
@@ -101,6 +107,49 @@ Links to Weeks:
 * https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions
 * https://github.com/appleboy/ssh-action
 * https://github.com/marketplace/actions/build-and-push-docker-images
+
+### Week 4 (16.11.2021 - 23.11.2021)
+
+##### Efforts
+
+> Task: Writing the exclusive summary w/Erencan\
+> Duration: 2 hours\
+> Type of work: Documentation
+
+> Task: Frontend Presentation\
+> Duration: 10 mins\
+> Type of work: Meeting
+
+##### Issues
+
+* [Writing Exclusive Summary](https://github.com/bounswe/2021SpringGroup7/issues/316)
+
+### Week 5 (23.11.2021 - 30.11.2021)
+
+##### Efforts
+
+> Task: Meeting with Frontend Team [Reactors] to distribute tasks\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Creating API Call Services\
+> Duration: 1 hour\
+> Type of work: Coding
+
+> Task: Fixing the test environment API Call Bug\
+> Duration: 2 hours\
+> Type of work: Devops/Coding
+
+
+##### Issues
+
+* [CF-12 API Call Service Structure](https://github.com/bounswe/2021SpringGroup7/issues/334)
+* [CF-13 Test Environment Calls Production API](https://github.com/bounswe/2021SpringGroup7/issues/336)
+
+##### Research Links
+
+* https://stackoverflow.com/questions/42182577/is-it-possible-to-use-dotenv-in-a-react-project
+* https://docs.docker.com/engine/reference/commandline/build/
 
 
 ## CMPE 352
