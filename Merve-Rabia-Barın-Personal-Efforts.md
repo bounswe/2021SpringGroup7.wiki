@@ -4,7 +4,9 @@ Hi, you can find my contribution to our project in this page.
 - [Week 2 (19.10.21 - 26.10.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-2-191021---261021)
 - [Week 3 (26.10.21 - 02.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-3-261021---021121)
 - [Week 4 (02.11.21 - 09.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-4-021121---091121)
-- [Week 5 (10.11.21 - 17.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-101121---171121)
+- [Week 5 (09.11.21 - 16.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-101121---171121)
+- [Week 6 (16.11.21 - 23.11.21)]()
+- [Week 7 (23.11.21 - 30.11.21)]()
 
 ----
 #### Week 1 (12.10.21 - 19.10.21)
@@ -95,21 +97,77 @@ Hi, you can find my contribution to our project in this page.
 #### Week 5 (10.11.21 - 17.11.21)
  ##### **1.**
  > **Issue:** [Call API Written by Backend to Frontend #264](https://github.com/bounswe/2021SpringGroup7/issues/264) \
- > **Task:**  We needed to initialize a React project for the frontend part of Columbus project. We held a meeting  w\ other members of front team, **Kadir** & **Erencan**.   
-   - 
- > **Duration:** 3 hr 30 min  
- > **Type of Work:** Implementation / Testing
+ > **Task:** We needed to make sure that our Frontend successfully communicates with Backend in the dockerized version of Columbus project.   
+   - I built and ran docker.
+   - I sent a request to API, written by the backend team, and get a message as a successful response.
+ > **Duration:** 45 min  
+ > **Type of Work:** Testing
 
  ##### **2.**
  > **Issue:** [CF-3 Footer Header and Navigation Bar #273](https://github.com/bounswe/2021SpringGroup7/issues/273) \
  > **Task:**     
-   - 
+   - I revised the Footer we created in practice-app.
+   - I revised the Header we created in practice-app.
+   - I added a Navigation bar in Header.
+ > **Related PR:** [CF-3 #283](https://github.com/bounswe/2021SpringGroup7/pull/283) \
  > **Duration:** 3 hr 30 min  
  > **Type of Work:** Implementation / Testing
 
  ##### **Issues That I Created**
   - [Call API Written by Backend to Frontend #264](https://github.com/bounswe/2021SpringGroup7/issues/264)
   - [CF-1 Create Login Page #272](https://github.com/bounswe/2021SpringGroup7/issues/272)
+
+
+---
+#### Week 6 (16.11.21 - 23.11.21)
+ ##### **1.**
+ > **Issue:** [Distribution of Tasks for Milestone Report #320](https://github.com/bounswe/2021SpringGroup7/issues/320) \
+ > **Task:**  We needed to prepare our first Milestone report for Columbus project. 
+   - I read the description of the Milestone Report assignment, understood what is the requirements of the report, and listed deliverable items in a Google Docs file.
+   - I shared Google Docs on Slack & Whatsapp and we shared items as Group 7.
+ > **Duration:** 1 hr \
+ > **Type of Work:** Management
+
+ ##### **2.**
+ > **Issue:** [List of deliverables and their evaluations #319](https://github.com/bounswe/2021SpringGroup7/issues/319) \
+ > **Task:**   
+   - I have listed deliverables, their status and  provided their Wiki link.
+   - I have added evaluations for software designs (*Use Case*, *Class*, *Sequence Diagrams*), *Project plan* & *Communication plan*  
+ > **Duration:** 1 hr \
+ > **Type of Work:** Documentation
+
+ ##### **Issues That I Created**
+  - [Write Evaluation of Tools & Processes for Milestone Report #321](https://github.com/bounswe/2021SpringGroup7/issues/321)
+     - I gave importance to [state the requirements of the task](https://github.com/bounswe/2021SpringGroup7/issues/321#issue-1059159001) in a clear way for assignees of the task.
+
+---- 
+#### Week 7 (23.11.21 - 30.11.21)
+ ##### **1.**
+ > **Issue:** [CF-10 Home Page Design](https://github.com/bounswe/2021SpringGroup7/issues/329) \
+ > **Task:**  According to our requirements, we needed to create a home page for users.
+   - Modified Home page component from our practice app.
+   - I have added infinite scroll for stories that will be shown on the home page
+   - I have handled an empty Home page case, the app displays a message
+   - I have handled the end of the Home page case, the app displays a message
+ > **Related PR:** [CF-10 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/338)
+ > **Duration:** 1 hr \
+ > **Type of Work:** Implementation
+
+ ##### **2.**
+ > **Issue:**  [CF-14 Redesign Navigation Buttons in Header #337](https://github.com/bounswe/2021SpringGroup7/issues/337) \
+ > **Task:**   
+   - I have removed Home button in Nav Bar (Home is linked to the Columbus logo)
+   - I have added text on buttons
+   - I have put smaller and cropped Columbus logo
+   - I have resized buttons to 'small'  
+ > **Related PR:** [CF-14 Redesigning of Header #343](https://github.com/bounswe/2021SpringGroup7/pull/343) \
+ > **Duration:** 1 hr 30 min \
+ > **Type of Work:** Implementation
+
+ ##### **Issues That I Created**
+  -  [CF-10 Home Page Design](https://github.com/bounswe/2021SpringGroup7/issues/329)
+  -  [CF-14 Redesign Navigation Buttons in Header #337](https://github.com/bounswe/2021SpringGroup7/issues/337)
+
 
 
 -------------------------------------------------------------------------------------------------------------
