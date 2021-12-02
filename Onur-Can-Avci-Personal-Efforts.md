@@ -5,8 +5,25 @@ Hi, this is my contribution efforts to our project.
 - [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-2-26102021---02112021)
 - [3rd Week (02.11.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-3-02112021---09112021)
 - [4th Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-09112021---16112021)
-- [5th Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-16112021---23112021)
-- [6th Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-23112021---30112021)
+- [5th Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-5-16112021---23112021)
+- [6th Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-6-23112021---30112021)
+- [7th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-7-30112021---07122021)
+
+### Week 7 (30.11.2021 - 07.12.2021)
+
+##### Efforts
+
+> Task: Add tests for added pages \
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Add new personal effort\
+> Duration: 3 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-10 Add tests for added pages](https://github.com/bounswe/2021SpringGroup7/issues/353)
 
 ### Week 6 (23.11.2021 - 30.11.2021)
 
