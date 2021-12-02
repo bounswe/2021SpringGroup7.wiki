@@ -12,14 +12,33 @@ Hi, this is my contribution efforts to our project.
 
 ##### Efforts
 
-> Task: Refactor Mobile Application Codes \
-> Duration: 3 hours\
-> Type of work: Enhancement
+> Task: Refactor general mobile app \
+> Duration: 1 hour\
+> Type of work: Pair
 
-> Task: Review first milestone\
-> Duration: 15 minutes\
+> Task: Add an icon libraries and Refactor Bottom tab bars and pages \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Authentication Structure \
+> Duration: 6 hours\
+> Type of work: Pair/Coding
+
+> Task: Review open pull requests (you can see in below) on Frontend and Mobile\
+> Duration: 1 hour\
 > Type of work: Review
 
+> Task: Analyze the tasks on mobile app \
+> Duration: 30 minutes\
+> Type of work: Analyze
+
+> Task: Research Activity Stream \
+> Duration: 30 minutes\
+> Type of work: Research
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
 
 
 ##### Issues
@@ -37,8 +56,8 @@ Hi, this is my contribution efforts to our project.
 
 ##### Review
 
-* [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
-* [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
+* [Review Cf 15 - Notification Box Design](https://github.com/bounswe/2021SpringGroup7/pull/350)
+* [Review CF-14 Redesigning of Header](https://github.com/bounswe/2021SpringGroup7/pull/343)
 * [Review CF-10 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/338)
 * [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
 
@@ -63,7 +82,7 @@ Hi, this is my contribution efforts to our project.
 > Type of work: Documentation
 
 > Task: Add new personal effort\
-> Duration: 2 minutes\
+> Duration: 10 minutes\
 > Type of work: Documentation
 
 
