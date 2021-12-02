@@ -6,6 +6,41 @@ Hi, this is my contribution efforts to our project.
 - [3rd Week (02.11.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-3-02112021---09112021)
 - [4th Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-09112021---16112021)
 - [5th Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-16112021---23112021)
+- [6th Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-4-23112021---30112021)
+
+### Week 6 (23.11.2021 - 30.11.2021)
+
+##### Efforts
+
+> Task: Refactor Mobile Application Codes \
+> Duration: 3 hours\
+> Type of work: Enhancement
+
+> Task: Review first milestone\
+> Duration: 15 minutes\
+> Type of work: Review
+
+
+
+##### Issues
+
+* [CM-9 Remove redundant files from mobile app](https://github.com/bounswe/2021SpringGroup7/issues/342)
+* [CM-8 Add an icon libraries and Refactor Bottom tab bars and pages](https://github.com/bounswe/2021SpringGroup7/issues/341)
+* [CM-6 Authentication Structure](https://github.com/bounswe/2021SpringGroup7/issues/333)
+* [Activity Stream Research](https://github.com/bounswe/2021SpringGroup7/issues/258)
+
+##### Pull Request
+
+* [CM-9 Refactor general mobile app](https://github.com/bounswe/2021SpringGroup7/pull/351)
+* [CM-8 Add vector icons and refactor bottom tab bars and icons](https://github.com/bounswe/2021SpringGroup7/pull/352)
+* [CM-6 Authentication Structure](https://github.com/bounswe/2021SpringGroup7/pull/339)
+
+##### Review
+
+* [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
+* [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
+* [Review CF-10 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/338)
+* [Review CF-12 API Service](https://github.com/bounswe/2021SpringGroup7/pull/335)
 
 ### Week 5 (16.11.2021 - 23.11.2021)
 
