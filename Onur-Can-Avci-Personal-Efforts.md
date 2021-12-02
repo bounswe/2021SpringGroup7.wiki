@@ -11,6 +11,14 @@ Hi, this is my contribution efforts to our project.
 
 ##### Efforts
 
+> Task: Refactor Mobile Application Codes \
+> Duration: 3 hours\
+> Type of work: Enhancement
+
+> Task: Review first milestone\
+> Duration: 15 minutes\
+> Type of work: Review
+
 > Task: Write Evaluation of Tools & Processes for Milestone Report \
 > Duration: 2 hours\
 > Type of work: Documentation
@@ -27,7 +35,14 @@ Hi, this is my contribution efforts to our project.
 ##### Issues
 
 * [Write Evaluation of Tools & Processes for Milestone Report](https://github.com/bounswe/2021SpringGroup7/issues/321)
+* [CM-5 Refactor Mobile Application Codes](https://github.com/bounswe/2021SpringGroup7/issues/323)
 
+##### Pull Request
+
+* [CM-5 Add common service structure, refactor login and register and run in Android emulator](https://github.com/bounswe/2021SpringGroup7/pull/327)
+
+##### Review
+* [Review First Milestone](https://github.com/bounswe/2021SpringGroup7/pull/326)
 
 ### Week 4 (09.11.2021 - 16.11.2021)
 
