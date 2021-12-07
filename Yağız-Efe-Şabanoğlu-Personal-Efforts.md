@@ -3,16 +3,30 @@ On this page, I write about the efforts I have made for our project.
 ## Weeks (Cmpe451)
 - [1st Week (19.10.2021 - 26.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-1-19102021---26102021)
 - [2nd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts#week-2-26102021---02112021)
-- [3st Week 02.10.2021 - 09.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-3-02102021---09112021)
-- [4nd Week (09.10.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-4-02102021---09112021)
-- [5st Week (16.10.2021 - 23.10.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-5-02102021---09112021)
+- [3st Week 02.11.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-3-02102021---09112021)
+- [4nd Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-4-02102021---09112021)
+- [5st Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-5-02102021---09112021)
+- [6st Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-6-23112021---30112021)
 
-### Week 5 (02.10.2021 - 09.11.2021)
+### Week 6 (23.11.2021 - 30.11.2021)
 ##### Efforts
 
-> Task: Creating login API function for backend\
+> Task: Researching unittest in django\
+> Duration: 2 hrs\
+> Type of work: Researching
+
+> Task: Creating unittest for Register\
 > Duration: 2 hrs\
 > Type of work: Implementation
+
+##### Issues
+
+* [[Unittest Implementation and Register Unittest #346](https://github.com/bounswe/2021SpringGroup7/issues/346)
+
+### Week 5 (16.10.2021 - 23.11.2021)
+##### Efforts
+
+
 
 > Task: Updating RAM in wiki\
 > Duration: 1 hrs\
@@ -40,7 +54,7 @@ On this page, I write about the efforts I have made for our project.
 * [Create login API for backend #322](https://github.com/bounswe/2021SpringGroup7/issues/322)
 
 
-### Week 4 (02.10.2021 - 09.11.2021)
+### Week 4 (09.11 .2021 - 16.11.2021)
 ##### Efforts
 
 > Task: Helping Hamza and Umut for kickoff backend\
@@ -67,7 +81,7 @@ On this page, I write about the efforts I have made for our project.
 
 * [Kickoff Backend](https://github.com/bounswe/2021SpringGroup7/issues/254)
 
-### Week 3 (02.10.2021 - 09.11.2021)
+### Week 3 (02.11.2021 - 09.11.2021)
 ##### Efforts
 
 > Task: Reading Django documents\
