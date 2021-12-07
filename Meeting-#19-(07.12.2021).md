@@ -50,7 +50,7 @@
 | --- | --- | --- | --- |
 |  1   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Getter APIs for post, profile, comment   | <day> 14 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
 |  2   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Setter APIs for post, profile, comment  | <day> 14 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
-|  3   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Search functionality for posts  | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  3   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Search functionality for posts  | <day> 14 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
 |  4   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Home Page for Web | <day> 14 <month> Dec*@<time>15.00* <br /> Tuesday <day of the week>|
 |  5   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Profile Page for Web  | <day> 14 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
 |  6   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Story Sharing Page  for Web | <day> 14 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
