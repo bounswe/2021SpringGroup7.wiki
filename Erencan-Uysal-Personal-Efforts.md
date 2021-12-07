@@ -85,11 +85,6 @@
 
 ### Week 5 (16.11.2021 - 23.11.2021)
 
-> Task: Creating connection between backend and frontend for registration page.\
-> Duration: Around 2 hours\
-> Type of work: documentation
-> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/293)
-
 > Task: Writing Executive summary for Milestone 1 with Abdulkadir.\
 > Duration: Around 2 hours\
 > Type of work: documentation
