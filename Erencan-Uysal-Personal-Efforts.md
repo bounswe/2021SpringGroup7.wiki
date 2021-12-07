@@ -83,6 +83,36 @@
 - [CF-5 Registration page ](https://github.com/bounswe/2021SpringGroup7/pull/294)
 - [CF-5 Fixing Error Handling](https://github.com/bounswe/2021SpringGroup7/pull/298)
 
+### Week 5 (16.11.2021 - 23.11.2021)
+
+> Task: Creating connection between backend and frontend for registration page.\
+> Duration: Around 2 hours\
+> Type of work: documentation
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/293)
+
+> Task: Writing Executive summary for Milestone 1 with Abdulkadir.\
+> Duration: Around 2 hours\
+> Type of work: documentation
+> [Issue link](https://github.com/bounswe/2021SpringGroup7/issues/316)
+
+> Task: Writing Individual Milestone 1 report.\
+> Duration: 1 hour\
+> Type of work: documentation
+
+### Week 6 (23.11.2021 - 30.11.2021)
+
+> Task: Meeting with frontend team.\
+> Duration: Around 2 hours\
+> Type of work: meeting
+
+> Task: Our register dialog screen was not pleasing to the eye. So I changed our register dialog screen.\
+> Duration: 2 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/331)
+
+##### Pull Requests:
+- [CF-11 Update Register Screen](https://github.com/bounswe/2021SpringGroup7/pull/332)
+
 # CMPE 352
 
 ## Week 10 (01.06.2021 - 08.06.2021)
