@@ -109,7 +109,7 @@
 - [CF-11 Update Register Screen](https://github.com/bounswe/2021SpringGroup7/pull/332)
 
 
-### Week 7 (30.11.2021 - 7.11.2021)
+### Week 7 (30.11.2021 - 7.12.2021)
 
 > Task: Meeting with frontend team.\
 > Duration: Around 2 hours\
@@ -133,6 +133,37 @@
 
 - [CF-8 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/354)
 - [CF-18 Change Request Field Names](https://github.com/bounswe/2021SpringGroup7/pull/378)
+
+### Week 8 (07.12.2021 - 14.12.2021)
+
+> Task: Meeting with frontend team.\
+> Duration: Around 2 hours\
+> Type of work: meeting
+
+> Task: We did not implement the guest role before. I made a guest home page and put a sign in button that navigates to login page. In this page, a guest can see example posts from our application. I also implemented jwt token mechanism that came from backend.\
+> Duration: 3 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/388)
+
+> Task: We needed a map object to retrieve the geolocation of the post. I implemented a google maps object and created a dialog screen which uses map object and return latitude and longitude of the selected point on map.\
+> Duration: 5 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/415)
+
+> Task: Our post component was not in an appropriate form to the retrieved data from backend. I made necessary changes.\
+> Duration: 2 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/429)
+
+> Task: We had a like button but it was not useable. I implemented a mechanism to change color of the like icon if there is an interaction with user.\
+> Duration: 2 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/430)
+
+##### Pull Requests:
+
+- [CF-19 Authentication and Guest Role](https://github.com/bounswe/2021SpringGroup7/pull/416)
+- [CF-23 Google Maps API Integration](https://github.com/bounswe/2021SpringGroup7/pull/422)
 
 # CMPE 352
 
