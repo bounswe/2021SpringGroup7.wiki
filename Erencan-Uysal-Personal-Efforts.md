@@ -160,10 +160,18 @@
 > Type of work: coding
 > [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/430)
 
+> Task: Comment feature was not in an appropriate form. I designed a new mechanism for comment adding.\
+> Duration: 1 hour\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/456)
+
 ##### Pull Requests:
 
 - [CF-19 Authentication and Guest Role](https://github.com/bounswe/2021SpringGroup7/pull/416)
 - [CF-23 Google Maps API Integration](https://github.com/bounswe/2021SpringGroup7/pull/422)
+- [CF-26 Post Component Correction](https://github.com/bounswe/2021SpringGroup7/pull/432)
+- [CF-27 Like Feature for Post Component](https://github.com/bounswe/2021SpringGroup7/pull/455)
+- [CF-30 Comment Functionality Added to the Post Component](https://github.com/bounswe/2021SpringGroup7/pull/463)
 
 # CMPE 352
 
