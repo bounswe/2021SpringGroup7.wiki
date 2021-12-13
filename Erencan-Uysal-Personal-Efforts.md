@@ -108,6 +108,32 @@
 ##### Pull Requests:
 - [CF-11 Update Register Screen](https://github.com/bounswe/2021SpringGroup7/pull/332)
 
+
+### Week 7 (30.11.2021 - 7.11.2021)
+
+> Task: Meeting with frontend team.\
+> Duration: Around 2 hours\
+> Type of work: meeting
+
+> Task: Taking meeting notes.\
+> Duration: 0.5 hour\
+> Type of work: documentation
+
+> Task: We were using the post component that we implemented in the practice-app. So it was outdated and was not sufficient for our needs. I recreated the post component. Added avatar, username, title, date and location. I also changed the logic of expand button. I added comment field. I used a dialog to show all locations and made an interface for location-based searching buttons.\
+> Duration: 5 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/317)
+
+> Task: Backend requests were using different field names from the ones we use. So I changed these names and made it work.\
+> Duration: 1 hour\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/377)
+
+##### Pull Requests:
+
+- [CF-8 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/354)
+- [CF-18 Change Request Field Names](https://github.com/bounswe/2021SpringGroup7/pull/378)
+
 # CMPE 352
 
 ## Week 10 (01.06.2021 - 08.06.2021)
