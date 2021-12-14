@@ -173,17 +173,15 @@ Hi, you can find my contribution to our project in this page.
  ##### **1.**
  > **Issue:** [CF-15 Notification Box Design #344](https://github.com/bounswe/2021SpringGroup7/issues/344) \
  > **Task:**  According to our requirements, we needed to create a notification box to final cutomer presentation.
-   - 
+   - I have built Notification System base, created Notification & Notification Menu components. Notification Menu is to display unseen notifications.
+   - I have deleted notifications button from the menu, added it in Header.
 
- > **Related PR:** [](
- > **Duration:** 1 hr \
+ > **Related PR:** [Cf 15 - Notification Box Design #350](https://github.com/bounswe/2021SpringGroup7/pull/350)  
+ > **Duration:** 2 hr \
  > **Type of Work:** Implementation
-
-
 
  ##### **Issues That I Created**
   -  [CF-15 Notification Box Design #344](https://github.com/bounswe/2021SpringGroup7/issues/344)
-
 
 
 -------------------------------------------------------------------------------------------------------------
