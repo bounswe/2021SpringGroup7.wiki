@@ -7,7 +7,8 @@ Hi, you can find my contribution to our project in this page.
 - [Week 5 (09.11.21 - 16.11.21)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-5-101121---171121)
 - [Week 6 (16.11.21 - 23.11.21)]()
 - [Week 7 (23.11.21 - 30.11.21)]()
-
+- [Week 8 (30.11.21 - 07.12.21)]()
+- [Week 9 (07.12.21 - 14.11.21)]()
 ----
 #### Week 1 (12.10.21 - 19.10.21)
 ##### **1.**
@@ -167,6 +168,21 @@ Hi, you can find my contribution to our project in this page.
  ##### **Issues That I Created**
   -  [CF-10 Home Page Design](https://github.com/bounswe/2021SpringGroup7/issues/329)
   -  [CF-14 Redesign Navigation Buttons in Header #337](https://github.com/bounswe/2021SpringGroup7/issues/337)
+
+#### Week 8 (30.11.21 - 07.12.21)
+ ##### **1.**
+ > **Issue:** [CF-15 Notification Box Design #344](https://github.com/bounswe/2021SpringGroup7/issues/344) \
+ > **Task:**  According to our requirements, we needed to create a notification box to final cutomer presentation.
+   - 
+
+ > **Related PR:** [](
+ > **Duration:** 1 hr \
+ > **Type of Work:** Implementation
+
+
+
+ ##### **Issues That I Created**
+  -  [CF-15 Notification Box Design #344](https://github.com/bounswe/2021SpringGroup7/issues/344)
 
 
 
