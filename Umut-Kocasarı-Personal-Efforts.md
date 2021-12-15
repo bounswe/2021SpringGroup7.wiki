@@ -2,6 +2,17 @@
 
 ## Cmpe 451
 
+
+### Week 7 (23.11.2021 - 30.11.2021)
+
+> Task: Reading more advanced topics about Django.\
+> Duration: 2 hours\
+> Type of work: Research
+
+> Task: Making research about activity streams.\
+> Duration: 1 hour\
+> Type of work: Research
+
 ### Week 6 (16.11.2021 - 23.11.2021)
 
 > Task: Writing about summary of work.\
