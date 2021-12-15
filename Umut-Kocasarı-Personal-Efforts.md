@@ -2,6 +2,35 @@
 
 ## Cmpe 451
 
+### Week 8 (30.11.2021 - 07.12.2021)
+
+> Task: Attending to group meetings. Taking notes during the meeting and after that, preparing and uploading meeting notes to the Wiki page.\
+> Duration: 3 hours\
+> Type of work: Meeting
+
+> Task: Reading more advanced topics about Django and improving Django skills.\
+> Duration: 2 hours\
+> Type of work: Research
+
+> Task: I added showing posts of a user functionality. In the API, given username, pagenumber and pagesize, I return the posts of a specific user chronologically with the desired format. I also wrote the Swagger of the API.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Django uses migrations to properly establish the database. However, there are some bugs related to different migrations in different computers. We faced some bugs and tried to understand how migrations worked. We determined a convention and kept going like that.\
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: Users could not logout from the system. I added logout feature to the system. The token of the user expires after logout.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: Users should be authenticated by tokens. When users logged in, the backend produces a token for the session and we use it through communication. I researched and added token authentication to Django API. After login, I returned token and some APIs could only be called with the token.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Dealing with adding the difference between test and live environment. They should behave differently for some situations and, we argued and added a method to detect the current server.\
+> Duration: 2 hours\
+> Type of work: Implementation
 
 ### Week 7 (23.11.2021 - 30.11.2021)
 
