@@ -2,6 +2,64 @@
 
 ## Cmpe 451
 
+### Week 9 (07.12.2021 - 14.12.2021)
+
+> Task: Integration of backend and frontend part, talking about potential problems and solutions.\
+> Duration: 3 hours\
+> Type of work: Meeting
+
+> Task: I added post creation functionality. All the details of a post are taken and the post is created.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: We faced a problem with migrations in Django. It was working in local but not in AWS. I solved it by arranging database settings and resetting the database.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added tags input for post creation. Tags could be added by the creation of the post.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added is_liked attribute for each post returned for a user. is_liked is important to show whether the user likes or dislikes a specific post. Otherwise, we can not show if he/she likes the post before.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I improved the functionality of APIs returning posts. By returning the posts, I also return all locations of posts in detail.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: For post return, the format of the tags is changed. Also, I added a photo URL of the owner of the post. It is necessary to show that.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: For the home page, stories of the following ones should be returned. I added that functionality to the system. Posts are returned with all details created by following.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: For the guest page, stories should be returned chronologically. This API also should not be authenticated because guests are not logged in to the system. I wrote this API returning all the posts chronologically and tested that.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Users should be able to comment on posts however system could not support that. I added an API, which enables comment creation for a specific story.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Comments could be updated with a new text. Given a comment id, I added an API, which changes the comment with the new text.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: Comments of a specific story should be reached. I added the functionality, which returns all the comments and their details about a story given story id.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: There were some problems with integrations with AWS for our code. It was working locally but not in AWS. I helped it to work.\
+> Duration: 4 hours\
+> Type of work: Implementation
+
+> Task: Reading more advanced topics about Django and improving Django skills.\
+> Duration: 1 hour\
+> Type of work: Research
+
 ### Week 8 (30.11.2021 - 07.12.2021)
 
 > Task: Attending to group meetings. Taking notes during the meeting and after that, preparing and uploading meeting notes to the Wiki page.\
