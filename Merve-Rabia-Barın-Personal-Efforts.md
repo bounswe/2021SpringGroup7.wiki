@@ -184,6 +184,94 @@ Hi, you can find my contribution to our project in this page.
   -  [CF-15 Notification Box Design #344](https://github.com/bounswe/2021SpringGroup7/issues/344)
 
 
+#### Week 9 (07.12.21 - 14.12.21)
+
+##### **1.**
+
+> **Issue:** [CF-9 Create Profile Page #318](https://github.com/bounswe/2021SpringGroup7/issues/318) \
+> **Task:** Profile page of users are essential for our application.
+
+**Features of User viewing its own profile:**
+
+- Added edit profile info dialog & connected w\backend
+
+**Features of User viewing other profile:**
+
+- Added follow/unfollow button & connected w/backend
+
+  **Common features:**
+
+- Added user profile info (first name, last name, biography, location, birthday)
+- Added follower/following dialog
+- Added seperate tabs for shared & liked stories
+
+> **Related PR:** [CF-9 Profile Page #420](https://github.com/bounswe/2021SpringGroup7/pull/420)  
+> **Duration:** 9 hr \
+> **Type of Work:** Implementation
+
+
+##### **2.**
+
+> **Issue:** [CF-16 Organizing the Code of Header Component #349](https://github.com/bounswe/2021SpringGroup7/issues/349)  \
+> **Task:** The code of the Header component was a bit messy and contained some redundant elements for this Milestone such as settings and notifications navbar buttons. 
+
+- I have put header styles to a seperate file.
+- I have deleted settings & navigation buttons, since we do not need them in Milestone 2.
+- I have added Router for Profile page also navigation to profile page from the profile button in header.
+
+> **Related PR:** [Cf 16 Organizing Header #431](https://github.com/bounswe/2021SpringGroup7/pull/431)  
+> **Duration:** 30 min \
+> **Type of Work:** Implementation
+
+
+##### **3.**
+
+> **Issue:** [CF-22 Add Infinite Scroll Component #408](https://github.com/bounswe/2021SpringGroup7/issues/408)  \
+> **Task:** We needed a post scrolling mechanism in different pages such as Home page, Profile page and Explore page. Therefore, we decided to make a post scrolling component to make our design more modular.
+
+- I have added post scroll component which takes username and retrieves its shared posts.
+
+> **Related PR:** [CF-22 Post scroll component #411](https://github.com/bounswe/2021SpringGroup7/pull/411)  
+> **Duration:** 30 min \
+> **Type of Work:** Implementation
+
+
+##### **4.**
+
+> **Issue:** [CF-24 Add Test Folder under Frontend #424](https://github.com/bounswe/2021SpringGroup7/issues/424)  \
+> **Task:** We needed a folder for our unit tests.
+
+- I have created a test folder under frontend/src/
+
+> **Related PR:** [CF-24 Add Test Folder under Frontend #424](https://github.com/bounswe/2021SpringGroup7/issues/424)  
+> **Duration:** 10 min \
+> **Type of Work:** Implementation
+
+
+##### **5.**
+
+> **Issue:** [CF-29 Fetch posts for Home page & Profile page from backend #454](https://github.com/bounswe/2021SpringGroup7/issues/454)  \
+> **Task:** We needed a folder for our unit tests.
+
+- I have added GET_LIKED_POSTS call under api services for user 
+- I have connected user's liked posts w/backend
+- I have fetched user's shared posts for its profile page
+- I have added GET_HOMEPAGE_POSTS call under api services both for user and guest 
+- I have fetched posts for home page, both for user and guest
+
+> **Related PR:** [CF-29 Fetch posts for Home page & Profile page from backend](https://github.com/bounswe/2021SpringGroup7/pull/466)  
+> **Duration:** 1 hr \
+> **Type of Work:** Implementation
+
+
+##### **Issues That I Created**
+
+- [CF-16 Organizing the Code of Header Component #349](https://github.com/bounswe/2021SpringGroup7/issues/349)
+- [CF-22 Add Infinite Scroll Component #408](https://github.com/bounswe/2021SpringGroup7/issues/408)
+- [CF-24 Add Test Folder under Frontend #424](https://github.com/bounswe/2021SpringGroup7/issues/424)
+- [CF-29 Fetch posts for Home page & Profile page from backend #454](https://github.com/bounswe/2021SpringGroup7/issues/454)
+
+
 -------------------------------------------------------------------------------------------------------------
 ### CMPE 352
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
