@@ -2,6 +2,45 @@
 
 ## Cmpe 451
 
+### Week 10 (14.12.2021 - 21.12.2021)
+
+> Task: I added post edit functionality. Posts are edited with their ids and new attribute key-value pairs.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added post delete functionality. Posts are deleted with their ids.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added comment delete functionality. Comments are deleted with their ids.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I did research about search functionality used in such systems. I brainstormed about different types of search functionalities.\
+> Duration: 2 hours\
+> Type of work: Research
+
+> Task: I added exact title search functionality. Given a text prompt, API finds the intersecting words between the query prompt and the title of the stories. If there is a match, that story is returned. Texts are lowered before the calculation of matches.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added exact text search functionality. Given a text prompt, API finds the intersecting words between the query prompt and the text of the stories. If there is a match, that story is returned. Texts are lowered before the calculation of matches.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added partial title search functionality. Given a text prompt, API calculates the Jaccard similarity between the query prompt and the title of the story. This enables users to make small typos or search with similar words. This makes the search more robust.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added geographical search functionality. Given a latitude and longitude value, we look at all real locations of stories. If a story has a location less than 100km from the query location, then it is returned. All the stories are returned from closest to furthest.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added date search functionality. Given a date, stories including that date are returned. It could be an exact match between start_time or end_time. Or, it could be between start_time and end_time. All stories in the given interval are returned.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+
 ### Week 9 (07.12.2021 - 14.12.2021)
 
 > Task: Integration of backend and frontend part, talking about potential problems and solutions.\
