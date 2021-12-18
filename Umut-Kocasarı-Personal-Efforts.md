@@ -40,6 +40,38 @@
 > Duration: 2 hours\
 > Type of work: Implementation
 
+> Task: Some of the tests are written with unittest from Python not from Django. Some of them have problems working with Django tests. We changed the format of tests from normal unittest to Django format and other tests will be written in that format.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: We already have created models for our database. However, testing them is a really important part. I tested the models we have created and saw that their behaviors are expected. I tested several use cases and saw the results are what we expected.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I wrote tests for home page API. The stories from followings should be returned in the API and I tested that functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I wrote tests for logout API. The users should logout from the system in the API and I tested that functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I wrote tests for post edit API. The posts should be edited with their ids and new fields in the API and I tested that functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I wrote tests for post delete API. The posts should be deleted with their ids in the API and I tested that functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: We had a meeting with the backend team. We divided the jobs between us and talked about our progress and milestone report.\
+> Duration: 1 hour\
+> Type of work: Meeting
+
+> Task: I did research about activity stream and proposed some possible ways to implement the activity stream. We chose one and integrated it into our system.\
+> Duration: 1 hour\
+> Type of work: Research
+
 
 ### Week 9 (07.12.2021 - 14.12.2021)
 
