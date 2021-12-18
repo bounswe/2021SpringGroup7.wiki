@@ -8,22 +8,135 @@ Hi, this is my contribution efforts to our project.
 - [5th Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-5-16112021---23112021)
 - [6th Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-6-23112021---30112021)
 - [7th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-7-30112021---07122021)
+- [8th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-8-07122021---14122021)
+- [9th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-9-14122021---21122021)
+
+### Week 9 (14.12.2021 - 21.12.2021)
+
+##### Efforts
+
+> Task: Refactor general mobile application \
+> Duration: 2 hours\
+> Type of work: Fix/Coding
+
+> Task: Analyze the tasks on mobile app for the next week\
+> Duration: 30 minutes\
+> Type of work: Analyze
+
+> Task: Write 2nd Individual Report\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Write Progress Based on Teamwork for Mobile App\
+> Duration: 45 minutes\
+> Type of work: Documentation
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-18 Create Story Api Connection](https://github.com/bounswe/2021SpringGroup7/issues/459)
+* [Write 2nd Individual Report Onur Can Avci](https://github.com/bounswe/2021SpringGroup7/issues/531)
+* [Write Progress Based on Teamwork for Mobile App](https://github.com/bounswe/2021SpringGroup7/issues/533)
+
+### Week 8 (07.12.2021 - 14.12.2021)
+
+##### Efforts
+
+> Task: Hot/Fix Set token after login \
+> Duration: 2 hours\
+> Type of work: Fix/Coding
+
+> Task: Create Story Page \
+> Duration: 3 hours\
+> Type of work: Coding
+
+> Task: Columbus Api Connection in Profile Page \
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Api connection in Edit Profile Page \
+> Duration: 5 hours\
+> Type of work: Coding
+
+> Task: Create Story Api Connection \
+> Duration: 5 hours\
+> Type of work: Coding
+
+> Task: Review open pull requests (you can see in below) on Frontend and Mobile\
+> Duration: 1 hours\
+> Type of work: Review
+
+> Task: Analyze the tasks on mobile app for the next week\
+> Duration: 30 minutes\
+> Type of work: Analyze
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-0 Hot/Fix Set token after login](https://github.com/bounswe/2021SpringGroup7/issues/468)
+* [CM-18 Create Story Api Connection](https://github.com/bounswe/2021SpringGroup7/issues/459)
+* [CM-17 Api connection in Edit Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/458)
+* [CM-16 Columbus Api Connection in Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/457)
+* [CM-14 Create Story Page](https://github.com/bounswe/2021SpringGroup7/issues/397)
+
+##### Pull Request
+
+* [CM-0 HotFix Set Token to Request Headers](https://github.com/bounswe/2021SpringGroup7/pull/467)
+* [CM-17 Add edit profile api connections](https://github.com/bounswe/2021SpringGroup7/issues/481)
+* [CM-16 Api connections to Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/470)
+* [CM-14 Add create story page](https://github.com/bounswe/2021SpringGroup7/issues/482)
+
+##### Review
+
+* [Review Cf 16 Organizing Header](https://github.com/bounswe/2021SpringGroup7/pull/431)
+* [Review CF-26 Post Component Correction](https://github.com/bounswe/2021SpringGroup7/pull/432)
+* [Review Cm 11 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/469)
+* [Review Cm 15 like comment and some fixes on avatar](https://github.com/bounswe/2021SpringGroup7/pull/432)
 
 ### Week 7 (30.11.2021 - 07.12.2021)
 
 ##### Efforts
 
-> Task: Add tests for added pages \
-> Duration: 4 hours\
+> Task: Add Profile page and Edit Profile Page \
+> Duration: 5 hours\
 > Type of work: Coding
 
+> Task: Add tests for added pages \
+> Duration: 15 hours\
+> Type of work: Coding
+
+> Task: Review open pull requests (you can see in below) on Frontend and Mobile\
+> Duration: 15 minutes\
+> Type of work: Review
+
+> Task: Analyze the tasks on mobile app for the next week\
+> Duration: 30 minutes\
+> Type of work: Analyze
+
 > Task: Add new personal effort\
-> Duration: 3 minutes\
+> Duration: 15 minutes\
 > Type of work: Documentation
 
 ##### Issues
 
 * [CM-10 Add tests for added pages](https://github.com/bounswe/2021SpringGroup7/issues/353)
+* [CM-13 Add Profile page and Edit Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/396)
+
+##### Pull Request
+
+* [CM-10 Add tests for added pages](https://github.com/bounswe/2021SpringGroup7/pull/382)
+* [CM-13 Add Profile page and Edit Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/396)
+
+##### Review
+
+* [Review CF-9 Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/420)
+* [Review Cm 7 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/420)
 
 ### Week 6 (23.11.2021 - 30.11.2021)
 
