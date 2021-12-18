@@ -135,7 +135,7 @@ Hi, this is my contribution efforts to our project.
 
 ##### Review
 
-* [Review CF-9 Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/351)
+* [Review CF-9 Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/420)
 * [Review Cm 7 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/374)
 
 ### Week 6 (23.11.2021 - 30.11.2021)
