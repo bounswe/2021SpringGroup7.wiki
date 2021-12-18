@@ -6,6 +6,46 @@ Hi, you can find my contribution to our project in this page.
 - [3rd Week (26.10.2021 - 02.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-3-26102021---02112021)
 - [4th Week (02.11.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-4-02112021---09112021)
 - [5th Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-5-09112021---16112021)
+- [6th Week (16.11.2021 - 23.11.2021)]
+- [7th Week (23.11.2021 - 30.11.2021)]
+- [8th Week (30.11.2021 - 07.12.2021)]
+- [9th Week (07.12.2021 - 14.12.2021)]
+- [10th Week (14.12.2021 - 21.12.2021)]
+
+### Week 10 (14.12.2021 - 21.12.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 9 (07.12.2021 - 14.12.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 8 (30.11.2021 - 07.12.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 7 (23.11.2021 - 30.11.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 6 (16.11.2021 - 23.11.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
 
 ### Week 5 (09.11.2021 - 16.11.2021)
 ##### Efforts
