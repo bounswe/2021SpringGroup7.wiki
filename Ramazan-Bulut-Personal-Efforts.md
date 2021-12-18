@@ -6,6 +6,106 @@ Hi, these are my personal efforts week by week
 - [3rd Week (02.10.2021 - 09.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts#week-3-021121---091121)
 - [4th Week (09.10.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-5-16112021---23112021)
 - [5th Week (16.10.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-5-16112021---23112021)
+- [6th Week (23.10.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-6-23112021---30112021)
+- [7th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-7-30112021---07122021)
+- [8th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-8-07122021---14122021)
+
+### Week 8 (07.12.2021 - 14.12.2021)
+
+##### Efforts
+
+> Task: Map Functionality for Detailed Post Page,\
+> Duration: 5 hours\
+> Type of work: Coding
+
+> Task: Bug Fixing and API Integration in CMPE Lounge\
+> Duration: 5 hours\
+> Type of work: Pair Coding
+
+> Task: Analyzing app and creating issues for pages navigated from Post Card \
+> Duration: 2 hours\
+> Type of work: Design/Coding 
+
+> Task: Add new personal effort\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-12 Create Location Page](https://github.com/bounswe/2021SpringGroup7/issues/376)
+
+* [CM-12 Create Detailed Post Page](https://github.com/bounswe/2021SpringGroup7/issues/375)
+
+##### Pull Requests
+
+* [CM-15 Like Comment Functionalities](https://github.com/bounswe/2021SpringGroup7/pull/480)
+
+* [CM-11 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/469)
+
+* [CM-7 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/374)
+
+
+
+### Week 7 (30.11.2021 - 07.12.2021)
+
+##### Efforts
+
+> Task: Post Card Component Design and some generic subcomponents for Time Displaying, Image carousel, UserInfo header,\
+> Duration: 5 hours\
+> Type of work: Coding
+
+> Task: Analyzing app and creating issues for pages navigated from Post Card \
+> Duration: 2 hours\
+> Type of work: Design/Coding 
+
+> Task: Add new personal effort\
+> Duration: 10 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-12 Create Location Page](https://github.com/bounswe/2021SpringGroup7/issues/376)
+
+* [CM-12 Create Detailed Post Page](https://github.com/bounswe/2021SpringGroup7/issues/375)
+
+
+### Week 6 (23.11.2021 - 30.11.2021)
+
+##### Efforts
+
+> Task: Post Card Component Design and some functionalities\
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Authentication Structure \
+> Duration: 6 hours\
+> Type of work: Pair/Coding
+
+> Task: Code Review\
+> Duration: 1 hour\
+> Type of work: Review
+
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+
+##### Issues
+
+* [CM-6 Authentication Structure](https://github.com/bounswe/2021SpringGroup7/issues/333)
+
+
+##### Pull Request
+
+* [CM-6 Authentication Structure](https://github.com/bounswe/2021SpringGroup7/pull/339)
+
+##### Code Request
+
+* [CM-9 Refactor general mobile app](https://github.com/bounswe/2021SpringGroup7/pull/351)
+* [CM-8 Add vector icons and refactor bottom tab bars and icons](https://github.com/bounswe/2021SpringGroup7/pull/352)
+* [CM-6 Authentication Structure](https://github.com/bounswe/2021SpringGroup7/pull/339)
+
 
 
 
