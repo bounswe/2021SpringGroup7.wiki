@@ -19,12 +19,88 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting
 
+> Task: Unit Test for Get Liked Posts\
+> Duration: 1 hr\
+> Type of work: Implementation
+
+> Task: Unit Test for Get Shared Posts\
+> Duration: 1 hr\
+> Type of work: Implementation
+
+
+> Task: Unit Test for Set Profile Information\
+> Duration: 1 hr\
+> Type of work: Implementation
+
+> Task: Unit Test for Get Profile Information\
+> Duration: 1 hr\
+> Type of work: Implementation
+
+> Task: API summary for milestone 2 report\
+> Duration: 1 hr\
+> Type of work: Documentation
+
+> Task: Backend Meeting about activity streams and unit tests\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+
+
 ### Week 9 (07.12.2021 - 14.12.2021)
 ##### Efforts
 
 > Task: Weekly Meeting\
 > Duration: 2 hr\
 > Type of work: Meeting
+
+> Task: I added AWS s3 download/upload functionality to the backend. But it turns out that it should be handled in frontend and backend\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+
+> Task: Hot fixes for api calls according to feedback from the frontend and backend teams.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I refactored api according to feedback from the frontend and backend teams.\
+> Duration: 5 hours\
+> Type of work: Implementation
+
+> Task: I implemented get profile information api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented set profile information api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented like/unlike api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented follow/unfollow api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented getting a user shared post api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented getting a user liked post api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I implemented getting users who liked the post api.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: Migrations were not working in AWS but it was working on localhost. I tried to find the bug and fix it\
+> Duration: 2 hours\
+> Type of work: Bug Fix
+
+> Task: Even tough development environment was working live environment were not working. I tried to find the bug and fix it. I could not find the bug but managed to make it work \
+> Duration: 2 hours\
+> Type of work: Bug Fix
 
 ### Week 8 (30.11.2021 - 07.12.2021)
 ##### Efforts
@@ -33,6 +109,35 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting
 
+> Task: I tried to add authentication to the Django.\
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: I added models to the Django after discussing with the backend team.\
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: I added profile page for the user since we use Django default user table where we cannot keep whatever we want in. And make necessary adjustments to the old apis\
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: Django migrations were hard to handle. We faced a problem where migrations are not properly working. We tried to find the bug and fix it\
+> Duration: 3 hours\
+> Type of work: Implementation
+
+> Task: I refactored all old apis to work properly with swagger.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+
+> Task: I tried to add swagger extension where api documentations are available.\
+> Duration: 5 hours\
+> Type of work: Implementation
+
+> Task: backend server is designed in a way that it recognizes its environment such as live-development-local and behave accordingly in this situations.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
 ### Week 7 (23.11.2021 - 30.11.2021)
 ##### Efforts
 
@@ -40,8 +145,32 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 2 hr\
 > Type of work: Meeting
 
+> Task: Django swagger research\
+> Duration: 1 hour\
+> Type of work: Research
+
+> Task: Django models structure\
+> Duration: 1 hour\
+> Type of work: Research
+
+> Task: Django serializer using with rest-apis\
+> Duration: 1 hour\
+> Type of work: Research
+
 ### Week 6 (16.11.2021 - 23.11.2021)
 ##### Efforts
+
+> Task: Writing individual milestone 1 report .\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Writing about summary of work I have done until the first milestone.\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Summarizing backend process for milestone 1 report.\
+> Duration: 1 hour\
+> Type of work: Documentation
 
 > Task: Weekly Meeting\
 > Duration: 2 hr\
