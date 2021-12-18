@@ -42,3 +42,12 @@
    - Decided to subtract decades from our time structure.
 
 ## :pencil: Actions
+|  #  | Person | Action | Deadline |
+| --- | --- | --- | --- |
+|  1   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Adding user info to login() API   | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  2   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Profile Page APIs : <br /> *getUserProfile()* <br /> *getProfileInfo()* <br /> *editProfileInfo()*   | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  3   |  Hamza Akyıldız  <br /> Umut Kocasarı  <br /> Yağız Efe Şabanoğlu |  Writing Post Creation APIs : <br /> *getPost()* <br /> *createPost()*  | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  5   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Profile Page for Web  | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  6   |  Abdulkadir Elmacı  <br /> Erencan Uysal  <br /> Merve Rabia Barın |  Creating & Designing Story Sharing Page  for Web | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  8   |   Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Profile Page for Mobile | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
+|  9   |  Onur Can Avcı  <br /> Ramazan Bulut  |  Creating & Designing Story Sharing Page  for Mobile | <day> 7 <month> Dec *@<time>15.00* <br /> Tuesday <day of the week>|
