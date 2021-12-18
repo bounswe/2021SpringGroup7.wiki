@@ -97,7 +97,7 @@ Hi, this is my contribution efforts to our project.
 * [Review Cf 16 Organizing Header](https://github.com/bounswe/2021SpringGroup7/pull/431)
 * [Review CF-26 Post Component Correction](https://github.com/bounswe/2021SpringGroup7/pull/432)
 * [Review Cm 11 Home Page](https://github.com/bounswe/2021SpringGroup7/pull/469)
-* [Review Cm 15 like comment and some fixes on avatar](https://github.com/bounswe/2021SpringGroup7/pull/432)
+* [Review Cm 15 like comment and some fixes on avatar](https://github.com/bounswe/2021SpringGroup7/pull/480)
 
 ### Week 7 (30.11.2021 - 07.12.2021)
 
@@ -135,8 +135,8 @@ Hi, this is my contribution efforts to our project.
 
 ##### Review
 
-* [Review CF-9 Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/420)
-* [Review Cm 7 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/420)
+* [Review CF-9 Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/351)
+* [Review Cm 7 Post Component](https://github.com/bounswe/2021SpringGroup7/pull/374)
 
 ### Week 6 (23.11.2021 - 30.11.2021)
 
