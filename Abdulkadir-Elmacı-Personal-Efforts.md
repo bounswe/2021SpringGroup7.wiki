@@ -5,6 +5,8 @@ Links to Weeks:
 * [Week 3](#week-3-09112021---16112021)
 * [Week 4](#week-4-16112021---23112021)
 * [Week 5](#week-5-23112021---30112021)
+* [Week 6](#week-6-01122021---08122021)
+* [Week 7](#week-7-08122021---15122021)
 
 ### Week 1 (26.10.2021 - 02.11.2021)
 
@@ -151,6 +153,76 @@ Links to Weeks:
 * https://stackoverflow.com/questions/42182577/is-it-possible-to-use-dotenv-in-a-react-project
 * https://docs.docker.com/engine/reference/commandline/build/
 
+### Week 6 (01.12.2021 - 08.12.2021)
+
+##### Efforts
+
+> Task: Meeting with Frontend Team [Reactors] review the tasks\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Reviewed the pull requests from Reactors\
+> Duration: 30 minutes\
+> Type of work: Review
+
+> Task: Continued writing the code for create story page\
+> Duration: 1 hour\
+> Type of work: Coding
+
+##### Issues
+
+* [CF-17 Create Post Page/Dialog](https://github.com/bounswe/2021SpringGroup7/issues/363)
+
+##### Research Links
+
+* https://developers.google.com/maps/documentation
+* https://www.npmjs.com/package/react-infinite-scroll-component
+
+### Week 7 (08.12.2021 - 15.12.2021)
+
+##### Efforts
+
+> Task: Meeting with Frontend Reactors to review the tasks\
+> Duration: 2 hours\
+> Type of work: Meeting
+
+> Task: Reviewed the pull request coming from the Reactors\
+> Duration: 1 hour\
+> Type of work: Review
+
+> Task: Finished the create story page\
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Added S3 integration\
+> Duration: 1.5 hours\
+> Type of work: Integration
+
+> Task: Fixed API service authorization bug\
+> Duration: 30 minutes\
+> Type of work: Bugfix
+
+> Task: Fixed profile page bugs\
+> Duration: 2.5 hours\
+> Type of work: Bugfix
+
+##### Issues
+
+* [CF-17 Create Post Page/Dialog](https://github.com/bounswe/2021SpringGroup7/issues/363)
+* [CF-21 Image Uploader Service For S3 Bucket](https://github.com/bounswe/2021SpringGroup7/issues/399)
+* [CF-25 Maps API Integration For Create Story](https://github.com/bounswe/2021SpringGroup7/issues/425)
+* [CF-31 Api Service Authorization Bug](https://github.com/bounswe/2021SpringGroup7/issues/460)
+* [CF-32 Fix User Profile Redirections](https://github.com/bounswe/2021SpringGroup7/issues/471)
+* [CF-33 User can set another users profile](https://github.com/bounswe/2021SpringGroup7/issues/473)
+* [CF-34 User Profile Page Follow Bug](https://github.com/bounswe/2021SpringGroup7/issues/475)
+* [CF-35 Follow Button Alignment Bug](https://github.com/bounswe/2021SpringGroup7/issues/477)
+
+##### Research Links
+
+* https://stackoverflow.com/questions/42182577/is-it-possible-to-use-dotenv-in-a-react-project
+* https://www.npmjs.com/package/react-google-autocomplete
+* https://www.npmjs.com/package/react-google-autocomplete
+* https://developers.google.com/maps/documentation/javascript/marker-clustering
 
 ## CMPE 352
 Links to Weeks:
