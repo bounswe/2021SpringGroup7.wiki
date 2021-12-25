@@ -7,34 +7,69 @@ On this page, I write about the efforts I have made for our project.
 - [4nd Week (09.11.2021 - 16.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-4-02102021---09112021)
 - [5st Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-5-02102021---09112021)
 - [6st Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-6-23112021---30112021)
+- [7st Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-7-30112021---07122021)
+- [8st Week (07.12.2021 - 14.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-8-07122021---14122021)
+- [9st Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-9-14122021---21122021)
+
+### Week 9 (14.12.2021 - 21.12.2021)
+##### Efforts
+
+>Task: Making research about activity streams.\
+>Duration: 2 hrs\
+>Type of work: Research
+
+>Task: Activity Stream Implementation\
+>Duration: 1.5 hrs\
+>Type of work: Research
+
+>Task: Preparing Standarts for Milestone 2 Report\
+>Duration: 1.5 hrs\
+>Type of work: Documentation
 
 
->Task: Making research about activity streams.
->Duration: 1 hour
-Type of work: Research
+>Task: Updating the Delete Comment, Create Comment, Update Comment tests\
+>Duration: 1.5 hrs\
+>Type of work: Bug
 
-### Week 7 (07.12.2021 - 14.12.2021)
+>Task: Updating the almost all remains API's tests to the new format \
+>Duration: 1.5 hrs\
+>Type of work: Bug
+
+
+##### Issues
+
+* [Activity Stream Implementation #505](https://github.com/bounswe/2021SpringGroup7/issues/505)
+* [Preparing Standarts for Milestone 2 Report #542](https://github.com/bounswe/2021SpringGroup7/issues/542)
+* [Unit Tests for Delete Comment API #525](https://github.com/bounswe/2021SpringGroup7/issues/525)
+* [Unit Tests for Create Comment API #524](https://github.com/bounswe/2021SpringGroup7/issues/524)
+* [Unit Tests for Update Comment API #523](https://github.com/bounswe/2021SpringGroup7/issues/523)
+* [Unit Tests for all of remain APIs #543](https://github.com/bounswe/2021SpringGroup7/issues/543)
+
+
+### Week 8 (07.12.2021 - 14.12.2021)
 ##### Efforts
 
 > Task: Creating Getting Home Page API\
 > Duration: 2 hrs\
 > Type of work: Implementation
 
-> Task: Creating unittest for Login API\
-> Duration: 30 mins\
+> Task: Creating unittest for Comment Update API\
+> Duration: 20 mins\
 > Type of work: Implementation
 
-> Task: Creating unittest for Login API\
-> Duration: 30 mins\
+> Task: Creating unittest for Create Comment API\
+> Duration: 20 mins\
 > Type of work: Implementation
 
-Creating unittest for Comment Update
-Creating unittest for Create Comment
-Creating unittest for Get Comment
+> Task: Creating unittest for Create Get Comment API\
+> Duration: 20 mins\
+> Type of work: Implementation
 
 ##### Issues
 
 * [Getting Home Page #393](https://github.com/bounswe/2021SpringGroup7/issues/393)
+* [User Comments API's Unittesting #483](https://github.com/bounswe/2021SpringGroup7/issues/483)
+
 
 ### Week 7 (30.11.2021 - 07.12.2021)
 ##### Efforts
