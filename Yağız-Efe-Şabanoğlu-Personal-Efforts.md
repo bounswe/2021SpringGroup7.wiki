@@ -8,6 +8,58 @@ On this page, I write about the efforts I have made for our project.
 - [5st Week (16.11.2021 - 23.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-5-02102021---09112021)
 - [6st Week (23.11.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-6-23112021---30112021)
 
+
+>Task: Making research about activity streams.
+>Duration: 1 hour
+Type of work: Research
+
+### Week 7 (07.12.2021 - 14.12.2021)
+##### Efforts
+
+> Task: Creating Getting Home Page API\
+> Duration: 2 hrs\
+> Type of work: Implementation
+
+> Task: Creating unittest for Login API\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+> Task: Creating unittest for Login API\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+Creating unittest for Comment Update
+Creating unittest for Create Comment
+Creating unittest for Get Comment
+
+##### Issues
+
+* [Getting Home Page #393](https://github.com/bounswe/2021SpringGroup7/issues/393)
+
+### Week 7 (30.11.2021 - 07.12.2021)
+##### Efforts
+
+> Task: Creating unittest for Login API\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+> Task: Creating unittest for Token Validation API\
+> Duration: 1 hrs\
+> Type of work: Implementation
+
+> Task: Creating unittest for Change Password API\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+> Task: Creating unittest for Confirm Email API\
+> Duration: 30 mins\
+> Type of work: Implementation
+
+##### Issues
+
+* [Backend Unittesting #360](https://github.com/bounswe/2021SpringGroup7/issues/360)
+
+
 ### Week 6 (23.11.2021 - 30.11.2021)
 ##### Efforts
 
@@ -21,7 +73,7 @@ On this page, I write about the efforts I have made for our project.
 
 ##### Issues
 
-* [[Unittest Implementation and Register Unittest #346](https://github.com/bounswe/2021SpringGroup7/issues/346)
+* [Unittest Implementation and Register Unittest #346](https://github.com/bounswe/2021SpringGroup7/issues/346)
 
 ### Week 5 (16.10.2021 - 23.11.2021)
 ##### Efforts
