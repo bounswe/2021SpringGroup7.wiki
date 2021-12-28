@@ -2,6 +2,20 @@
 
 ## Cmpe 451
 
+### Week 12 (28.12.2021 - 04.01.2022)
+
+> Task: I added minimum maximum latitude longitude location search to the combined search functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added location search to the combined search including text and geographical location based.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I combined all the search functionalities in the system to one API.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
 ### Week 11 (21.12.2021 - 28.12.2021)
 
 > Task: I added report user functionality to the API. The users could be reported and they will be shown in admin page.\
