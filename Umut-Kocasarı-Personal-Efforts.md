@@ -2,6 +2,36 @@
 
 ## Cmpe 451
 
+### Week 11 (21.12.2021 - 28.12.2021)
+
+> Task: I added report user functionality to the API. The users could be reported and they will be shown in admin page.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added report story functionality to the API. The stories could be reported and they will be shown in admin page.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added reports to the database table in an appropriate format.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added pin comment functionality.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added user search functionality. Users could be searched by their username.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
+> Task: I added location search functionality. Search locations by name feature has been added.\
+> Duration: 2 hours\
+> Type of work: Implementation
+
+> Task: I added block unblock functionality. Users are able to block other users.\
+> Duration: 1 hour\
+> Type of work: Implementation
+
 ### Week 10 (14.12.2021 - 21.12.2021)
 
 > Task: I added post edit functionality. Posts are edited with their ids and new attribute key-value pairs.\
