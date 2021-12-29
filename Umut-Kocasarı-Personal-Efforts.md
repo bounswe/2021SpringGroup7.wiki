@@ -12,54 +12,66 @@
 > Task: I added location search to the combined search including text and geographical location based.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/610
 
 > Task: I combined all the search functionalities in the system to one API.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/608
 
 ### Week 11 (21.12.2021 - 28.12.2021)
 
 > Task: I added report user functionality to the API. The users could be reported and they will be shown in admin page.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/557
 
 > Task: I added report story functionality to the API. The stories could be reported and they will be shown in admin page.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/555
 
 > Task: I added reports to the database table in an appropriate format.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/553
 
 > Task: I added pin comment functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/551
 
 > Task: I added user search functionality. Users could be searched by their username.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/549
 
 > Task: I added location search functionality. Search locations by name feature has been added.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/547
 
 > Task: I added block unblock functionality. Users are able to block other users.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/545
 
 ### Week 10 (14.12.2021 - 21.12.2021)
 
 > Task: I added post edit functionality. Posts are edited with their ids and new attribute key-value pairs.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/486
 
 > Task: I added post delete functionality. Posts are deleted with their ids.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/489
 
 > Task: I added comment delete functionality. Comments are deleted with their ids.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/491
 
 > Task: I did research about search functionality used in such systems. I brainstormed about different types of search functionalities.\
 > Duration: 2 hours\
@@ -68,46 +80,57 @@
 > Task: I added exact title search functionality. Given a text prompt, API finds the intersecting words between the query prompt and the title of the stories. If there is a match, that story is returned. Texts are lowered before the calculation of matches.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/493
 
 > Task: I added exact text search functionality. Given a text prompt, API finds the intersecting words between the query prompt and the text of the stories. If there is a match, that story is returned. Texts are lowered before the calculation of matches.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/495
 
 > Task: I added partial title search functionality. Given a text prompt, API calculates the Jaccard similarity between the query prompt and the title of the story. This enables users to make small typos or search with similar words. This makes the search more robust.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/499
 
 > Task: I added geographical search functionality. Given a latitude and longitude value, we look at all real locations of stories. If a story has a location less than 100km from the query location, then it is returned. All the stories are returned from closest to furthest.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/498
 
 > Task: I added date search functionality. Given a date, stories including that date are returned. It could be an exact match between start_time or end_time. Or, it could be between start_time and end_time. All stories in the given interval are returned.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/501
 
 > Task: Some of the tests are written with unittest from Python not from Django. Some of them have problems working with Django tests. We changed the format of tests from normal unittest to Django format and other tests will be written in that format.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/503
 
 > Task: We already have created models for our database. However, testing them is a really important part. I tested the models we have created and saw that their behaviors are expected. I tested several use cases and saw the results are what we expected.\
 > Duration: 2 hours\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/506
 
 > Task: I wrote tests for home page API. The stories from followings should be returned in the API and I tested that functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/508
 
 > Task: I wrote tests for logout API. The users should logout from the system in the API and I tested that functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/509
 
 > Task: I wrote tests for post edit API. The posts should be edited with their ids and new fields in the API and I tested that functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/510
 
 > Task: I wrote tests for post delete API. The posts should be deleted with their ids in the API and I tested that functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/511
 
 > Task: We had a meeting with the backend team. We divided the jobs between us and talked about our progress and milestone report.\
 > Duration: 1 hour\
@@ -116,6 +139,7 @@
 > Task: I did research about activity stream and proposed some possible ways to implement the activity stream. We chose one and integrated it into our system.\
 > Duration: 1 hour\
 > Type of work: Research
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/258
 
 
 ### Week 9 (07.12.2021 - 14.12.2021)
