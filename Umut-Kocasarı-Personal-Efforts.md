@@ -7,6 +7,7 @@
 > Task: I added minimum maximum latitude longitude location search to the combined search functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/612
 
 > Task: I added location search to the combined search including text and geographical location based.\
 > Duration: 2 hours\
