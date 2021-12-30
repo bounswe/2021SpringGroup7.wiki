@@ -4,6 +4,41 @@
 
 ### Week 12 (28.12.2021 - 04.01.2022)
 
+> Task: I added the search date functionality to the combined search. It has 3 parts: the century, decade and specific. If the search type is century or decade, the stories having dates matching with the given date are returned. If it is specific, there could be two dates, start and end. A start date is required. The stories whose date intersects with the query date are returned. Intersection means any overlap between time intervals. I thought about the algorithm, implemented and tested it.\
+> Duration: 5 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/627
+
+> Task: The input format of block functionality was confusing. So, I changed their name.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/625
+
+> Task: There are a lot of APIs which return stories with their all attributes including date and multimedia. So, I had to change the formatting for all of them and I tested it.\
+> Duration: 2 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/623
+
+> Task: The post edit functionality had to be refactored because of the change in date and multimedia. I refactored it.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/621
+
+> Task: The database in the development server collapsed because we have made big changes in the database. I pruned all the database, reconfigured and deployed it. I tested to see if it worked.\
+> Duration: 2 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/620
+
+> Task: The date and multimedia format have changed. So, the post creation should be refactored accordingly. I changed the code and brought into an appropriate format.\
+> Duration: 2 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/618
+
+> Task: I thought about how to change the format of date and multimedia. The date should be an object allowing to choose decade, century or minute and hour. Also, the multimedia could be more than one. I thought the best way of doing this and implemented it.\
+> Duration: 3 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/616
+
 > Task: I added minimum maximum latitude longitude location search to the combined search functionality.\
 > Duration: 1 hour\
 > Type of work: Implementation\
