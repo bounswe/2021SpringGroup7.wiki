@@ -4,6 +4,51 @@
 
 ### Week 12 (28.12.2021 - 04.01.2022)
 
+> Task: I wrote unit tests for story date search functionality. I tested if the method returns appropriate results for the given date parameters. I tested all the three functionalities such as century, decade and specific-based searches.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/646
+
+> Task: I wrote unit tests for minimum maximum latitude longitude search functionality. I tested if the method returns appropriate results for the query coordinates.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/645
+
+> Task: I wrote unit tests for story location text search functionality. I tested if the method returns appropriate results for the query text prompt for the location name.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/644
+
+> Task: I wrote unit tests for story location search functionality. I tested if the method returns appropriate results for the query latitude, longitude and distance information.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/640
+
+> Task: I wrote unit tests for story text search functionality. I tested if the method returns appropriate results for the query text prompt.\
+> Duration: 2 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/638
+
+> Task: I wrote unit tests for the report story functionality and saw that it worked properly.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/635
+
+> Task: I wrote unit tests for the report user functionality and saw that it worked properly.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/634
+
+> Task: I wrote tests to see whether the models of date and multimedia are appropriate. I see that they work.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/632
+
+> Task: Most of the tests were not working properly after the change of date and multimedia. I refactored almost all of them and made them work.\
+> Duration: 3 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/630
+
 > Task: I added the search date functionality to the combined search. It has 3 parts: the century, decade and specific. If the search type is century or decade, the stories having dates matching with the given date are returned. If it is specific, there could be two dates, start and end. A start date is required. The stories whose date intersects with the query date are returned. Intersection means any overlap between time intervals. I thought about the algorithm, implemented and tested it.\
 > Duration: 5 hours\
 > Type of work: Implementation\
