@@ -4,6 +4,11 @@
 
 ### Week 12 (28.12.2021 - 04.01.2022)
 
+> Task: I added the photo urls to the user search functionality. User search returns the URLs of photos.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/659
+
 > Task: I wrote unit tests for story date search functionality. I tested if the method returns appropriate results for the given date parameters. I tested all the three functionalities such as century, decade and specific-based searches.\
 > Duration: 1 hour\
 > Type of work: Implementation\
