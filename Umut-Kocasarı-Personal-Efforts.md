@@ -4,6 +4,11 @@
 
 ### Week 12 (28.12.2021 - 04.01.2022)
 
+> Task: I deployed development server to live server. Some issues with the database emerged. I resolved those issues and made the system work.\
+> Duration: 1 hour\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/679
+
 > Task: I changed the date search functionality. It is an inclusive search between types. The search including century returns stories with overlapping decades or specific dates. The same is also valid for a decade search.\
 > Duration: 2 hours\
 > Type of work: Implementation\
