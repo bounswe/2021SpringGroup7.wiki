@@ -4,6 +4,11 @@
 
 ### Week 12 (28.12.2021 - 04.01.2022)
 
+> Task: I changed the date search functionality. It is an inclusive search between types. The search including century returns stories with overlapping decades or specific dates. The same is also valid for a decade search.\
+> Duration: 2 hours\
+> Type of work: Implementation\
+> Link: https://github.com/bounswe/2021SpringGroup7/issues/672
+
 > Task: I added the photo urls to the user search functionality. User search returns the URLs of photos.\
 > Duration: 1 hour\
 > Type of work: Implementation\
