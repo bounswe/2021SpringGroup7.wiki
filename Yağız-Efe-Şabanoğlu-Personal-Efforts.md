@@ -10,6 +10,65 @@ On this page, I write about the efforts I have made for our project.
 - [7st Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-7-30112021---07122021)
 - [8st Week (07.12.2021 - 14.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-8-07122021---14122021)
 - [9st Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-9-14122021---21122021)
+- [10st Week (21.12.2021 - 28.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-10-21122021---28122021)
+- [11st Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-11-28122021---04012022)
+
+### Week 11 (28.12.2021 - 04.01.2022)
+##### Efforts
+
+>Task: Adding Follow Requests Notifications to API
+>Duration: 1 hrs\
+>Type of work: Implementation
+
+>Task: Adding Date to Activity Stream and Notificatios API's
+>Duration: 30 min\
+>Type of work: Implementation
+
+>Task: Wikidata API Research. (How can i use this API) \
+>Duration: 2 hr\
+>Type of work: Research
+
+>Task: Adding Tag filter for searching and integration of wikidata api.
+>Duration: 2 hrs\
+>Type of work: Implementation
+
+>Task: Follow Request Notifications update for request id.
+>Duration: 30 min\
+>Type of work: Implementation
+
+##### Issues
+
+* [Notifications Update for Follow Requests #722](https://github.com/bounswe/2021SpringGroup7/issues/722)
+* [Update Activity Stream and Notifications with Date #723](https://github.com/bounswe/2021SpringGroup7/issues/723)
+* [Wikidata API is used for Search API filtering with tag. #725](https://github.com/bounswe/2021SpringGroup7/issues/725)
+* [Unittest for Get Notifications and Activity Stream APIs #724](https://github.com/bounswe/2021SpringGroup7/issues/724)
+
+
+### Week 10 (21.12.2021 - 28.12.2021)
+##### Efforts
+
+>Task: Get Popular Tags API Implementation
+>Duration: 1 hrs\
+>Type of work: Implementation
+
+>Task: Making research about notifications ( what should be notifications, response should be what).\
+>Duration: 1 hr\
+>Type of work: Research
+
+>Task: Bug Correction and Testing for Activity Stream and Notifications API\
+>Duration: 2 hr\
+>Type of work: Testing/Bug
+
+>Task: Get Notifications API Implementation
+>Duration: 2 hrs\
+>Type of work: Implementation
+
+##### Issues
+
+* [Get Notifications API #719](https://github.com/bounswe/2021SpringGroup7/issues/719)
+* [Number of notifications #720](https://github.com/bounswe/2021SpringGroup7/issues/720)
+* [Get Popular Tags API #721](https://github.com/bounswe/2021SpringGroup7/issues/721)
+* [Unittest for Get Notifications and Activity Stream APIs #724](https://github.com/bounswe/2021SpringGroup7/issues/724)
 
 ### Week 9 (14.12.2021 - 21.12.2021)
 ##### Efforts
