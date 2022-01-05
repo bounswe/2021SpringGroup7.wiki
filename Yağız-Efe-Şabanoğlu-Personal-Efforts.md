@@ -10,8 +10,8 @@ On this page, I write about the efforts I have made for our project.
 - [7st Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-7-30112021---07122021)
 - [8st Week (07.12.2021 - 14.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-8-07122021---14122021)
 - [9st Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-9-14122021---21122021)
-- [10st Week (21.12.2021 - 28.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-10-21122021---28122021)
-- [11st Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/_edit#week-11-28122021---04012022)
+- [10st Week (21.12.2021 - 28.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-10-21122021---28122021)
+- [11st Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-11-28122021---04012022)
 
 ### Week 11 (28.12.2021 - 04.01.2022)
 ##### Efforts
