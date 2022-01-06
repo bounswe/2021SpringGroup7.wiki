@@ -275,6 +275,93 @@ Hi, you can find my contribution to our project in this page.
 - [CF-29 Fetch posts for Home page & Profile page from backend #454](https://github.com/bounswe/2021SpringGroup7/issues/454)
 
 
+#### Week 10 (14.12.21 - 21.12.21)
+
+##### **1.**
+
+> **Issue:** [CF-39 Refactoring Profile Page #573](https://github.com/bounswe/2021SpringGroup7/issues/573) \
+> **Task:** Refactor the profile page of users based on the feedback we received from the instructor in Milestone 2 Demo.
+
+- Displayed birthday in human readable format (day: numeric, month: text, year: numeric... ex: 1 January,1999)
+- Deleted location info from user's biography
+
+> **Related PR:** [CF-39 Refactoring Profile Page #573](https://github.com/bounswe/2021SpringGroup7/pull/578)  
+> **Duration:** 1 hr \
+> **Type of Work:** Implementation
+
+##### **Issues That I Created**
+
+- [CF-39 Refactoring Profile Page #573](https://github.com/bounswe/2021SpringGroup7/issues/573)
+
+
+
+#### Week 11 (21.12.21 - 28.12.21)
+
+##### **1.**
+
+> **Issue:** [CF-40 Add Report & Block User #579](https://github.com/bounswe/2021SpringGroup7/issues/579) \
+> **Task:** According to our requirements, Columbus app supports a reporting and blocking mechanism. Implement block and report user features.
+
+- Added a vertical menu icon including report user and block user options
+- Added dialog for report message
+- Added snackbar messages after blocking and reporting
+
+> **Related PR:** [CF-40 Add Report & Block User](https://github.com/bounswe/2021SpringGroup7/pull/599)  
+> **Duration:** 2 hr \
+> **Type of Work:** Implementation
+
+##### **Issues That I Created**
+
+- [CF-40 Add Report & Block User #579](https://github.com/bounswe/2021SpringGroup7/issues/579)
+
+
+
+#### Week 12 (28.12.21 - 04.01.21)
+
+##### **1.**
+
+> **Issue:** [CF-43 Writing Unit Tests for Profile Page #629](https://github.com/bounswe/2021SpringGroup7/issues/629) \
+> **Task:** Unit tests should be written for profile page.
+
+- Added a test for convert birthday date to human readable format function
+- Added tests for text field functionalities of Edit Profile Dialog
+
+> **Related PR:** [Cf 43 - Unit Test for Profile and Edit Profile #687](https://github.com/bounswe/2021SpringGroup7/pull/687)  
+> **Duration:** 2 hr \
+> **Type of Work:** Testing
+
+##### **2.**
+
+> **Issue:** [CF-47 Admin Page #658](https://github.com/bounswe/2021SpringGroup7/issues/658) \
+> **Task:** According to our requirements, there is also an admin user which can view and take action on reported users and posts.
+
+- Added view reported stories and users
+- Marked users or stories as safe or unsafe
+
+> **Related PR:** [Cf 47 - Admin Page #684](https://github.com/bounswe/2021SpringGroup7/pull/687)  
+> **Duration:** 3 hr \
+> **Type of Work:** Implementation
+
+##### **3.**
+
+> **Issue:** [CF-42 Add Profile Settings #590](https://github.com/bounswe/2021SpringGroup7/issues/590) \
+> **Task:** According to our requirements, users should be able to delete their profiles and make their profile public or private.
+
+- Added public, private options for profile of the user
+- Added delete profile
+
+> **Related PR:** [Cf 42 - Profile Settings #665](https://github.com/bounswe/2021SpringGroup7/pull/665)  
+> **Duration:** 3 hr \
+> **Type of Work:** Implementation
+
+##### **Issues That I Created**
+
+- [CF-43 Writing Unit Tests for Profile Page #629](https://github.com/bounswe/2021SpringGroup7/issues/629)
+- [CF-47 Admin Page #658](https://github.com/bounswe/2021SpringGroup7/issues/658)
+- [CF-42 Add Profile Settings #590](https://github.com/bounswe/2021SpringGroup7/issues/590)
+
+
+
 -------------------------------------------------------------------------------------------------------------
 ### CMPE 352
 - [1st Week (23.03.2021 - 30.03.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Merve-Rabia-Bar%C4%B1n-Personal-Efforts#week-1-23032021---30032021)
