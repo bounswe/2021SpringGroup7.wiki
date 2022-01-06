@@ -189,7 +189,54 @@
 
 ### Week 10 (21.12.2021 - 28.12.2021)
 
+> Task: We have comment reply feature in our requirements. So I implemented a subcomment mechanism. A user can reply comments in posts with comments. I also handled the backend integration for new date types. We have different types of dates in our application. You can see further information from [here](https://github.com/bounswe/2021SpringGroup7/pull/653)\
+> Duration: 4 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/642)
+
+> Task: I changed the date mechanism of our application. Date type was one of the main functionalities of our application. So this issue was really extensive and time-consuming. I implemented century, decade, year, month and day date types. You can also give two dates with year, month or date. You can see its implementation from [here](https://github.com/bounswe/2021SpringGroup7/pull/654). I also implemented some comment related issues. \
+> Duration: 7 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/650)
+
+##### Pull Requests:
+
+- [CF-45 Date Type Change and Comment Issues](https://github.com/bounswe/2021SpringGroup7/pull/654)
+- [CF-44 Subcomment Feature for Comments](https://github.com/bounswe/2021SpringGroup7/pull/653)
+
 ### Week 11 (28.12.2021 - 04.01.2022)
+> Task: Meeting with frontend team.\
+> Duration: Around 2 hours\
+> Type of work: meeting
+
+> Task: I implemented delete and pin comment mechanisms. Users can delete or pin comments on their posts. I also implemented a mechanism to show profile photos of users on comments. I also implemented a delete post mechanism that users can delete their posts.\
+> Duration: 5 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/657)
+
+> Task: I implemented edit and report post mechanisms. I used two dialog screens. Users can click the button on the story component to edit or report that story. Users can only edit their stories and report other users' stories.\
+> Duration: 1.5 hours\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/668)
+
+> Task: I wrote unit tests for comment and edit post components. In the testing process, I encountered a problem with label names. It appears that labels of required fields can not be read from a unit test. So I spent lots of time finding this bug.\
+> Duration: 5 hour\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/697)
+
+> Task: I created a map component for the story-share location selecting mechanism. This component did not have an API key. So I added our API key to this component.\
+> Duration: 15 minutes\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/695)
+
+
+
+##### Pull Requests:
+
+- [CF-53 Test files added for edit post dialog and comment component](https://github.com/bounswe/2021SpringGroup7/pull/699)
+- [CF-52 API key added to map component](https://github.com/bounswe/2021SpringGroup7/pull/696)
+- [CF-48 Edit and Report Post](https://github.com/bounswe/2021SpringGroup7/pull/677)
+- [CF-46 Delete, pin comments and delete posts](https://github.com/bounswe/2021SpringGroup7/pull/669)
 
 # CMPE 352
 
