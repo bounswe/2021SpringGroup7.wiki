@@ -11,6 +11,45 @@ Hi, these are my personal efforts week by week
 - [8th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-8-07122021---14122021)
 - [9th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-14122021---21122021)
 - [10th Week (21.12.2021 - 28.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-14122021---21122021)
+- [11th Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-14122021---21122021)
+
+
+### Week 11 (28.12.2021 - 04.01.2022)
+
+##### Efforts
+
+> Task: Creating Search Page for Stories with Filter   \
+> Duration: 5 hours\
+> Type of work: Coding/Design
+
+> Task: Creating Map Search Page
+> Duration: 3 hours\
+> Type of work: Coding/Design
+
+> Task: Report Story Function\
+> Duration: 1 hours \
+> Type of work: Coding/Design
+
+> Task: Creating Date Component to show relative time elapsed to use \
+> Duration: 1 hours \
+> Type of work: Coding/Design
+
+> Task: Reply Comment function \
+> Duration: 2 hours \
+> Type of work: Coding/Design
+
+> Task: General troubleshooting \
+> Duration: 2 hours \
+> Type of work: Coding/Design
+
+
+
+##### Issues
+
+* [CM-31 Search Function w/ filter ](https://github.com/bounswe/2021SpringGroup7/issues/707)
+* [CM-33 Report Story ](https://github.com/bounswe/2021SpringGroup7/issues/706)
+* [CM-31 Map Search ](https://github.com/bounswe/2021SpringGroup7/issues/708)
+* [Cm-27 Bug Fix ](https://github.com/bounswe/2021SpringGroup7/issues/71-)
 
 
 ### Week 10 (21.12.2021 - 28.12.2021)
