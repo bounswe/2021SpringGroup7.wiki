@@ -9,6 +9,65 @@ Hi, these are my personal efforts week by week
 - [6th Week (23.10.2021 - 30.11.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-6-23112021---30112021)
 - [7th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-7-30112021---07122021)
 - [8th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-8-07122021---14122021)
+- [9th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-14122021---21122021)
+- [10th Week (21.12.2021 - 28.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ramazan-Bulut-Personal-Efforts/_edit#week-9-14122021---21122021)
+
+
+### Week 10 (21.12.2021 - 28.12.2021)
+
+##### Efforts
+
+> Task: Design Comment Components   \
+> Duration: 2 hours\
+> Type of work: Coding/Design
+
+> Task: Create Tree Structure for Comments
+> Duration: 2 hours\
+> Type of work: Coding/Design
+
+> Task: Comment CRUD operations UI design and API integrations\
+> Duration: 5 hours \
+> Type of work: Coding/Design
+
+> Task: Comment Pin, Report operations UI design and API integrations \
+> Duration: 3 hours \
+> Type of work: Coding/Design
+
+
+
+
+##### Issues
+
+* [CM-24 SubComments and Comment Operations Non-Functional](https://github.com/bounswe/2021SpringGroup7/issues/601)
+* [CM-25 Reply Comment](https://github.com/bounswe/2021SpringGroup7/issues/605)
+
+
+### Week 9 (14.12.2021 - 21.12.2021)
+
+##### Efforts
+
+> Task: Write Separated Profile Page for Other Users  \
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Write 2nd Milestone Individual Report\
+> Duration: 1 hour\
+> Type of work: Documentation
+
+> Task: Taking Screenshots of mobile application and composing them in 2nd MileStone Report\
+> Duration: 45 minutes\
+> Type of work: Documentation
+
+> Task: Writing Personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-20 Separate Profile Page for other users ](https://github.com/bounswe/2021SpringGroup7/issues/521)
+
+
+
 
 ### Week 8 (07.12.2021 - 14.12.2021)
 
