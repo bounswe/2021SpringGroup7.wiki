@@ -1,0 +1,1 @@
+You could find the API documentation here: [Swagger UI.pdf](https://github.com/bounswe/2021SpringGroup7/files/7830340/Swagger.UI.pdf)
