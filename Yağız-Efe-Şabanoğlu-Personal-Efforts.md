@@ -28,23 +28,23 @@ On this page, I write about the efforts I have made for our project.
 ### Week 11 (28.12.2021 - 04.01.2022)
 ##### Efforts
 
->Task: Adding Follow Requests Notifications to API
+>Task: Adding Follow Requests Notifications to API\
 >Duration: 1 hrs\
 >Type of work: Implementation
 
->Task: Adding Date to Activity Stream and Notificatios API's
+>Task: Adding Date to Activity Stream and Notificatios API's\
 >Duration: 30 min\
 >Type of work: Implementation
 
->Task: Wikidata API Research. (How can i use this API) \
+>Task: Wikidata API Research. (How can i use this API)\
 >Duration: 2 hrs\
 >Type of work: Research
 
->Task: Adding Tag filter for searching and integration of wikidata api.
+>Task: Adding Tag filter for searching and integration of wikidata api.\
 >Duration: 3 hrs\
 >Type of work: Implementation
 
->Task: Follow Request Notifications update for request id.
+>Task: Follow Request Notifications update for request id.\
 >Duration: 1 hr\
 >Type of work: Implementation
 
