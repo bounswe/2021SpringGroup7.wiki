@@ -12,6 +12,18 @@ On this page, I write about the efforts I have made for our project.
 - [9st Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-9-14122021---21122021)
 - [10st Week (21.12.2021 - 28.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-10-21122021---28122021)
 - [11st Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-11-28122021---04012022)
+- [12st Week (04.01.2022 -11.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Ya%C4%9F%C4%B1z-Efe-%C5%9Eabano%C4%9Flu-Personal-Efforts/#week-12-04012022--11012022)
+
+### Week 12 (04.01.2022 -11.01.2022)
+##### Efforts
+
+>Task: Testing for Get Popular Tags API\
+>Duration: 1 hr\
+>Type of work: Testing
+
+##### Issues
+*[Unittest for Get Popular Tags API #729](https://github.com/bounswe/2021SpringGroup7/issues/729)
+
 
 ### Week 11 (28.12.2021 - 04.01.2022)
 ##### Efforts
@@ -25,15 +37,15 @@ On this page, I write about the efforts I have made for our project.
 >Type of work: Implementation
 
 >Task: Wikidata API Research. (How can i use this API) \
->Duration: 2 hr\
+>Duration: 2 hrs\
 >Type of work: Research
 
 >Task: Adding Tag filter for searching and integration of wikidata api.
->Duration: 2 hrs\
+>Duration: 3 hrs\
 >Type of work: Implementation
 
 >Task: Follow Request Notifications update for request id.
->Duration: 30 min\
+>Duration: 1 hr\
 >Type of work: Implementation
 
 ##### Issues
@@ -48,7 +60,7 @@ On this page, I write about the efforts I have made for our project.
 ##### Efforts
 
 >Task: Get Popular Tags API Implementation
->Duration: 1 hrs\
+>Duration: 2 hrs\
 >Type of work: Implementation
 
 >Task: Making research about notifications ( what should be notifications, response should be what).\
@@ -56,11 +68,11 @@ On this page, I write about the efforts I have made for our project.
 >Type of work: Research
 
 >Task: Bug Correction and Testing for Activity Stream and Notifications API\
->Duration: 2 hr\
+>Duration: 2 hrs\
 >Type of work: Testing/Bug
 
 >Task: Get Notifications API Implementation
->Duration: 2 hrs\
+>Duration: 3 hrs\
 >Type of work: Implementation
 
 ##### Issues
