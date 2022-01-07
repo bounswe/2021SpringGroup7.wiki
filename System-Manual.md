@@ -18,7 +18,7 @@ To build the application, please follow the below steps:
 1. Make sure that Docker is installed in the computer. If not please follow the instructions on [their website](https://docs.docker.com/engine/install/).
 2. Go to the directory Columbus in the source code of the repository
 3. Go to the Frontend directory
-4. Change the `REACT_APP_API_URL` in the `.env` file to where the backend will be deployed.
+4. Change the `REACT_APP_API_URL` in the `.env` file to where the backend will be deployed with port 8000.
 5. For linux, run the command in the Columbus directory echo `"MAIL=Columbus_451_columbus\nDEBUG=True\n" > backend/src/.env` to set the run environment for the backend.
 6. Run the following command to build the images for backend and frontend. If you have not enabled the using docker without sudo add the sudo prefix for each command:
     - For Linux: `docker-compose build`
