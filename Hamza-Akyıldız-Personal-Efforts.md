@@ -14,6 +14,20 @@ Hi, you can find my contribution to our project in this page.
 - [11th Week (14.12.2021 - 21.12.2021)]()
 - [12th Week (14.12.2021 - 21.12.2021)]()
 
+### Week 12 (14.12.2021 - 21.12.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
+### Week 11 (14.12.2021 - 21.12.2021)
+##### Efforts
+
+> Task: Weekly Meeting\
+> Duration: 2 hr\
+> Type of work: Meeting
+
 ### Week 10 (14.12.2021 - 21.12.2021)
 ##### Efforts
 
