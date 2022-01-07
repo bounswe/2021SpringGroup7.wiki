@@ -187,12 +187,22 @@
 
 ### Week 9 (14.12.2021 - 21.12.2021)
 
+> Task: Comment and like counts should be available on the post component. I implemented the backend integration and the frontend update mechanism to comment and like counters.\
+> Duration: 1 hour\
+> Type of work: coding
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/544)
+
 ### Week 10 (21.12.2021 - 28.12.2021)
 
 > Task: We have comment reply feature in our requirements. So I implemented a subcomment mechanism. A user can reply comments in posts with comments. I also handled the backend integration for new date types. We have different types of dates in our application. You can see further information from [here](https://github.com/bounswe/2021SpringGroup7/pull/653)\
 > Duration: 4 hours\
 > Type of work: coding
 > [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/642)
+
+##### Pull Requests:
+
+- [CF-38 like and comment counts added](https://github.com/bounswe/2021SpringGroup7/pull/641)
+
 
 > Task: I changed the date mechanism of our application. Date type was one of the main functionalities of our application. So this issue was really extensive and time-consuming. I implemented century, decade, year, month and day date types. You can also give two dates with year, month or date. You can see its implementation from [here](https://github.com/bounswe/2021SpringGroup7/pull/654). I also implemented some comment related issues. \
 > Duration: 7 hours\
