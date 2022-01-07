@@ -12,7 +12,7 @@ Hi, you can find my contribution to our project in this page.
 - [9th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-9-07122021---14122021)
 - [10th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-10-14122021---21122021)
 - [11th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-11-14122021---21122021)
-- [12th Week (14.12.2021 - 21.12.2021)]()
+- [12th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-12-14122021---21122021)
 
 ### Week 12 (14.12.2021 - 21.12.2021)
 ##### Efforts
