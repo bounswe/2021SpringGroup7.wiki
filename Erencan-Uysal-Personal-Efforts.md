@@ -192,6 +192,16 @@
 > Type of work: coding
 > [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/544)
 
+> Task: We wrote executive summary part of the milestone-2 with Abdulkadir.\
+> Duration: 1 hour\
+> Type of work: Documentation
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/536)
+
+> Task: I wrote my individual milestone-2 report.\
+> Duration: 1 hour\
+> Type of work: Documentation
+> [Issue Link](https://github.com/bounswe/2021SpringGroup7/issues/535)
+
 ##### Pull Requests:
 
 - [CF-38 like and comment counts added](https://github.com/bounswe/2021SpringGroup7/pull/641)
