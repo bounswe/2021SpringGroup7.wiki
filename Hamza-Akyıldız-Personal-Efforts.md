@@ -17,16 +17,87 @@ Hi, you can find my contribution to our project in this page.
 ### Week 12 (14.12.2021 - 21.12.2021)
 ##### Efforts
 
-> Task: Weekly Meeting\
+> Task: Weekly Meeting about final milestone deliverables\
 > Duration: 2 hr\
 > Type of work: Meeting
+
+> Task: Admin Page Backend\
+>Duration: 10 hr\
+>Type of work: Implementation\
+> Implemented APIs for Admin backend: 
+> - Authentication
+> - Login
+> - Get a Reported User
+> - Add a user to blacklist
+> - Remove a user from blacklist
+> - Get a Reported Story
+> - Add a story to spam folder
+> - Get a Reported Comment
+> - Add a comment to spam folder
+> - Get a Reported Tag
+> - Add a tag to spam folder
+
+> Task: Unittest for Admin Page Backend\
+>Duration: 2 hr\
+>Type of work: Implementation\
+
+
+> Task: Report a comment API\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+> Task: Report a tag API\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+> Task: explore page api\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+> Task: privacy issues for blocking and private accounts are handled\
+> Duration: 4 hr\
+> Type of work: Refactor
 
 ### Week 11 (14.12.2021 - 21.12.2021)
 ##### Efforts
 
-> Task: Weekly Meeting\
+> Task: Weekly Meeting about the low quality feature of the milestone 2 and how to improve them \
 > Duration: 2 hr\
 > Type of work: Meeting
+
+> Task: Get Profile Information api is updated\
+> Duration: 2 hr\
+> Type of work: Refactor
+
+> Task: I implemented middleware for blocked users\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+
+> Task: Get posts a specific user liked api is refactored\
+> Duration: 2 hr\
+> Type of work: Refactor
+
+> Task: Get likes for a specific story api is refactored\
+> Duration: 2 hr\
+> Type of work: Refactor
+
+> Task: I added reply to a comment api\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+> Task: I refactored get comments api with replies\
+> Duration: 2 hr\
+> Type of work: Refactor
+
+> Task: Delete profile api is added\
+> Duration: 2 hr\
+> Type of work: Implementation
+
+> Task: Pin comment api is refactored\
+> Duration: 2 hr\
+> Type of work: Refactor
+
 
 ### Week 10 (14.12.2021 - 21.12.2021)
 ##### Efforts
