@@ -10,6 +10,106 @@ Hi, this is my contribution efforts to our project.
 - [7th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-7-30112021---07122021)
 - [8th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-8-07122021---14122021)
 - [9th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-9-14122021---21122021)
+- [10th Week (21.12.2021 - 28.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-9-21122021---28122021)
+- [11th Week (28.12.2021 - 04.01.2022)](https://github.com/bounswe/2021SpringGroup7/wiki/Onur-Can-Avci-Personal-Efforts#week-9-28122021---04012022)
+
+### Week 11 (28.12.2021 - 04.01.2022)
+
+##### Efforts
+
+> Task: Add Follow or Unfollow Functionality \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Add liked post section to profile page \
+> Duration: 5 hours\
+> Type of work: Coding
+
+> Task: Accept Follow Request \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Create Story Missing Features \
+> Duration: 7 hours\
+> Type of work: Coding
+
+> Task: Review open pull requests (you can see in below) on Frontend and Mobile\
+> Duration: 1 hours\
+> Type of work: Review
+
+> Task: Analyze the tasks on mobile app for the next week\
+> Duration: 30 minutes\
+> Type of work: Analyze
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-29 Add Follow or Unfollow Functionality](https://github.com/bounswe/2021SpringGroup7/issues/663)
+* [CM-32 Add liked post section to profile page](https://github.com/bounswe/2021SpringGroup7/issues/670)
+* [CM-34 Accept Follow Request](https://github.com/bounswe/2021SpringGroup7/issues/682)
+* [CM-35 Create Story Missing Features](https://github.com/bounswe/2021SpringGroup7/issues/683)
+
+##### Pull Request
+
+* [CM-29 Add Follow or Unfollow Functionality](https://github.com/bounswe/2021SpringGroup7/pull/666)
+* [CM-32 Add liked post section to profile page](https://github.com/bounswe/2021SpringGroup7/pull/671)
+* [CM-34 Accept Follow Request](https://github.com/bounswe/2021SpringGroup7/pull/700)
+* [CM-35 Create Story Missing Features](https://github.com/bounswe/2021SpringGroup7/pull/698)
+
+### Week 10 (21.12.2021 - 28.12.2021)
+
+##### Efforts
+
+> Task: View Followings and Followers and Other Users Profile Page \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Add Follow or Unfollow Functionality \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Refactor Edit Profile \
+> Duration: 3 hours\
+> Type of work: Coding
+
+> Task: Notifications \
+> Duration: 4 hours\
+> Type of work: Coding
+
+> Task: Search Page UI and Search User \
+> Duration: 2 hours\
+> Type of work: Coding
+
+> Task: Review open pull requests (you can see in below) on Frontend and Mobile\
+> Duration: 1 hours\
+> Type of work: Review
+
+> Task: Analyze the tasks on mobile app for the next week\
+> Duration: 30 minutes\
+> Type of work: Analyze
+
+> Task: Add new personal effort\
+> Duration: 15 minutes\
+> Type of work: Documentation
+
+##### Issues
+
+* [CM-21 View Followings and Followers and Other Users Profile Page](https://github.com/bounswe/2021SpringGroup7/issues/574)
+* [CM-22 Add Follow or Unfollow Functionality](https://github.com/bounswe/2021SpringGroup7/issues/577)
+* [CM-23 Refactor Edit Profile](https://github.com/bounswe/2021SpringGroup7/issues/597)
+* [CM-26 Notifications](https://github.com/bounswe/2021SpringGroup7/issues/651)
+* [CM-28 Search Page UI and Search User](https://github.com/bounswe/2021SpringGroup7/issues/655)
+
+##### Pull Request
+
+* [CM-21 View Followings and Followers and Other Users Profile Page](https://github.com/bounswe/2021SpringGroup7/pull/576)
+* [CM-22 Add Follow or Unfollow Functionality](https://github.com/bounswe/2021SpringGroup7/pull/602)
+* [CM-23 Refactor Edit Profile](https://github.com/bounswe/2021SpringGroup7/pull/598)
+* [CM-26 Notifications](https://github.com/bounswe/2021SpringGroup7/pull/652)
+* [CM-28 Search Page UI and Search User](https://github.com/bounswe/2021SpringGroup7/pull/660)
 
 ### Week 9 (14.12.2021 - 21.12.2021)
 
