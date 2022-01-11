@@ -11,10 +11,10 @@ Hi, you can find my contribution to our project in this page.
 - [8th Week (30.11.2021 - 07.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-8-30112021---07122021)
 - [9th Week (07.12.2021 - 14.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-9-07122021---14122021)
 - [10th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-10-14122021---21122021)
-- [11th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-11-14122021---21122021)
-- [12th Week (14.12.2021 - 21.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-12-14122021---21122021)
+- [11th Week (21.12.2021 - 28.12.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-11-14122021---21122021)
+- [12th Week (28.12.2021 - 04.01.2021)](https://github.com/bounswe/2021SpringGroup7/wiki/Hamza-Akyıldız-Personal-Efforts#week-12-14122021---21122021)
 
-### Week 12 (14.12.2021 - 21.12.2021)
+### Week 12 (28.12.2021 - 04.01.2022)
 ##### Efforts
 
 > Task: Weekly Meeting about final milestone deliverables\
@@ -58,7 +58,7 @@ Hi, you can find my contribution to our project in this page.
 > Duration: 4 hr\
 > Type of work: Refactor
 
-### Week 11 (14.12.2021 - 21.12.2021)
+### Week 11 (21.12.2021 - 28.12.2021)
 ##### Efforts
 
 > Task: Weekly Meeting about the low quality feature of the milestone 2 and how to improve them \
