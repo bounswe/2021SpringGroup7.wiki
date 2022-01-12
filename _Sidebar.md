@@ -25,7 +25,7 @@
 - [**451 API Documentation**](https://github.com/bounswe/2021SpringGroup7/wiki/451-API-Documentation)
 - [**Manuals**](https://github.com/bounswe/2021SpringGroup7/wiki/Manuals)
    - [**System Manual**](https://github.com/bounswe/2021SpringGroup7/wiki/System-Manual)
-   - [**User Manual**]()
+   - [**User Manual**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Manual)
 
 ## Team Members
 
