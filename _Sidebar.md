@@ -26,6 +26,10 @@
 - [**Manuals**](https://github.com/bounswe/2021SpringGroup7/wiki/Manuals)
    - [**System Manual**](https://github.com/bounswe/2021SpringGroup7/wiki/System-Manual)
    - [**User Manual**](https://github.com/bounswe/2021SpringGroup7/wiki/User-Manual)
+- [**Reports**]()
+   - [**First Milestone**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/First%20Milestone%20Report%20-%20CmpE%20451.pdf)
+   - [**Second Milestone**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/Second%20Milestone%20Report%20-%20CmpE%20451.pdf)
+   - [**Final Milestone**](https://github.com/bounswe/2021SpringGroup7/blob/master/deliverables/Final%20Milestone%20Report%20-%20CmpE%20451.pdf)
 
 ## Team Members
 
